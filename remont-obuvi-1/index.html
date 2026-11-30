@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex,nofollow" />
+  <title>Ремонт обуви № 1 — мастерская на Смоленском бульваре</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#1c1612;--ink:#f3ece3;--muted:#b8aa9a;--line:#3a3128;--accent:#c4a06a;--accent2:#e8d2a8;--card:#261f19;--header:rgba(28,22,18,.9);--btn-ink:#1c1410; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    html { scroll-behavior:smooth; }
+    body { font-family:"Source Sans 3",system-ui,sans-serif; background:var(--bg); color:var(--ink); line-height:1.55; }
+    a { color:var(--accent); }
+    .wrap { width:min(1120px, calc(100% - 32px)); margin:0 auto; }
+    header { position:sticky; top:0; z-index:20; backdrop-filter:blur(14px); background:var(--header); border-bottom:1px solid var(--line); }
+    .nav { display:flex; align-items:center; justify-content:space-between; padding:14px 0; gap:16px; }
+    .logo { font-family:"Playfair Display",serif; font-size:22px; letter-spacing:.04em; text-decoration:none; color:var(--ink); line-height:1.15; }
+    .logo span { color:var(--accent); }
+    .demo { font-size:11px; letter-spacing:.04em; color:var(--muted); border:1px solid var(--line); padding:3px 8px; border-radius:999px; white-space:nowrap; }
+    nav a { color:var(--muted); text-decoration:none; font-size:14px; margin-left:22px; }
+    nav a:hover { color:var(--ink); }
+    .btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; background:var(--accent); color:var(--btn-ink); text-decoration:none; font-weight:700; padding:12px 18px; border-radius:999px; }
+    .btn.ghost { background:transparent; color:var(--ink); border:1px solid var(--line); font-weight:600; }
+    .hero { padding:56px 0 40px; display:grid; grid-template-columns:1.05fr .95fr; gap:36px; align-items:center; }
+    .eyebrow { color:var(--accent); letter-spacing:.16em; text-transform:uppercase; font-size:12px; font-weight:700; margin-bottom:16px; }
+    h1 { font-family:"Playfair Display",serif; font-size:clamp(40px, 7vw, 80px); line-height:.95; font-weight:600; }
+    .lead { margin:22px 0 28px; color:var(--muted); max-width:44ch; font-size:18px; }
+    h2 { font-family:"Playfair Display",serif; font-size:clamp(32px, 5vw, 48px); font-weight:600; margin-bottom:8px; }
+    .section { padding:24px 0 64px; }
+    .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+    .service { background:var(--card); border:1px solid var(--line); border-radius:20px; padding:22px; }
+    .service h3 { font-size:17px; margin-bottom:8px; font-weight:600; line-height:1.35; }
+    .cat { color:var(--muted); font-size:12px; margin-bottom:8px; letter-spacing:.02em; }
+    .price { color:var(--accent); margin-top:12px; font-weight:700; }
+    .ph { display:inline-block; font-size:11px; letter-spacing:.04em; padding:2px 8px; border-radius:999px; border:1px dashed var(--accent); color:var(--ink); background:transparent; }
+    footer { border-top:1px solid var(--line); padding:32px 0 48px; color:var(--muted); font-size:13px; }
+    img { max-width:100%; height:auto; display:block; }
+    .hero-photo, .shot img { object-fit:cover; width:100%; }
+    .hero-photo { border-radius:24px; height:min(520px, 70vw); width:100%; background:var(--card); }
+    .gallery { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; }
+    .shot { margin:0; background:transparent; }
+    .shot img { border-radius:16px; aspect-ratio:4/3; background:var(--card); }
+    .shot figcaption { color:var(--muted); font-size:12px; margin-top:8px; line-height:1.4; }
+    .hint { font-size:13px; color:var(--muted); margin-top:6px; }
+    .facts { display:grid; gap:0; }
+    .facts .row { display:grid; grid-template-columns:140px 1fr; gap:12px; padding:10px 0; border-bottom:1px solid var(--line); }
+    .facts dt { color:var(--muted); font-size:13px; }
+    .facts dd { margin:0; }
+    .note { color:var(--muted); font-size:14px; margin:0 0 20px; max-width:75ch; }
+    .hero-actions, .cta-row { display:flex; flex-wrap:wrap; gap:10px; }
+    .panel { background:var(--card); border:1px solid var(--line); border-radius:24px; padding:8px 28px 20px; }
+    @media (max-width:900px) {
+      .gallery { grid-template-columns:repeat(2,1fr); }
+      .facts .row { grid-template-columns:1fr; gap:2px; }
+    }
+    @media (max-width:800px) {
+      nav { display:none; }
+      .hero, .grid { grid-template-columns:1fr; }
+      .hero { padding-top:36px; }
+      .nav .demo { display:none; }
+    }
+    </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="logo">Ремонт обуви <span>№ 1</span></div>
+      <span class="demo">демо-концепт</span>
+      <nav>
+        <a href="#gallery">Фото</a>
+        <a href="#services">Услуги</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a class="btn" href="https://wa.me/79161889855" target="_blank" rel="noopener">Написать</a>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Ремонт обуви · м. Парк культуры</p>
+        <h1>Ремонт обуви<br>на Смоленском.</h1>
+        <p class="lead">Мастерская «Ремонт обуви № 1» на Смоленском бульваре, 7. Цены типовых работ — с карточки Яндекс Карт этой точки.</p>
+        <div class="hero-actions">
+          <a class="btn" href="tel:+79161889855">+7 (916) 188-98-55</a>
+          <a class="btn ghost" href="https://wa.me/79161889855" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="btn ghost" href="https://t.me/Remont_obuvi_n1" target="_blank" rel="noopener">@Remont_obuvi_n1</a>
+          <a class="btn ghost" href="https://yandex.ru/maps/org/remont_obuvi_1/41281643722/" target="_blank" rel="noopener">Маршрут</a>
+        </div>
+      </div>
+      <img class="hero-photo" src="img/02-interior-workshop.jpg" alt="Интерьер мастерской: стеллажи с колодками и материалами, рабочий стол и готовая обувь." />
+    </section>
+
+    <section class="section" id="gallery">
+      <h2>Мастерская и фасад</h2>
+      <p class="note">Фото с официальной галереи карточки Яндекс Карт этого адреса. Стоковые и сгенерированные снимки не использовались.</p>
+      <div class="gallery">
+        <figure class="shot"><img src="img/01-interior-hallway.jpg" alt="Коридор у входа: жёлтые рейки на стене, перила, итальянский флаг и огнетушитель." loading="lazy" width="960" height="720" /><figcaption>Коридор у входа: жёлтые рейки на стене, перила, итальянский флаг и огнетушитель.</figcaption></figure><figure class="shot"><img src="img/02-interior-workshop.jpg" alt="Интерьер мастерской: стеллажи с колодками и материалами, рабочий стол и готовая обувь." loading="lazy" width="960" height="1280" /><figcaption>Интерьер мастерской: стеллажи с колодками и материалами, рабочий стол и готовая обувь.</figcaption></figure><figure class="shot"><img src="img/03-facade-street.jpg" alt="Улица у салона: на фасаде видна вывеска «РЕМОНТ ОБУВИ №1»." loading="lazy" width="960" height="720" /><figcaption>Улица у салона: на фасаде видна вывеска «РЕМОНТ ОБУВИ №1».</figcaption></figure><figure class="shot"><img src="img/04-facade-entrance.jpg" alt="Вход с вывеской «РЕМОНТ ОБУВИ №1» и итальянским флагом, адресный фасад дома на Смоленском бульваре." loading="lazy" width="720" height="960" /><figcaption>Вход с вывеской «РЕМОНТ ОБУВИ №1» и итальянским флагом, адресный фасад дома на Смоленском бульваре.</figcaption></figure><figure class="shot"><img src="img/05-work-loafer.jpg" alt="Пример работы: мастер в фартуке держит отреставрированные лоферы." loading="lazy" width="960" height="1280" /><figcaption>Пример работы: мастер в фартуке держит отреставрированные лоферы.</figcaption></figure><figure class="shot"><img src="img/06-work-sneakers.jpg" alt="Пример работы: кроссовки на столе мастерской (реставрация/чистка)." loading="lazy" width="960" height="1280" /><figcaption>Пример работы: кроссовки на столе мастерской (реставрация/чистка).</figcaption></figure><figure class="shot"><img src="img/07-work-sneakers-side.jpg" alt="Пример работы: кроссовки после обслуживания, вид сбоку." loading="lazy" width="960" height="1280" /><figcaption>Пример работы: кроссовки после обслуживания, вид сбоку.</figcaption></figure><figure class="shot"><img src="img/08-work-insole.jpg" alt="Пример работы: стелька с клеймом TOD&#x27;S, прошитая в мастерской." loading="lazy" width="960" height="1280" /><figcaption>Пример работы: стелька с клеймом TOD&#x27;S, прошитая в мастерской.</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <h2>Услуги и цены</h2>
+      <p class="note">Базовые позиции ремонта с карточки Яндекс Карт этой точки (Смоленский бульвар, 7). На карте также есть расширенный перечень, в том числе по отдельным брендам.</p>
+      <div class="grid">
+        <article class="service"><div class="cat">Ремонт обуви</div><h3>Подклейка обуви</h3><div class="price">500 ₽</div></article><article class="service"><div class="cat">Ремонт обуви</div><h3>Прошивка обуви</h3><div class="price">520 ₽</div></article><article class="service"><div class="cat">Ремонт обуви</div><h3>Наращивание подошвы</h3><div class="price">790 ₽</div></article><article class="service"><div class="cat">Ремонт обуви</div><h3>Ремонт каблуков</h3><div class="price">2 490 ₽</div></article><article class="service"><div class="cat">Ремонт обуви</div><h3>Замена подошвы на обуви</h3><div class="price">8 000 ₽</div></article><article class="service"><div class="cat">Ремонт обуви</div><h3>Замена молнии на обуви</h3><div class="price">2 690 ₽</div></article><article class="service"><div class="cat">Ремонт обуви</div><h3>Замена задников обуви</h3><div class="price">3 990 ₽</div></article><article class="service"><div class="cat">Ремонт обуви</div><h3>Замена резинок на обуви</h3><div class="price">1 790 ₽</div></article><article class="service"><div class="cat">Ремонт обуви</div><h3>Растяжка обуви</h3><div class="price">2 500 ₽</div></article><article class="service"><div class="cat">Ремонт обуви</div><h3>Замена стелек в обуви</h3><div class="price">3 490 ₽</div></article><article class="service"><div class="cat">Ремонт обуви</div><h3>Установка заплаток на обувь</h3><div class="price">1 000 ₽</div></article>
+      </div>
+    </section>
+
+    <section class="section" id="contacts">
+      <h2>Контакты</h2>
+      <div class="panel"><dl class='facts'><div class='row'><dt>Адрес</dt><dd>Москва, Смоленский бульвар, 7</div><div class='row'><dt>Метро</dt><dd>м. Парк культуры (850 м), вторая линия)</div><div class='row'><dt>Телефон</dt><dd><a href="tel:+79161889855">+7 (916) 188-98-55</a> <span class='hint'>(эта точка, Смоленский бульвар, 7)</span></div><div class='row'><dt>WhatsApp</dt><dd><a href="https://wa.me/79161889855" target="_blank" rel="noopener">написать</a></div><div class='row'><dt>Telegram</dt><dd><a href="https://t.me/Remont_obuvi_n1" target="_blank" rel="noopener">@Remont_obuvi_n1</a> <span class='hint'>(личный аккаунт; на карточке указан канал @remontobuvin1)</span></div><div class='row'><dt>Email</dt><dd><span class="ph">«уточняется»</span></div><div class='row'><dt>Часы</dt><dd>пн–пт 10:00–20:00; сб, вс 11:00–19:00</div><div class='row'><dt>Карта</dt><dd><a href="https://yandex.ru/maps/org/remont_obuvi_1/41281643722/" target="_blank" rel="noopener">Яндекс Карты</a></div><div class='row'><dt>Онлайн-запись</dt><dd><a href="https://remont-obuvi-no-1.clients.site/" target="_blank" rel="noopener">витрина clients.site</a></div><div class='row'><dt>ВКонтакте</dt><dd><a href="https://vk.ru/remontobuvin1" target="_blank" rel="noopener">vk.ru/remontobuvin1</a></div></dl></div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">Это демо-концепт лендинга, не официальный сайт заведения. На странице только данные из открытых карточек (Яндекс Карты), собранные 30.11.2026. Позиции без подтверждённой цены помечены «уточняется».</div>
+  </footer>
+</body>
+</html>

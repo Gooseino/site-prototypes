@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex,nofollow" />
+  <title>Велосервис Восьмёрка — ремонт велосипедов на Парковой</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#121417;--ink:#eef1f4;--muted:#9aa3ad;--line:#2a3038;--accent:#ff6a2a;--accent2:#ffb08a;--card:#1b1f24;--header:rgba(18,20,23,.9);--btn-ink:#16110e; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    html { scroll-behavior:smooth; }
+    body { font-family:"IBM Plex Sans",system-ui,sans-serif; background:var(--bg); color:var(--ink); line-height:1.55; }
+    a { color:var(--accent); }
+    .wrap { width:min(1120px, calc(100% - 32px)); margin:0 auto; }
+    header { position:sticky; top:0; z-index:20; backdrop-filter:blur(14px); background:var(--header); border-bottom:1px solid var(--line); }
+    .nav { display:flex; align-items:center; justify-content:space-between; padding:14px 0; gap:16px; }
+    .logo { font-family:Oswald,sans-serif; font-size:22px; letter-spacing:.04em; text-decoration:none; color:var(--ink); line-height:1.15; }
+    .logo span { color:var(--accent); }
+    .demo { font-size:11px; letter-spacing:.04em; color:var(--muted); border:1px solid var(--line); padding:3px 8px; border-radius:999px; white-space:nowrap; }
+    nav a { color:var(--muted); text-decoration:none; font-size:14px; margin-left:22px; }
+    nav a:hover { color:var(--ink); }
+    .btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; background:var(--accent); color:var(--btn-ink); text-decoration:none; font-weight:700; padding:12px 18px; border-radius:999px; }
+    .btn.ghost { background:transparent; color:var(--ink); border:1px solid var(--line); font-weight:600; }
+    .hero { padding:56px 0 40px; display:grid; grid-template-columns:1.05fr .95fr; gap:36px; align-items:center; }
+    .eyebrow { color:var(--accent); letter-spacing:.16em; text-transform:uppercase; font-size:12px; font-weight:700; margin-bottom:16px; }
+    h1 { font-family:Oswald,sans-serif; font-size:clamp(40px, 7vw, 80px); line-height:.95; font-weight:600; }
+    .lead { margin:22px 0 28px; color:var(--muted); max-width:44ch; font-size:18px; }
+    h2 { font-family:Oswald,sans-serif; font-size:clamp(32px, 5vw, 48px); font-weight:600; margin-bottom:8px; }
+    .section { padding:24px 0 64px; }
+    .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+    .service { background:var(--card); border:1px solid var(--line); border-radius:20px; padding:22px; }
+    .service h3 { font-size:17px; margin-bottom:8px; font-weight:600; line-height:1.35; }
+    .cat { color:var(--muted); font-size:12px; margin-bottom:8px; letter-spacing:.02em; }
+    .price { color:var(--accent); margin-top:12px; font-weight:700; }
+    .ph { display:inline-block; font-size:11px; letter-spacing:.04em; padding:2px 8px; border-radius:999px; border:1px dashed var(--accent); color:var(--ink); background:transparent; }
+    footer { border-top:1px solid var(--line); padding:32px 0 48px; color:var(--muted); font-size:13px; }
+    img { max-width:100%; height:auto; display:block; }
+    .hero-photo, .shot img { object-fit:cover; width:100%; }
+    .hero-photo { border-radius:24px; height:min(520px, 70vw); width:100%; background:var(--card); }
+    .gallery { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; }
+    .shot { margin:0; background:transparent; }
+    .shot img { border-radius:16px; aspect-ratio:4/3; background:var(--card); }
+    .shot figcaption { color:var(--muted); font-size:12px; margin-top:8px; line-height:1.4; }
+    .hint { font-size:13px; color:var(--muted); margin-top:6px; }
+    .facts { display:grid; gap:0; }
+    .facts .row { display:grid; grid-template-columns:140px 1fr; gap:12px; padding:10px 0; border-bottom:1px solid var(--line); }
+    .facts dt { color:var(--muted); font-size:13px; }
+    .facts dd { margin:0; }
+    .note { color:var(--muted); font-size:14px; margin:0 0 20px; max-width:75ch; }
+    .hero-actions, .cta-row { display:flex; flex-wrap:wrap; gap:10px; }
+    .panel { background:var(--card); border:1px solid var(--line); border-radius:24px; padding:8px 28px 20px; }
+    @media (max-width:900px) {
+      .gallery { grid-template-columns:repeat(2,1fr); }
+      .facts .row { grid-template-columns:1fr; gap:2px; }
+    }
+    @media (max-width:800px) {
+      nav { display:none; }
+      .hero, .grid { grid-template-columns:1fr; }
+      .hero { padding-top:36px; }
+      .nav .demo { display:none; }
+    }
+    </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="logo">Восьмёрка</div>
+      <span class="demo">демо-концепт</span>
+      <nav>
+        <a href="#gallery">Фото</a>
+        <a href="#services">Услуги</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a class="btn" href="https://wa.me/79804539554" target="_blank" rel="noopener">Написать</a>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Велосервис · м. Первомайская</p>
+        <h1>Чиним велосипеды<br>на Парковой.</h1>
+        <p class="lead">Велосервис «Восьмёрка» на 9-й Парковой улице, 5, корп. 2. Техническое обслуживание и ремонт — цены с карточки Яндекс Карт.</p>
+        <div class="hero-actions">
+          <a class="btn" href="tel:+79804539554">+7 (980) 453-95-54</a>
+          <a class="btn ghost" href="https://wa.me/79804539554" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="btn ghost" href="https://t.me/Dtrstm7" target="_blank" rel="noopener">@Dtrstm7</a>
+          <a class="btn ghost" href="https://yandex.ru/maps/org/bicycle_service_eight/62707286766/" target="_blank" rel="noopener">Маршрут</a>
+        </div>
+      </div>
+      <img class="hero-photo" src="img/01-interior-workshop-mechanic.jpg" alt="Мастерская: механик за верстаком, велосипед на стойке, синие стойки и стена с инструментом." />
+    </section>
+
+    <section class="section" id="gallery">
+      <h2>Мастерская</h2>
+      <p class="note">Фото с официальной галереи карточки Яндекс Карт этого адреса. Стоковые и сгенерированные снимки не использовались.</p>
+      <div class="gallery">
+        <figure class="shot"><img src="img/01-interior-workshop-mechanic.jpg" alt="Мастерская: механик за верстаком, велосипед на стойке, синие стойки и стена с инструментом." loading="lazy" width="1280" height="960" /><figcaption>Мастерская: механик за верстаком, велосипед на стойке, синие стойки и стена с инструментом.</figcaption></figure><figure class="shot"><img src="img/02-interior-workshop-aisle.jpg" alt="Проход мастерской: велосипеды на стойках, синий рабочий стол и стеллажи вдоль стен." loading="lazy" width="1280" height="960" /><figcaption>Проход мастерской: велосипеды на стойках, синий рабочий стол и стеллажи вдоль стен.</figcaption></figure><figure class="shot"><img src="img/03-interior-hall-logo.jpg" alt="Общий вид зала хранения и ремонта, на стене логотип «ВОСЬМЁРКА»." loading="lazy" width="960" height="1280" /><figcaption>Общий вид зала хранения и ремонта, на стене логотип «ВОСЬМЁРКА».</figcaption></figure><figure class="shot"><img src="img/04-interior-bike-storage.jpg" alt="Зал с велосипедами на настенных кронштейнах, колесо под потолком." loading="lazy" width="1280" height="960" /><figcaption>Зал с велосипедами на настенных кронштейнах, колесо под потолком.</figcaption></figure><figure class="shot"><img src="img/05-interior-tool-wall.jpg" alt="Рабочая зона: стена с инструментом, верстак и велосипед на стойке." loading="lazy" width="1280" height="960" /><figcaption>Рабочая зона: стена с инструментом, верстак и велосипед на стойке.</figcaption></figure><figure class="shot"><img src="img/06-facade-courtyard.jpg" alt="Двор и одноэтажная пристройка, где расположен велосервис, летом у входа." loading="lazy" width="1280" height="960" /><figcaption>Двор и одноэтажная пристройка, где расположен велосервис, летом у входа.</figcaption></figure><figure class="shot"><img src="img/07-entrance-door.jpg" alt="Входная дверь в мастерскую с вывеской сервиса на сером фасаде." loading="lazy" width="1280" height="960" /><figcaption>Входная дверь в мастерскую с вывеской сервиса на сером фасаде.</figcaption></figure><figure class="shot"><img src="img/08-work-wheel.jpg" alt="Пример работы: мастер ремонтирует колесо на верстаке." loading="lazy" width="1280" height="960" /><figcaption>Пример работы: мастер ремонтирует колесо на верстаке.</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <h2>Услуги и цены</h2>
+      <p class="note">Подборка работ с вкладки «Товары и услуги» карточки Яндекс Карт. На карте есть и другие позиции, включая запчасти.</p>
+      <div class="grid">
+        <article class="service"><div class="cat">Комплексные услуги</div><h3>Базовое техническое обслуживание велосипеда</h3><div class="price">2 500 ₽</div></article><article class="service"><div class="cat">Комплексные услуги</div><h3>Комплексное техническое обслуживание велосипеда</h3><div class="price">7 500 ₽</div></article><article class="service"><div class="cat">Комплексные услуги</div><h3>Полное техническое обслуживание велосипеда</h3><div class="price">11 500 ₽</div></article><article class="service"><div class="cat">Сборка велосипеда</div><h3>Полная сборка велосипеда</h3><div class="price">7 500 ₽ / 1 шт.</div></article><article class="service"><div class="cat">Обслуживание тормозной системы</div><h3>Регулировка дискового тормоза</h3><div class="price">650 ₽</div></article><article class="service"><div class="cat">Обслуживание тормозной системы</div><h3>Замена тормозных колодок</h3><div class="price">800 ₽</div></article><article class="service"><div class="cat">Переключение скоростей</div><h3>Задний переключатель. Настройка</h3><div class="price">650 ₽ / 1 шт.</div></article><article class="service"><div class="cat">Переключение скоростей</div><h3>Передний переключатель. Настройка</h3><div class="price">650 ₽</div></article><article class="service"><div class="cat">Обслуживание трансмиссии</div><h3>Обслуживание трансмиссии</h3><div class="price">1 199 ₽ / 1 шт.</div></article><article class="service"><div class="cat">Сборка и центровка колес</div><h3>Исправление восьмерки</h3><div class="price">500 ₽ / 1 шт.</div></article><article class="service"><div class="cat">Сборка и центровка колес</div><h3>Сборка колеса</h3><div class="price">2 500 ₽ / 1 шт.</div></article><article class="service"><div class="cat">Рулевое Управление</div><h3>Переборка рулевой колонки</h3><div class="price">1 800 ₽</div></article><article class="service"><div class="cat">Педали</div><h3>Замена педалей</h3><div class="price">300 ₽ / 1 шт.</div></article><article class="service"><div class="cat">Обслуживание подвески</div><h3>Переборка воздушной вилки</h3><div class="price">4 000 ₽</div></article><article class="service"><div class="cat">Аксессуары / навесное оборудование</div><h3>Установка/замена седла</h3><div class="price">500 ₽ / 1 шт.</div></article><article class="service"><div class="cat">Сборка велосипеда</div><h3>Нестандартные работы (нормо-час)</h3><div class="price">2 000 ₽</div></article>
+      </div>
+    </section>
+
+    <section class="section" id="contacts">
+      <h2>Контакты</h2>
+      <div class="panel"><dl class='facts'><div class='row'><dt>Адрес</dt><dd>Москва, 9-я Парковая улица, 5, корп. 2, 105043</div><div class='row'><dt>Метро</dt><dd>м. Первомайская (520 м), м. Измайловская (1</div><div class='row'><dt>Телефон</dt><dd><a href="tel:+79804539554">+7 (980) 453-95-54</a> <span class='hint'>(администратор)</span></div><div class='row'><dt>WhatsApp</dt><dd><a href="https://wa.me/79804539554" target="_blank" rel="noopener">написать</a></div><div class='row'><dt>Telegram</dt><dd><a href="https://t.me/Dtrstm7" target="_blank" rel="noopener">@Dtrstm7</a></div><div class='row'><dt>Email</dt><dd><span class="ph">«уточняется»</span></div><div class='row'><dt>Часы</dt><dd>Ежедневно 11:00–21:00</div><div class='row'><dt>Карта</dt><dd><a href="https://yandex.ru/maps/org/bicycle_service_eight/62707286766/" target="_blank" rel="noopener">Яндекс Карты</a></div><div class='row'><dt>Онлайн-запись</dt><dd><a href="https://vosmerka-9-ja-parkovaja-ulitsa.clients.site/" target="_blank" rel="noopener">витрина clients.site</a></div></dl></div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">Это демо-концепт лендинга, не официальный сайт заведения. На странице только данные из открытых карточек (Яндекс Карты), собранные 30.11.2026. Позиции без подтверждённой цены помечены «уточняется».</div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex,nofollow" />
+  <title>Гильгрум — зоосалон на улице Крупской, 11</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Karla:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#f7f3ec;--ink:#2b2620;--muted:#6e675d;--line:#e4ddd2;--accent:#3a5c4a;--accent2:#2a4436;--card:#fffdf8;--header:rgba(247,243,236,.92);--btn-ink:#fff; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    html { scroll-behavior:smooth; }
+    body { font-family:Karla,system-ui,sans-serif; background:var(--bg); color:var(--ink); line-height:1.55; }
+    a { color:var(--accent); }
+    .wrap { width:min(1120px, calc(100% - 32px)); margin:0 auto; }
+    header { position:sticky; top:0; z-index:20; backdrop-filter:blur(14px); background:var(--header); border-bottom:1px solid var(--line); }
+    .nav { display:flex; align-items:center; justify-content:space-between; padding:14px 0; gap:16px; }
+    .logo { font-family:"Libre Baskerville",serif; font-size:22px; letter-spacing:.04em; text-decoration:none; color:var(--ink); line-height:1.15; }
+    .logo span { color:var(--accent); }
+    .demo { font-size:11px; letter-spacing:.04em; color:var(--muted); border:1px solid var(--line); padding:3px 8px; border-radius:999px; white-space:nowrap; }
+    nav a { color:var(--muted); text-decoration:none; font-size:14px; margin-left:22px; }
+    nav a:hover { color:var(--ink); }
+    .btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; background:var(--accent); color:var(--btn-ink); text-decoration:none; font-weight:700; padding:12px 18px; border-radius:999px; }
+    .btn.ghost { background:transparent; color:var(--ink); border:1px solid var(--line); font-weight:600; }
+    .hero { padding:56px 0 40px; display:grid; grid-template-columns:1.05fr .95fr; gap:36px; align-items:center; }
+    .eyebrow { color:var(--accent); letter-spacing:.16em; text-transform:uppercase; font-size:12px; font-weight:700; margin-bottom:16px; }
+    h1 { font-family:"Libre Baskerville",serif; font-size:clamp(40px, 7vw, 80px); line-height:.95; font-weight:600; }
+    .lead { margin:22px 0 28px; color:var(--muted); max-width:44ch; font-size:18px; }
+    h2 { font-family:"Libre Baskerville",serif; font-size:clamp(32px, 5vw, 48px); font-weight:600; margin-bottom:8px; }
+    .section { padding:24px 0 64px; }
+    .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+    .service { background:var(--card); border:1px solid var(--line); border-radius:20px; padding:22px; }
+    .service h3 { font-size:17px; margin-bottom:8px; font-weight:600; line-height:1.35; }
+    .cat { color:var(--muted); font-size:12px; margin-bottom:8px; letter-spacing:.02em; }
+    .price { color:var(--accent); margin-top:12px; font-weight:700; }
+    .ph { display:inline-block; font-size:11px; letter-spacing:.04em; padding:2px 8px; border-radius:999px; border:1px dashed var(--accent); color:var(--ink); background:transparent; }
+    footer { border-top:1px solid var(--line); padding:32px 0 48px; color:var(--muted); font-size:13px; }
+    img { max-width:100%; height:auto; display:block; }
+    .hero-photo, .shot img { object-fit:cover; width:100%; }
+    .hero-photo { border-radius:24px; height:min(520px, 70vw); width:100%; background:var(--card); }
+    .gallery { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; }
+    .shot { margin:0; background:transparent; }
+    .shot img { border-radius:16px; aspect-ratio:4/3; background:var(--card); }
+    .shot figcaption { color:var(--muted); font-size:12px; margin-top:8px; line-height:1.4; }
+    .hint { font-size:13px; color:var(--muted); margin-top:6px; }
+    .facts { display:grid; gap:0; }
+    .facts .row { display:grid; grid-template-columns:140px 1fr; gap:12px; padding:10px 0; border-bottom:1px solid var(--line); }
+    .facts dt { color:var(--muted); font-size:13px; }
+    .facts dd { margin:0; }
+    .note { color:var(--muted); font-size:14px; margin:0 0 20px; max-width:75ch; }
+    .hero-actions, .cta-row { display:flex; flex-wrap:wrap; gap:10px; }
+    .panel { background:var(--card); border:1px solid var(--line); border-radius:24px; padding:8px 28px 20px; }
+    @media (max-width:900px) {
+      .gallery { grid-template-columns:repeat(2,1fr); }
+      .facts .row { grid-template-columns:1fr; gap:2px; }
+    }
+    @media (max-width:800px) {
+      nav { display:none; }
+      .hero, .grid { grid-template-columns:1fr; }
+      .hero { padding-top:36px; }
+      .nav .demo { display:none; }
+    }
+    </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="logo">Гильгрум</div>
+      <span class="demo">демо-концепт</span>
+      <nav>
+        <a href="#gallery">Фото</a>
+        <a href="#services">Услуги</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a class="btn" href="https://wa.me/79998325214" target="_blank" rel="noopener">Записаться</a>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Зоосалон · груминг · м. Вавиловская</p>
+        <h1>Груминг на<br>улице Крупской, 11.</h1>
+        <p class="lead">Гильгрум (Gilgroom) на улице Крупской, 11. Цены груминга собак и кошек — с карточки Яндекс Карт этой точки.</p>
+        <div class="hero-actions">
+          <a class="btn" href="tel:+79998325214">+7 (999) 832-52-14</a>
+          <a class="btn ghost" href="https://wa.me/79998325214" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="btn ghost" href="https://t.me/Sanmonella" target="_blank" rel="noopener">@Sanmonella</a>
+          <a class="btn ghost" href="https://yandex.ru/maps/org/gilgroom/106851602376/" target="_blank" rel="noopener">Маршрут</a>
+        </div>
+      </div>
+      <img class="hero-photo" src="img/01-interior-grooming-room.jpg" alt="Мойка и груминг-зона: синий стол, ванна, шкафы и аквариум на стене." />
+    </section>
+
+    <section class="section" id="gallery">
+      <h2>Салон и работы</h2>
+      <p class="note">Фото с официальной галереи карточки Яндекс Карт этого адреса. Стоковые и сгенерированные снимки не использовались.</p>
+      <div class="gallery">
+        <figure class="shot"><img src="img/01-interior-grooming-room.jpg" alt="Мойка и груминг-зона: синий стол, ванна, шкафы и аквариум на стене." loading="lazy" width="960" height="1280" /><figcaption>Мойка и груминг-зона: синий стол, ванна, шкафы и аквариум на стене.</figcaption></figure><figure class="shot"><img src="img/02-interior-grooming-table.jpg" alt="Стол для груминга, настенная перекладина с поводками и инструмент." loading="lazy" width="818" height="1277" /><figcaption>Стол для груминга, настенная перекладина с поводками и инструмент.</figcaption></figure><figure class="shot"><img src="img/03-facade-address.jpg" alt="Табличка «Крупской, 11» на доме, где расположен салон — эта точка, не другой адрес." loading="lazy" width="1279" height="720" /><figcaption>Табличка «Крупской, 11» на доме, где расположен салон — эта точка, не другой адрес.</figcaption></figure><figure class="shot"><img src="img/04-facade-entrance.jpg" alt="Вход в кирпичное здание, над дверью вывеска «ЗООСАЛОН»." loading="lazy" width="848" height="1280" /><figcaption>Вход в кирпичное здание, над дверью вывеска «ЗООСАЛОН».</figcaption></figure><figure class="shot"><img src="img/05-facade-zoosalon-sign.jpg" alt="Крупно вывеска «ЗООСАЛОН» над входом, кондиционер и информационная табличка." loading="lazy" width="960" height="1280" /><figcaption>Крупно вывеска «ЗООСАЛОН» над входом, кондиционер и информационная табличка.</figcaption></figure><figure class="shot"><img src="img/06-work-staff-dog.jpg" alt="Пример работы: мастер салона с большой собакой после груминга." loading="lazy" width="1080" height="1080" /><figcaption>Пример работы: мастер салона с большой собакой после груминга.</figcaption></figure><figure class="shot"><img src="img/07-work-pomeranian.jpg" alt="Пример работы: шпиц после груминга на столе." loading="lazy" width="960" height="1280" /><figcaption>Пример работы: шпиц после груминга на столе.</figcaption></figure><figure class="shot"><img src="img/08-work-yorkie.jpg" alt="Пример работы: йорк после стрижки в зале салона (зелёный пол той же мастерской)." loading="lazy" width="1080" height="1101" /><figcaption>Пример работы: йорк после стрижки в зале салона (зелёный пол той же мастерской).</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <h2>Услуги и цены</h2>
+      <p class="note">Подборка с карточки Яндекс Карт адреса Крупской, 11. На карте полный прайс разбит по породам и весу; часть позиций имеет надбавку «от N кг».</p>
+      <div class="grid">
+        <article class="service"><div class="cat">Груминг / Декоративные породы</div><h3>Груминг йоркширского терьера (до 4 кг)</h3><div class="price">3 900 ₽</div></article><article class="service"><div class="cat">Груминг / Средние породы</div><h3>Груминг немецкого шпица (померанский) (до 6 кг)</h3><div class="price">4 700 ₽</div></article><article class="service"><div class="cat">Груминг / Малые породы</div><h3>Груминг мопса (до 8 кг)</h3><div class="price">3 700 ₽</div></article><article class="service"><div class="cat">Груминг / Декоративные породы</div><h3>Груминг чихуахуа (до 3 кг)</h3><div class="price">3 200 ₽</div></article><article class="service"><div class="cat">Груминг / Средние породы</div><h3>Груминг вельш корги пемброк (до 15 кг)</h3><div class="price">4 300 ₽</div></article><article class="service"><div class="cat">Груминг / Декоративные породы</div><h3>Груминг той-пуделя (до 28 см)</h3><div class="price">5 000 ₽</div></article><article class="service"><div class="cat">Груминг / Декоративные породы</div><h3>Груминг бишона (до 7 кг)</h3><div class="price">5 500 ₽</div></article><article class="service"><div class="cat">Груминг / Декоративные породы</div><h3>Груминг мальтийской болонки (до 4 кг)</h3><div class="price">3 900 ₽</div></article><article class="service"><div class="cat">Груминг кошек</div><h3>Груминг сфинкса (до 7 кг)</h3><div class="price">4 000 ₽</div></article><article class="service"><div class="cat">Груминг кошек</div><h3>Стрижка кошек (до 5 кг)</h3><div class="price">4 000 ₽</div></article><article class="service"><div class="cat">Груминг / Дополнительные услуги</div><h3>Стрижка когтей + подпиливае</h3><div class="price">600 ₽</div></article><article class="service"><div class="cat">Груминг / Выставочный груминг</div><h3>Выставочный груминг той-пуделя (до 28 см)</h3><div class="price">6 800 ₽</div></article>
+      </div>
+    </section>
+
+    <section class="section" id="contacts">
+      <h2>Контакты</h2>
+      <div class="panel"><dl class='facts'><div class='row'><dt>Адрес</dt><dd>Москва, улица Крупской, 11, 119331</div><div class='row'><dt>Метро</dt><dd>м. Вавиловская (1, 03 км)</div><div class='row'><dt>Телефон</dt><dd><a href="tel:+79998325214">+7 (999) 832-52-14</a></div><div class='row'><dt>WhatsApp</dt><dd><a href="https://wa.me/79998325214" target="_blank" rel="noopener">написать</a></div><div class='row'><dt>Telegram</dt><dd><a href="https://t.me/Sanmonella" target="_blank" rel="noopener">@Sanmonella</a> <span class='hint'>(для записи; на карточке также канал @gilgroom1)</span></div><div class='row'><dt>Email</dt><dd><span class="ph">«уточняется»</span></div><div class='row'><dt>Часы</dt><dd>Ежедневно 11:00–22:00</div><div class='row'><dt>Карта</dt><dd><a href="https://yandex.ru/maps/org/gilgroom/106851602376/" target="_blank" rel="noopener">Яндекс Карты</a></div><div class='row'><dt>Онлайн-запись</dt><dd><a href="https://gilgroom.clients.site/" target="_blank" rel="noopener">витрина clients.site</a></div></dl></div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">Это демо-концепт лендинга, не официальный сайт заведения. На странице только данные из открытых карточек (Яндекс Карты), собранные 30.11.2026. Позиции без подтверждённой цены помечены «уточняется».</div>
+  </footer>
+</body>
+</html>

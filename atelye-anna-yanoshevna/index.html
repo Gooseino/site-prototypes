@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex,nofollow" />
+  <title>Ателье Анна Яношевна — пошив и ремонт одежды, Кунцево</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#f6f1ea;--ink:#2c241c;--muted:#74685c;--line:#e4d8cc;--accent:#6b3a32;--accent2:#8a4e44;--card:#fffcf8;--header:rgba(246,241,234,.92);--btn-ink:#fff; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    html { scroll-behavior:smooth; }
+    body { font-family:"Schibsted Grotesk",system-ui,sans-serif; background:var(--bg); color:var(--ink); line-height:1.55; }
+    a { color:var(--accent); }
+    .wrap { width:min(1120px, calc(100% - 32px)); margin:0 auto; }
+    header { position:sticky; top:0; z-index:20; backdrop-filter:blur(14px); background:var(--header); border-bottom:1px solid var(--line); }
+    .nav { display:flex; align-items:center; justify-content:space-between; padding:14px 0; gap:16px; }
+    .logo { font-family:"Cormorant Garamond",serif; font-size:22px; letter-spacing:.04em; text-decoration:none; color:var(--ink); line-height:1.15; }
+    .logo span { color:var(--accent); }
+    .demo { font-size:11px; letter-spacing:.04em; color:var(--muted); border:1px solid var(--line); padding:3px 8px; border-radius:999px; white-space:nowrap; }
+    nav a { color:var(--muted); text-decoration:none; font-size:14px; margin-left:22px; }
+    nav a:hover { color:var(--ink); }
+    .btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; background:var(--accent); color:var(--btn-ink); text-decoration:none; font-weight:700; padding:12px 18px; border-radius:999px; }
+    .btn.ghost { background:transparent; color:var(--ink); border:1px solid var(--line); font-weight:600; }
+    .hero { padding:56px 0 40px; display:grid; grid-template-columns:1.05fr .95fr; gap:36px; align-items:center; }
+    .eyebrow { color:var(--accent); letter-spacing:.16em; text-transform:uppercase; font-size:12px; font-weight:700; margin-bottom:16px; }
+    h1 { font-family:"Cormorant Garamond",serif; font-size:clamp(40px, 7vw, 80px); line-height:.95; font-weight:600; }
+    .lead { margin:22px 0 28px; color:var(--muted); max-width:44ch; font-size:18px; }
+    h2 { font-family:"Cormorant Garamond",serif; font-size:clamp(32px, 5vw, 48px); font-weight:600; margin-bottom:8px; }
+    .section { padding:24px 0 64px; }
+    .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+    .service { background:var(--card); border:1px solid var(--line); border-radius:20px; padding:22px; }
+    .service h3 { font-size:17px; margin-bottom:8px; font-weight:600; line-height:1.35; }
+    .cat { color:var(--muted); font-size:12px; margin-bottom:8px; letter-spacing:.02em; }
+    .price { color:var(--accent); margin-top:12px; font-weight:700; }
+    .ph { display:inline-block; font-size:11px; letter-spacing:.04em; padding:2px 8px; border-radius:999px; border:1px dashed var(--accent); color:var(--ink); background:transparent; }
+    footer { border-top:1px solid var(--line); padding:32px 0 48px; color:var(--muted); font-size:13px; }
+    img { max-width:100%; height:auto; display:block; }
+    .hero-photo, .shot img { object-fit:cover; width:100%; }
+    .hero-photo { border-radius:24px; height:min(520px, 70vw); width:100%; background:var(--card); }
+    .gallery { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; }
+    .shot { margin:0; background:transparent; }
+    .shot img { border-radius:16px; aspect-ratio:4/3; background:var(--card); }
+    .shot figcaption { color:var(--muted); font-size:12px; margin-top:8px; line-height:1.4; }
+    .hint { font-size:13px; color:var(--muted); margin-top:6px; }
+    .facts { display:grid; gap:0; }
+    .facts .row { display:grid; grid-template-columns:140px 1fr; gap:12px; padding:10px 0; border-bottom:1px solid var(--line); }
+    .facts dt { color:var(--muted); font-size:13px; }
+    .facts dd { margin:0; }
+    .note { color:var(--muted); font-size:14px; margin:0 0 20px; max-width:75ch; }
+    .hero-actions, .cta-row { display:flex; flex-wrap:wrap; gap:10px; }
+    .panel { background:var(--card); border:1px solid var(--line); border-radius:24px; padding:8px 28px 20px; }
+    @media (max-width:900px) {
+      .gallery { grid-template-columns:repeat(2,1fr); }
+      .facts .row { grid-template-columns:1fr; gap:2px; }
+    }
+    @media (max-width:800px) {
+      nav { display:none; }
+      .hero, .grid { grid-template-columns:1fr; }
+      .hero { padding-top:36px; }
+      .nav .demo { display:none; }
+    }
+    </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="logo">Анна Яношевна</div>
+      <span class="demo">демо-концепт</span>
+      <nav>
+        <a href="#gallery">Фото</a>
+        <a href="#services">Услуги</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a class="btn" href="https://wa.me/79151518398" target="_blank" rel="noopener">Написать</a>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Ателье · м. Молодёжная</p>
+        <h1>Пошив и ремонт<br>одежды на Кунцевской.</h1>
+        <p class="lead">Ателье Анна Яношевна, Кунцевская улица, 4, корп. 1, подъезд 3, вход 1. Цены — с карточки Яндекс Карт; часть позиций указана «от».</p>
+        <div class="hero-actions">
+          <a class="btn" href="tel:+79255093086">+7 (925) 509-30-86</a>
+          <a class="btn ghost" href="https://wa.me/79151518398" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="btn ghost" href="https://t.me/anna_yanoshevna" target="_blank" rel="noopener">@anna_yanoshevna (канал)</a>
+          <a class="btn ghost" href="https://yandex.ru/maps/org/atelier_anna_yanoshevna/202662022490/" target="_blank" rel="noopener">Маршрут</a>
+        </div>
+      </div>
+      <img class="hero-photo" src="img/01-interior-sewing.jpg" alt="Швейный цех: оверлок и швейная машина, рулоны тканей и нитки на стене." />
+    </section>
+
+    <section class="section" id="gallery">
+      <h2>Ателье</h2>
+      <p class="note">Фото с официальной галереи карточки Яндекс Карт этого адреса. Стоковые и сгенерированные снимки не использовались.</p>
+      <div class="gallery">
+        <figure class="shot"><img src="img/01-interior-sewing.jpg" alt="Швейный цех: оверлок и швейная машина, рулоны тканей и нитки на стене." loading="lazy" width="1280" height="853" /><figcaption>Швейный цех: оверлок и швейная машина, рулоны тканей и нитки на стене.</figcaption></figure><figure class="shot"><img src="img/02-interior-fitting.jpg" alt="Примерочная/ожидание: диван, стеллажи с тканями и нитками, кондиционер." loading="lazy" width="1280" height="853" /><figcaption>Примерочная/ожидание: диван, стеллажи с тканями и нитками, кондиционер.</figcaption></figure><figure class="shot"><img src="img/03-interior-atelier.jpg" alt="Рабочая комната ателье: диван, вешалки с одеждой и материалы." loading="lazy" width="1280" height="853" /><figcaption>Рабочая комната ателье: диван, вешалки с одеждой и материалы.</figcaption></figure><figure class="shot"><img src="img/04-facade-sign.jpg" alt="Фасад с вывеской «АТЕЛЬЕ», стеклянный козырёк и вход." loading="lazy" width="1280" height="960" /><figcaption>Фасад с вывеской «АТЕЛЬЕ», стеклянный козырёк и вход.</figcaption></figure><figure class="shot"><img src="img/05-facade-building.jpg" alt="Дом, в котором расположено ателье: зелёная вывеска «АТЕЛЬЕ» на фасаде." loading="lazy" width="960" height="720" /><figcaption>Дом, в котором расположено ателье: зелёная вывеска «АТЕЛЬЕ» на фасаде.</figcaption></figure><figure class="shot"><img src="img/06-work-black-dress.jpg" alt="Пример работы: чёрное платье с орнаментом на манекене на фоне розовых обоев." loading="lazy" width="960" height="1280" /><figcaption>Пример работы: чёрное платье с орнаментом на манекене на фоне розовых обоев.</figcaption></figure><figure class="shot"><img src="img/07-work-print-dress.jpg" alt="Пример работы: светлое платье с принтом на манекене." loading="lazy" width="960" height="1280" /><figcaption>Пример работы: светлое платье с принтом на манекене.</figcaption></figure><figure class="shot"><img src="img/08-work-blue-suit.jpg" alt="Пример работы: голубой костюм (жакет и юбка) на манекене." loading="lazy" width="960" height="1280" /><figcaption>Пример работы: голубой костюм (жакет и юбка) на манекене.</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <h2>Услуги и цены</h2>
+      <p class="note">Прайс с карточки Яндекс Карт. Для услуги «Укоротить брюки» указана цена Яндекса — 900 ₽ (на витрине Taplink встречается «от 800 ₽»).</p>
+      <div class="grid">
+        <article class="service"><div class="cat">Ремонт одежды</div><h3>Укоротить брюки</h3><div class="price">от 900 ₽</div></article><article class="service"><div class="cat">Ремонт одежды</div><h3>Укоротить юбку</h3><div class="price">от 1 500 ₽ / 1 шт.</div></article><article class="service"><div class="cat">Ремонт одежды</div><h3>Укоротить рукава в рубашке</h3><div class="price">от 1 200 ₽</div></article><article class="service"><div class="cat">Ремонт</div><h3>Штопка джинсов</h3><div class="price">от 800 ₽</div></article><article class="service"><div class="cat">Ремонт одежды</div><h3>Замена молнии в брюках</h3><div class="price">от 1 500 ₽</div></article><article class="service"><div class="cat">Ремонт одежды</div><h3>Замена молнии в куртке</h3><div class="price">от 4 000 ₽</div></article><article class="service"><h3>Ремонт трикотажа</h3><div class="price">от 4 000 ₽</div></article><article class="service"><div class="cat">Ремонт одежды</div><h3>Ремонт военной формы</h3><div class="price">от 400 ₽ / 1 шт.</div></article><article class="service"><div class="cat">Пошив изделий</div><h3>Майка (пошив)</h3><div class="price">от 12 000 ₽</div></article><article class="service"><div class="cat">Пошив изделий</div><h3>Блуза (пошив)</h3><div class="price">от 25 000 ₽</div></article><article class="service"><div class="cat">Пошив изделий</div><h3>Юбка (пошив)</h3><div class="price">от 19 000 ₽</div></article><article class="service"><div class="cat">Пошив изделий</div><h3>Брюки класик (пошив)</h3><div class="price">от 22 000 ₽</div></article><article class="service"><div class="cat">Пошив изделий</div><h3>Платье (пошив)</h3><div class="price">от 30 000 ₽</div></article><article class="service"><div class="cat">Пошив изделий</div><h3>Жакет на подкладке (пошив)</h3><div class="price">от 50 000 ₽</div></article><article class="service"><div class="cat">Пошив изделий</div><h3>Пальто (пошив)</h3><div class="price">от 65 000 ₽</div></article><article class="service"><div class="cat">Пошив изделий</div><h3>Комбинезон (пошив)</h3><div class="price">от 35 000 ₽</div></article><article class="service"><div class="cat">Укоротить низ шубы</div><h3>Ремонт меховых изделий</h3><div class="price">от 18 000 ₽</div></article><article class="service"><div class="cat">Укоротить рукава (Натуральный мех)</div><h3>Ремонт меховых изделий</h3><div class="price">от 12 000 ₽</div></article>
+      </div>
+    </section>
+
+    <section class="section" id="contacts">
+      <h2>Контакты</h2>
+      <div class="panel"><dl class='facts'><div class='row'><dt>Адрес</dt><dd>Москва, Кунцевская улица, 4, корп. 1, подъезд 3, вход 1, 121351</div><div class='row'><dt>Метро</dt><dd>м. Молодёжная (1, 28 км)</div><div class='row'><dt>Телефон</dt><dd><a href="tel:+79255093086">+7 (925) 509-30-86</a> <span class='hint'>(публичный телефон)</span></div><div class='row'><dt>WhatsApp</dt><dd><a href="https://wa.me/79151518398" target="_blank" rel="noopener">написать</a></div><div class='row'><dt>Telegram</dt><dd><a href="https://t.me/anna_yanoshevna" target="_blank" rel="noopener">@anna_yanoshevna</a> <span class='hint'>(канал)</span></div><div class='row'><dt>Email</dt><dd><span class="ph">«уточняется»</span></div><div class='row'><dt>Часы</dt><dd>Ежедневно 10:00–20:00</div><div class='row'><dt>Карта</dt><dd><a href="https://yandex.ru/maps/org/atelier_anna_yanoshevna/202662022490/" target="_blank" rel="noopener">Яндекс Карты</a></div><div class='row'><dt>Онлайн-запись</dt><dd><a href="https://taplink.cc/anna_yanoshevna" target="_blank" rel="noopener">Taplink</a></div><div class='row'><dt>Instagram</dt><dd><a href="https://instagram.com/anna_yanoshevna/" target="_blank" rel="noopener">instagram.com/anna_yanoshevna/</a></div><div class='row'><dt>ВКонтакте</dt><dd><a href="https://vk.ru/annayanoshevna" target="_blank" rel="noopener">vk.ru/annayanoshevna</a></div></dl></div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">Это демо-концепт лендинга, не официальный сайт заведения. На странице только данные из открытых карточек (Яндекс Карты, Taplink), собранные 30.11.2026. Позиции без подтверждённой цены помечены «уточняется».</div>
+  </footer>
+</body>
+</html>

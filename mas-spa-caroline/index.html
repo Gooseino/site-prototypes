@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex,nofollow" />
+  <title>Mas &amp; Spa Кэролайн — массаж и SPA на Академика Глушко</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#1a1218;--ink:#f6eee8;--muted:#c9b4b8;--line:#3a2a32;--accent:#e4b7a0;--accent2:#f0d4c4;--card:#24181f;--header:rgba(26,18,24,.88);--btn-ink:#2a1718; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    html { scroll-behavior:smooth; }
+    body { font-family:Manrope,system-ui,sans-serif; background:var(--bg); color:var(--ink); line-height:1.55; }
+    a { color:var(--accent); }
+    .wrap { width:min(1120px, calc(100% - 32px)); margin:0 auto; }
+    header { position:sticky; top:0; z-index:20; backdrop-filter:blur(14px); background:var(--header); border-bottom:1px solid var(--line); }
+    .nav { display:flex; align-items:center; justify-content:space-between; padding:14px 0; gap:16px; }
+    .logo { font-family:"Cormorant Garamond",serif; font-size:22px; letter-spacing:.04em; text-decoration:none; color:var(--ink); line-height:1.15; }
+    .logo span { color:var(--accent); }
+    .demo { font-size:11px; letter-spacing:.04em; color:var(--muted); border:1px solid var(--line); padding:3px 8px; border-radius:999px; white-space:nowrap; }
+    nav a { color:var(--muted); text-decoration:none; font-size:14px; margin-left:22px; }
+    nav a:hover { color:var(--ink); }
+    .btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; background:var(--accent); color:var(--btn-ink); text-decoration:none; font-weight:700; padding:12px 18px; border-radius:999px; }
+    .btn.ghost { background:transparent; color:var(--ink); border:1px solid var(--line); font-weight:600; }
+    .hero { padding:56px 0 40px; display:grid; grid-template-columns:1.05fr .95fr; gap:36px; align-items:center; }
+    .eyebrow { color:var(--accent); letter-spacing:.16em; text-transform:uppercase; font-size:12px; font-weight:700; margin-bottom:16px; }
+    h1 { font-family:"Cormorant Garamond",serif; font-size:clamp(40px, 7vw, 80px); line-height:.95; font-weight:600; }
+    .lead { margin:22px 0 28px; color:var(--muted); max-width:44ch; font-size:18px; }
+    h2 { font-family:"Cormorant Garamond",serif; font-size:clamp(32px, 5vw, 48px); font-weight:600; margin-bottom:8px; }
+    .section { padding:24px 0 64px; }
+    .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+    .service { background:var(--card); border:1px solid var(--line); border-radius:20px; padding:22px; }
+    .service h3 { font-size:17px; margin-bottom:8px; font-weight:600; line-height:1.35; }
+    .cat { color:var(--muted); font-size:12px; margin-bottom:8px; letter-spacing:.02em; }
+    .price { color:var(--accent); margin-top:12px; font-weight:700; }
+    .ph { display:inline-block; font-size:11px; letter-spacing:.04em; padding:2px 8px; border-radius:999px; border:1px dashed var(--accent); color:var(--ink); background:transparent; }
+    footer { border-top:1px solid var(--line); padding:32px 0 48px; color:var(--muted); font-size:13px; }
+    img { max-width:100%; height:auto; display:block; }
+    .hero-photo, .shot img { object-fit:cover; width:100%; }
+    .hero-photo { border-radius:24px; height:min(520px, 70vw); width:100%; background:var(--card); }
+    .gallery { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; }
+    .shot { margin:0; background:transparent; }
+    .shot img { border-radius:16px; aspect-ratio:4/3; background:var(--card); }
+    .shot figcaption { color:var(--muted); font-size:12px; margin-top:8px; line-height:1.4; }
+    .hint { font-size:13px; color:var(--muted); margin-top:6px; }
+    .facts { display:grid; gap:0; }
+    .facts .row { display:grid; grid-template-columns:140px 1fr; gap:12px; padding:10px 0; border-bottom:1px solid var(--line); }
+    .facts dt { color:var(--muted); font-size:13px; }
+    .facts dd { margin:0; }
+    .note { color:var(--muted); font-size:14px; margin:0 0 20px; max-width:75ch; }
+    .hero-actions, .cta-row { display:flex; flex-wrap:wrap; gap:10px; }
+    .panel { background:var(--card); border:1px solid var(--line); border-radius:24px; padding:8px 28px 20px; }
+    @media (max-width:900px) {
+      .gallery { grid-template-columns:repeat(2,1fr); }
+      .facts .row { grid-template-columns:1fr; gap:2px; }
+    }
+    @media (max-width:800px) {
+      nav { display:none; }
+      .hero, .grid { grid-template-columns:1fr; }
+      .hero { padding-top:36px; }
+      .nav .demo { display:none; }
+    }
+    </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="logo">Mas & Spa <span>Caroline</span></div>
+      <span class="demo">демо-концепт</span>
+      <nav>
+        <a href="#gallery">Фото</a>
+        <a href="#services">Услуги</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a class="btn" href="https://wa.me/79801882258" target="_blank" rel="noopener">Записаться</a>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">СПА и массаж · м. Бульвар Дмитрия Донского</p>
+        <h1>Тепло, тишина<br>и восстановление.</h1>
+        <p class="lead">Салон Mas &amp; Spa Кэролайн на улице Академика Глушко, 6. Массаж и SPA-программы — цены с карточки Яндекс Карт этого адреса.</p>
+        <div class="hero-actions">
+          <a class="btn" href="tel:+79801882258">+7 (980) 188-22-58</a>
+          <a class="btn ghost" href="https://wa.me/79801882258" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="btn ghost" href="https://t.me/+79801882258" target="_blank" rel="noopener">Telegram</a>
+          <a class="btn ghost" href="https://yandex.ru/maps/org/mas_spa_caroline/111355764895/" target="_blank" rel="noopener">Маршрут</a>
+        </div>
+      </div>
+      <img class="hero-photo" src="img/01-interior-massage-room.jpg" alt="Интерьер массажного кабинета: кушетка, розово-фиолетовая подсветка, халат на вешалке и полки с косметикой." />
+    </section>
+
+    <section class="section" id="gallery">
+      <h2>Кабинеты и зона отдыха</h2>
+      <p class="note">Фото с официальной галереи карточки Яндекс Карт этого адреса. Стоковые и сгенерированные снимки не использовались.</p>
+      <div class="gallery">
+        <figure class="shot"><img src="img/01-interior-massage-room.jpg" alt="Интерьер массажного кабинета: кушетка, розово-фиолетовая подсветка, халат на вешалке и полки с косметикой." loading="lazy" width="1280" height="720" /><figcaption>Интерьер массажного кабинета: кушетка, розово-фиолетовая подсветка, халат на вешалке и полки с косметикой.</figcaption></figure><figure class="shot"><img src="img/02-interior-bamboo-room.jpg" alt="Кабинет с бамбуковым панно на стене, массажной кушеткой и зелёной подсветкой." loading="lazy" width="1280" height="720" /><figcaption>Кабинет с бамбуковым панно на стене, массажной кушеткой и зелёной подсветкой.</figcaption></figure><figure class="shot"><img src="img/03-interior-cedar-barrel.jpg" alt="СПА-зона: кедровая фитобочка (офуро) в нише с синей неоновой подсветкой и каменной плиткой." loading="lazy" width="973" height="1280" /><figcaption>СПА-зона: кедровая фитобочка (офуро) в нише с синей неоновой подсветкой и каменной плиткой.</figcaption></figure><figure class="shot"><img src="img/04-interior-cosmetics-shelf.jpg" alt="Стеллаж с свёрнутыми полотенцами, косметикой и тёплой подсветкой (логотип Caroline на кадре)." loading="lazy" width="960" height="1280" /><figcaption>Стеллаж с свёрнутыми полотенцами, косметикой и тёплой подсветкой (логотип Caroline на кадре).</figcaption></figure><figure class="shot"><img src="img/05-facade-sign.jpg" alt="Фасад и вывеска «МАССАЖ &amp; СПА Caroline» над входом, из окна видна фиолетовая подсветка зала." loading="lazy" width="1280" height="1238" /><figcaption>Фасад и вывеска «МАССАЖ &amp; СПА Caroline» над входом, из окна видна фиолетовая подсветка зала.</figcaption></figure><figure class="shot"><img src="img/06-work-massage.jpg" alt="Пример работы: массаж в кабинете с бамбуковым панно (тот же интерьер, что на фото кабинета)." loading="lazy" width="960" height="1280" /><figcaption>Пример работы: массаж в кабинете с бамбуковым панно (тот же интерьер, что на фото кабинета).</figcaption></figure><figure class="shot"><img src="img/07-interior-tea-lounge.jpg" alt="Зона отдыха: плетёные кресла, чайный столик и подсвеченный бамбуковый элемент на стене." loading="lazy" width="720" height="1280" /><figcaption>Зона отдыха: плетёные кресла, чайный столик и подсвеченный бамбуковый элемент на стене.</figcaption></figure><figure class="shot"><img src="img/08-interior-tropical-room.jpg" alt="Кабинет с тропическими обоями, светлой шторой и кушеткой (логотип Caroline на кадре)." loading="lazy" width="720" height="1280" /><figcaption>Кабинет с тропическими обоями, светлой шторой и кушеткой (логотип Caroline на кадре).</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <h2>Услуги и цены</h2>
+      <p class="note">Прайс с вкладки «Товары и услуги» карточки Яндекс Карт. Базовые цены массажа — актуальные позиции Яндекса (не акции с витрины clients.site).</p>
+      <div class="grid">
+        <article class="service"><div class="cat">Массаж</div><h3>Классический / Расслабляющий oil-массаж</h3><div class="price">2 400 ₽ / 50 мин</div></article><article class="service"><div class="cat">Массаж</div><h3>Комбинированный массаж</h3><div class="price">2 600 ₽ / 50 мин</div></article><article class="service"><div class="cat">Массаж</div><h3>Лимфодренажный массаж</h3><div class="price">2 600 ₽ / 50 мин</div></article><article class="service"><div class="cat">Массаж</div><h3>Антицеллюлитный массаж</h3><div class="price">2 600 ₽ / 50 мин</div></article><article class="service"><div class="cat">Массаж</div><h3>Массаж ШВЗ и спины</h3><div class="price">2 000 ₽ / 30 мин</div></article><article class="service"><div class="cat">Массаж</div><h3>Массаж отдельных зон</h3><div class="price">2 000 ₽ / 30 мин</div></article><article class="service"><div class="cat">Парный массаж</div><h3>Парный массаж «Relax для двоих»</h3><div class="price">5 000 ₽ / 50 мин</div></article><article class="service"><div class="cat">SPA-программы для одного и двоих</div><h3>SPA-программа «Очищение и питание» 90 минут</h3><div class="price">3 300 ₽ / 90 мин</div></article><article class="service"><div class="cat">SPA-программы для одного и двоих</div><h3>SPA-программа «Путь к лёгкости» 90 минут</h3><div class="price">4 000 ₽ / 90 мин</div></article><article class="service"><div class="cat">SPA-программы для одного и двоих</div><h3>SPA-программа «Caroline SPA» 130 минут</h3><div class="price">5 500 ₽ / 130 мин</div></article><article class="service"><div class="cat">SPA-программы для одного и двоих</div><h3>SPA-программа «Гармония» 120 минут</h3><div class="price">5 000 ₽ / 120 мин</div></article><article class="service"><div class="cat">SPA-программы для одного и двоих</div><h3>SPA-программа «Шоколадное наслаждение» 150 минут</h3><div class="price">5 500 ₽ / 150 мин</div></article><article class="service"><div class="cat">SPA-программы для одного и двоих</div><h3>SPA-программа для мужчин «Relax for man» 150 минут</h3><div class="price">5 500 ₽ / 150 мин</div></article><article class="service"><div class="cat">SPA-программы для одного и двоих</div><h3>SPA-программа для двоих «Идеальная пара» 150 минут</h3><div class="price">8 000 ₽ / 150 мин</div></article><article class="service"><div class="cat">SPA-программы для одного и двоих</div><h3>SPA-программа для двоих «Девичник» 150 минут</h3><div class="price">10 000 ₽ / 150 мин</div></article><article class="service"><div class="cat">SPA-программы для одного и двоих</div><h3>SPA-программа для двоих «Королевский SPA» 180 минут</h3><div class="price">12 000 ₽ / 180 мин</div></article>
+      </div>
+    </section>
+
+    <section class="section" id="contacts">
+      <h2>Контакты</h2>
+      <div class="panel"><dl class='facts'><div class='row'><dt>Адрес</dt><dd>Москва, улица Академика Глушко, 6, 117216</div><div class='row'><dt>Метро</dt><dd>м. Бульвар Дмитрия Донского (740 м), м. Улица Старокачаловская (790 м)</div><div class='row'><dt>Телефон</dt><dd><a href="tel:+79801882258">+7 (980) 188-22-58</a> <span class='hint'>(администратор)</span></div><div class='row'><dt>WhatsApp</dt><dd><a href="https://wa.me/79801882258" target="_blank" rel="noopener">написать</a></div><div class='row'><dt>Telegram</dt><dd><a href="https://t.me/+79801882258" target="_blank" rel="noopener">+7 980 188-22-58</a></div><div class='row'><dt>Email</dt><dd><span class="ph">«уточняется»</span></div><div class='row'><dt>Часы</dt><dd>Ежедневно 09:00–23:30</div><div class='row'><dt>Карта</dt><dd><a href="https://yandex.ru/maps/org/mas_spa_caroline/111355764895/" target="_blank" rel="noopener">Яндекс Карты</a></div><div class='row'><dt>Онлайн-запись</dt><dd><a href="https://massage-spa-caroline.clients.site/" target="_blank" rel="noopener">витрина clients.site</a></div><div class='row'><dt>MAX</dt><dd><a href="https://max.ru/u/f9LHodD0cOK1G9se9z8JmpYZnxO6rcuVA13Qc2G96z9oaqRXRw3IWoGSoM0" target="_blank" rel="noopener">профиль</a></div></dl></div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">Это демо-концепт лендинга, не официальный сайт заведения. На странице только данные из открытых карточек (Яндекс Карты), собранные 30.11.2026. Позиции без подтверждённой цены помечены «уточняется».</div>
+  </footer>
+</body>
+</html>

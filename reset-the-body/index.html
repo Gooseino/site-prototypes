@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex,nofollow" />
+  <title>Reset The Body — массаж на Нижнем Кисельном</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#efeee9;--ink:#2a2724;--muted:#6b6660;--line:#ddd8cf;--accent:#8a5a44;--accent2:#6c4030;--card:#f9f8f4;--header:rgba(239,238,233,.92);--btn-ink:#fff; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    html { scroll-behavior:smooth; }
+    body { font-family:Outfit,system-ui,sans-serif; background:var(--bg); color:var(--ink); line-height:1.55; }
+    a { color:var(--accent); }
+    .wrap { width:min(1120px, calc(100% - 32px)); margin:0 auto; }
+    header { position:sticky; top:0; z-index:20; backdrop-filter:blur(14px); background:var(--header); border-bottom:1px solid var(--line); }
+    .nav { display:flex; align-items:center; justify-content:space-between; padding:14px 0; gap:16px; }
+    .logo { font-family:"Cormorant Garamond",serif; font-size:22px; letter-spacing:.04em; text-decoration:none; color:var(--ink); line-height:1.15; }
+    .logo span { color:var(--accent); }
+    .demo { font-size:11px; letter-spacing:.04em; color:var(--muted); border:1px solid var(--line); padding:3px 8px; border-radius:999px; white-space:nowrap; }
+    nav a { color:var(--muted); text-decoration:none; font-size:14px; margin-left:22px; }
+    nav a:hover { color:var(--ink); }
+    .btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; background:var(--accent); color:var(--btn-ink); text-decoration:none; font-weight:700; padding:12px 18px; border-radius:999px; }
+    .btn.ghost { background:transparent; color:var(--ink); border:1px solid var(--line); font-weight:600; }
+    .hero { padding:56px 0 40px; display:grid; grid-template-columns:1.05fr .95fr; gap:36px; align-items:center; }
+    .eyebrow { color:var(--accent); letter-spacing:.16em; text-transform:uppercase; font-size:12px; font-weight:700; margin-bottom:16px; }
+    h1 { font-family:"Cormorant Garamond",serif; font-size:clamp(40px, 7vw, 80px); line-height:.95; font-weight:600; }
+    .lead { margin:22px 0 28px; color:var(--muted); max-width:44ch; font-size:18px; }
+    h2 { font-family:"Cormorant Garamond",serif; font-size:clamp(32px, 5vw, 48px); font-weight:600; margin-bottom:8px; }
+    .section { padding:24px 0 64px; }
+    .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+    .service { background:var(--card); border:1px solid var(--line); border-radius:20px; padding:22px; }
+    .service h3 { font-size:17px; margin-bottom:8px; font-weight:600; line-height:1.35; }
+    .cat { color:var(--muted); font-size:12px; margin-bottom:8px; letter-spacing:.02em; }
+    .price { color:var(--accent); margin-top:12px; font-weight:700; }
+    .ph { display:inline-block; font-size:11px; letter-spacing:.04em; padding:2px 8px; border-radius:999px; border:1px dashed var(--accent); color:var(--ink); background:transparent; }
+    footer { border-top:1px solid var(--line); padding:32px 0 48px; color:var(--muted); font-size:13px; }
+    img { max-width:100%; height:auto; display:block; }
+    .hero-photo, .shot img { object-fit:cover; width:100%; }
+    .hero-photo { border-radius:24px; height:min(520px, 70vw); width:100%; background:var(--card); }
+    .gallery { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; }
+    .shot { margin:0; background:transparent; }
+    .shot img { border-radius:16px; aspect-ratio:4/3; background:var(--card); }
+    .shot figcaption { color:var(--muted); font-size:12px; margin-top:8px; line-height:1.4; }
+    .hint { font-size:13px; color:var(--muted); margin-top:6px; }
+    .facts { display:grid; gap:0; }
+    .facts .row { display:grid; grid-template-columns:140px 1fr; gap:12px; padding:10px 0; border-bottom:1px solid var(--line); }
+    .facts dt { color:var(--muted); font-size:13px; }
+    .facts dd { margin:0; }
+    .note { color:var(--muted); font-size:14px; margin:0 0 20px; max-width:75ch; }
+    .hero-actions, .cta-row { display:flex; flex-wrap:wrap; gap:10px; }
+    .panel { background:var(--card); border:1px solid var(--line); border-radius:24px; padding:8px 28px 20px; }
+    @media (max-width:900px) {
+      .gallery { grid-template-columns:repeat(2,1fr); }
+      .facts .row { grid-template-columns:1fr; gap:2px; }
+    }
+    @media (max-width:800px) {
+      nav { display:none; }
+      .hero, .grid { grid-template-columns:1fr; }
+      .hero { padding-top:36px; }
+      .nav .demo { display:none; }
+    }
+    </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="logo">Reset The Body</div>
+      <span class="demo">демо-концепт</span>
+      <nav>
+        <a href="#gallery">Фото</a>
+        <a href="#services">Услуги</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a class="btn" href="https://wa.me/79933584018" target="_blank" rel="noopener">Записаться</a>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Массаж и телесная практика · м. Трубная</p>
+        <h1>Reset The Body<br>на Кисельном.</h1>
+        <p class="lead">Центр Reset The Body, Нижний Кисельный переулок, 4. Массаж, талассо и уходы — цены с карточки Яндекс Карт.</p>
+        <div class="hero-actions">
+          <a class="btn" href="tel:+79933584018">+7 (993) 358-40-18</a>
+          <a class="btn ghost" href="https://wa.me/79933584018" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="btn ghost" href="https://t.me/welcome_resetthebody" target="_blank" rel="noopener">@welcome_resetthebody</a>
+          <a class="btn ghost" href="https://yandex.ru/maps/org/reset_the_body/103177553680/" target="_blank" rel="noopener">Маршрут</a>
+        </div>
+      </div>
+      <img class="hero-photo" src="img/01-interior-massage-room.jpg" alt="Массажный кабинет: кушетка, тёплый свет, оливковые стены." />
+    </section>
+
+    <section class="section" id="gallery">
+      <h2>Пространство</h2>
+      <p class="note">Фото с официальной галереи карточки Яндекс Карт этого адреса. Стоковые и сгенерированные снимки не использовались.</p>
+      <div class="gallery">
+        <figure class="shot"><img src="img/01-interior-massage-room.jpg" alt="Массажный кабинет: кушетка, тёплый свет, оливковые стены." loading="lazy" width="1280" height="855" /><figcaption>Массажный кабинет: кушетка, тёплый свет, оливковые стены.</figcaption></figure><figure class="shot"><img src="img/02-interior-treatment.jpg" alt="Кабинет с кушеткой в розовом белье, аппаратом и раковиной у окна." loading="lazy" width="983" height="1280" /><figcaption>Кабинет с кушеткой в розовом белье, аппаратом и раковиной у окна.</figcaption></figure><figure class="shot"><img src="img/03-interior-brand-wall.jpg" alt="Стойка с надписью RESET THE BODY на стене, кофемашина, зеркало и растения." loading="lazy" width="976" height="1280" /><figcaption>Стойка с надписью RESET THE BODY на стене, кофемашина, зеркало и растения.</figcaption></figure><figure class="shot"><img src="img/04-interior-waiting.jpg" alt="Уголок ожидания: плетёное кресло, чайник и растение." loading="lazy" width="1280" height="855" /><figcaption>Уголок ожидания: плетёное кресло, чайник и растение.</figcaption></figure><figure class="shot"><img src="img/05-interior-studio.jpg" alt="Общий кадр кабинета с логотипом на стене, кушеткой и белой стойкой." loading="lazy" width="855" height="1280" /><figcaption>Общий кадр кабинета с логотипом на стене, кушеткой и белой стойкой.</figcaption></figure><figure class="shot"><img src="img/06-facade-street.jpg" alt="Фасад здания со стороны улицы, вход с чёрным цоколем и стеклянными дверями." loading="lazy" width="960" height="720" /><figcaption>Фасад здания со стороны улицы, вход с чёрным цоколем и стеклянными дверями.</figcaption></figure><figure class="shot"><img src="img/07-entrance.jpg" alt="Входная группа: стеклянные двери, крыльцо и чёрно-бежевый фасад." loading="lazy" width="960" height="720" /><figcaption>Входная группа: стеклянные двери, крыльцо и чёрно-бежевый фасад.</figcaption></figure><figure class="shot"><img src="img/08-facade-doors.jpg" alt="Фасад и вход в салон, вид чуть сбоку вдоль улицы." loading="lazy" width="960" height="1280" /><figcaption>Фасад и вход в салон, вид чуть сбоку вдоль улицы.</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <h2>Услуги и цены</h2>
+      <p class="note">Прайс с вкладки «Товары и услуги» карточки Яндекс Карт. У части процедур цена зависит от длительности — указан вариант с карточки.</p>
+      <div class="grid">
+        <article class="service"><div class="cat">Анти-стресс (телесная терапия)</div><h3>Reset-методика (работа с височно-нижнечелюстным суставом и моделирование лица)</h3><div class="price">5 000 ₽ / 1 ч</div></article><article class="service"><div class="cat">Анти-стресс (телесная терапия)</div><h3>Остеопластика от телесного терапевта (мануальная эстетическая коррекция лица и тела)</h3><div class="price">7 500 ₽ / 1 ч</div></article><article class="service"><div class="cat">Спа-процедура. обертывание, талассотерапия</div><h3>Обертывание - пеленание (косметика STYX)</h3><div class="price">5 500 ₽</div></article><article class="service"><div class="cat">Спа-процедура. обертывание, талассотерапия</div><h3>Талассо Магнезиум - индивидуальный массаж тела</h3><div class="price">6 500 ₽ / 1,5 ч</div></article><article class="service"><div class="cat">Спа-процедура. обертывание, талассотерапия</div><h3>Программа Талассо Магнезиум (массаж тела + обертывание + чайная церемония)</h3><div class="price">9 500 ₽ / 2,5 ч</div></article><article class="service"><div class="cat">Уходовые программы для лица Montibello</div><h3>Уход для лица OXYGEN (Дыхание кожи)</h3><div class="price">8 500 ₽ / 1,5 ч</div></article><article class="service"><div class="cat">Уходовые программы для лица Montibello</div><h3>Уход для лица VITA C (Сияние кожи)</h3><div class="price">8 500 ₽ / 1,5 ч</div></article><article class="service"><div class="cat">Эстетика лица</div><h3>Альгинатная маска по типу кожи (дополнение к процедуре)</h3><div class="price">1 500 ₽ / 30 мин</div></article><article class="service"><div class="cat">Эстетика лица</div><h3>Тейпирование (дополнение к процедуре)</h3><div class="price">500 ₽ / 10 мин</div></article><article class="service"><div class="cat">Анти-стресс (телесная терапия)</div><h3>Остеопластика от телесного терапевта (мануальная эстетическая коррекция лица и тела)</h3><div class="price">9 000 ₽ / 1,5 ч</div></article><article class="service"><div class="cat">Спа-процедура. обертывание, талассотерапия</div><h3>Талассо Магнезиум - индивидуальный массаж тела</h3><div class="price">8 000 ₽ / 2 ч</div></article>
+      </div>
+    </section>
+
+    <section class="section" id="contacts">
+      <h2>Контакты</h2>
+      <div class="panel"><dl class='facts'><div class='row'><dt>Адрес</dt><dd>Москва, Нижний Кисельный переулок, 4, 107031</div><div class='row'><dt>Метро</dt><dd>м. Трубная (450 м), м. Кузнецкий Мост (510 м)</div><div class='row'><dt>Телефон</dt><dd><a href="tel:+79933584018">+7 (993) 358-40-18</a></div><div class='row'><dt>WhatsApp</dt><dd><a href="https://wa.me/79933584018" target="_blank" rel="noopener">написать</a></div><div class='row'><dt>Telegram</dt><dd><a href="https://t.me/welcome_resetthebody" target="_blank" rel="noopener">@welcome_resetthebody</a></div><div class='row'><dt>Email</dt><dd><span class="ph">«уточняется»</span></div><div class='row'><dt>Часы</dt><dd>Ежедневно 10:00–22:00</div><div class='row'><dt>Карта</dt><dd><a href="https://yandex.ru/maps/org/reset_the_body/103177553680/" target="_blank" rel="noopener">Яндекс Карты</a></div><div class='row'><dt>Онлайн-запись</dt><dd><a href="https://taplink.cc/reset_the_body" target="_blank" rel="noopener">Taplink</a> · <a href="https://n1297703.yclients.ru/" target="_blank" rel="noopener">YClients</a></div></dl></div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">Это демо-концепт лендинга, не официальный сайт заведения. На странице только данные из открытых карточек (Яндекс Карты, Taplink), собранные 30.11.2026. Позиции без подтверждённой цены помечены «уточняется».</div>
+  </footer>
+</body>
+</html>
