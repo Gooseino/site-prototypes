@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex" />
+  <title>NO ONE ELSE — салон красоты на Нижегородской</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#f7f1ea; --ink:#2a2118; --muted:#7a6d62; --line:#e6d9cc; --rose:#8a3d3d; --card:#fffdf9; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:"Schibsted Grotesk",system-ui,sans-serif; background:var(--bg); color:var(--ink); line-height:1.6; }
+    a { color:var(--rose); }
+    .wrap { width:min(1080px, calc(100% - 32px)); margin:0 auto; }
+    .ph { border:1px dashed #a9847a; color:#6a3d35; background:#f3e4dc; }
+    header { display:flex; justify-content:space-between; align-items:center; padding:22px 0; }
+    .logo { font-family:"Cormorant Garamond",serif; font-size:22px; letter-spacing:.16em; text-decoration:none; color:var(--ink); }
+    .btn { background:var(--ink); color:#fff; text-decoration:none; padding:11px 18px; border-radius:999px; font-size:14px; font-weight:500; display:inline-flex; }
+    .btn.light { background:transparent; color:var(--ink); border:1px solid var(--line); }
+    .hero { text-align:center; padding:36px 0 24px; }
+    .hero p.kicker { letter-spacing:.2em; text-transform:uppercase; font-size:12px; color:var(--rose); margin-bottom:16px; }
+    h1 { font-family:"Cormorant Garamond",serif; font-size:clamp(48px, 9vw, 92px); line-height:.9; font-weight:500; }
+    .hero .lead { max-width:40ch; margin:18px auto 0; color:var(--muted); font-size:18px; }
+    .hero-photo-wrap { margin:32px auto 0; max-width:860px; }
+    .hero-photo { border-radius:28px; height:480px; }
+    h2 { font-family:"Cormorant Garamond",serif; font-size:40px; font-weight:500; text-align:center; margin-bottom:12px; }
+    .section { padding:28px 0 48px; }
+    .grid, .services { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; }
+    .service { background:var(--card); border:1px solid var(--line); padding:22px 20px; border-radius:18px; }
+    .service h3 { font-family:"Cormorant Garamond",serif; font-size:24px; font-weight:500; margin-bottom:6px; }
+    .service p { color:var(--muted); font-size:14px; }
+    .price { color:var(--rose); }
+    .panel { background:var(--card); border:1px solid var(--line); border-radius:24px; padding:8px 28px 20px; }
+    .note { text-align:center; margin-left:auto; margin-right:auto; }
+    footer { text-align:center; color:var(--muted); font-size:13px; padding:0 0 48px; }
+    
+    img { max-width:100%; height:auto; display:block; }
+    .hero-photo, .shot img { object-fit:cover; width:100%; }
+    .hero-photo { border-radius:24px; height:min(560px, 70vw); width:100%; }
+    .gallery { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; }
+    .shot { margin:0; background:transparent; }
+    .shot img { border-radius:16px; aspect-ratio:4/3; background:#222; }
+    .shot figcaption { color:var(--muted); font-size:12px; margin-top:8px; line-height:1.4; }
+    .ph { display:inline-block; font-size:11px; letter-spacing:.04em; padding:2px 8px; border-radius:999px; }
+    .hint { font-size:13px; color:var(--muted); margin-top:8px; }
+    .facts { display:grid; gap:0; }
+    .facts .row { display:grid; grid-template-columns:140px 1fr; gap:12px; padding:10px 0; border-bottom:1px solid var(--line); }
+    .facts dt { color:var(--muted); font-size:13px; }
+    .facts dd { margin:0; }
+    .note { color:var(--muted); font-size:14px; margin:0 0 20px; max-width:70ch; }
+    .price { margin-top:12px; font-weight:700; }
+    .hero-actions, .cta-row { display:flex; flex-wrap:wrap; gap:10px; }
+    @media (max-width:900px) { .gallery { grid-template-columns:repeat(2,1fr); } .facts .row { grid-template-columns:1fr; gap:2px; } }
+
+    .shot img { background:#efe6dc; }
+    @media (max-width:800px) { .grid, .services { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <a class="logo" href="#">NO ONE ELSE</a>
+    <a class="btn" href="https://n999382.yclients.com/" target="_blank" rel="noopener">Записаться</a>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <p class="kicker">Салон красоты · м. Нижегородская</p>
+      <h1>Маникюр, ресницы,<br>брови.</h1>
+      <p class="lead">Салон на Рязанском проспекте, 3Б. Цены на дизайн ногтей — из превью каталога на Яндекс Картах. Базовые услуги подтверждены, цены по ним пока «уточняется».</p>
+      <div class="hero-actions" style="justify-content:center;margin-top:26px">
+        <a class="btn" href="tel:+79957837221">+7 (995) 783-72-21</a>
+        <a class="btn light" href="https://wa.me/79957837221" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="btn light" href="https://t.me/NOONEELSE_1" target="_blank" rel="noopener">Telegram</a>
+        <a class="btn light" href="https://n999382.yclients.com/" target="_blank" rel="noopener">YClients</a>
+      </div>
+      <div class="hero-photo-wrap">
+        <img class="hero-photo" src="img/08-manicure-salon.jpg" alt="Пример красного маникюра, на фоне мебель зала (аспект: Manicure)." />
+      </div>
+    </section>
+
+    <section class="section" id="gallery">
+      <h2>Работы</h2>
+      <p class="note">Фото из официальной галереи карточки Яндекс Карт этого салона (работы с логотипом NOE; интерьер — на заднем плане отдельных кадров). Отдельных пустых интерьеров зала в выборке почти не было.</p>
+      <div class="gallery">
+        <figure class="shot "><img src="img/01-eyelash-work.jpg" alt="Пример работы по ресницам, на кадре логотип NOE Beauty Salon (аспекты: Eyelash care, Eyelash extension)." loading="lazy" width="721" height="1280" /><figcaption>Пример работы по ресницам, на кадре логотип NOE Beauty Salon (аспекты: Eyelash care, Eyelash extension).</figcaption></figure>
+<figure class="shot "><img src="img/02-manicure-red.jpg" alt="Пример маникюра: красное покрытие на квадратной форме." loading="lazy" width="1042" height="1170" /><figcaption>Пример маникюра: красное покрытие на квадратной форме.</figcaption></figure>
+<figure class="shot "><img src="img/03-pedicure-white.jpg" alt="Пример педикюра: светлое покрытие, в кадре логотип NOE (аспект: Pedicure)." loading="lazy" width="721" height="1280" /><figcaption>Пример педикюра: светлое покрытие, в кадре логотип NOE (аспект: Pedicure).</figcaption></figure>
+<figure class="shot "><img src="img/04-eyelash-closeup.jpg" alt="Крупный план работы по ресницам с логотипом NOE (аспекты: Eyelash care, Eyelash extension)." loading="lazy" width="721" height="1280" /><figcaption>Крупный план работы по ресницам с логотипом NOE (аспекты: Eyelash care, Eyelash extension).</figcaption></figure>
+<figure class="shot "><img src="img/05-manicure-white.jpg" alt="Пример маникюра: белое покрытие, квадратная форма." loading="lazy" width="970" height="1280" /><figcaption>Пример маникюра: белое покрытие, квадратная форма.</figcaption></figure>
+<figure class="shot "><img src="img/06-manicure-french.jpg" alt="Пример маникюра: светлый френч/дизайн на руках с кольцом." loading="lazy" width="1084" height="1280" /><figcaption>Пример маникюра: светлый френч/дизайн на руках с кольцом.</figcaption></figure>
+<figure class="shot "><img src="img/07-manicure-interior.jpg" alt="Пример маникюра; на фоне виден интерьер салона (аспект: Manicure)." loading="lazy" width="720" height="1280" /><figcaption>Пример маникюра; на фоне виден интерьер салона (аспект: Manicure).</figcaption></figure>
+<figure class="shot "><img src="img/08-manicure-salon.jpg" alt="Пример красного маникюра, на фоне мебель зала (аспект: Manicure)." loading="lazy" width="960" height="1280" /><figcaption>Пример красного маникюра, на фоне мебель зала (аспект: Manicure).</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <h2>Услуги и цены</h2>
+      <p class="note">На карточке заявлен каталог из 172 позиций (источник — Yandex Booking / YClients). Ниже только то, что удалось считать: превью дизайна ногтей с ценами и перечень базовых услуг без цен. Поле «классический маникюр с покрытием 1,3–4 ₽» на карточке выглядит ошибочным и на сайт не вынесено. Полный прайс YClients в открытом доступе получить не удалось.</p>
+      <div class="grid">
+        <article class="service "><h3>Бэби бумер | 10 ногтей</h3><p>Элегантная вариация французского маникюра с мягким градиентом, плавно переходящим от нежно-розового или нюдового основания к белым кончикам. 
+
+Это стиль «френч-омбре», который выглядит натурально, изысканно и подходит для любой длины и формы ногтей.</p><div class="price">700 ₽</div></article>
+<article class="service "><h3>Кошачий глаз | стемпинг | 10 ногтей</h3><div class="price">700 ₽</div></article>
+<article class="service "><h3>Базовый дизайн | 10 ногтей</h3><div class="price">500 ₽</div></article>
+<article class="service "><h3>Блестки | 10 ногтей</h3><div class="price">500 ₽</div></article>
+<article class="service "><h3>Втирка | 10 ногтей</h3><div class="price">500 ₽</div></article>
+<article class="service "><h3>Горошины | 10 ногтей</h3><div class="price">500 ₽</div></article>
+<article class="service "><h3>Горошины | Сердца | 10 ногтей</h3><div class="price">500 ₽</div></article>
+<article class="service "><h3>Кошачий глаз | 10 ногтей</h3><div class="price">500 ₽</div></article>
+<article class="service "><h3>3Д лапа | 1 ноготь</h3><div class="price">150 ₽</div></article>
+<article class="service "><h3>Базовый дизайн (1 ноготь)</h3><div class="price">50 ₽</div></article>
+<article class="service "><h3>Наращивание ногтей</h3><div class="price"><span class="ph">«уточняется»</span></div></article>
+<article class="service "><h3>Педикюр</h3><div class="price"><span class="ph">«уточняется»</span></div></article>
+<article class="service "><h3>Мужской маникюр/педикюр</h3><div class="price"><span class="ph">«уточняется»</span></div></article>
+<article class="service "><h3>Дизайн ногтей</h3><div class="price"><span class="ph">«уточняется»</span></div></article>
+<article class="service "><h3>Маникюр</h3><div class="price"><span class="ph">«уточняется»</span></div></article>
+<article class="service "><h3>Оформление бровей</h3><div class="price"><span class="ph">«уточняется»</span></div></article>
+<article class="service "><h3>Ламинирование бровей</h3><div class="price"><span class="ph">«уточняется»</span></div></article>
+<article class="service "><h3>Наращивание ресниц</h3><div class="price"><span class="ph">«уточняется»</span></div></article>
+<article class="service "><h3>Ламинирование ресниц</h3><div class="price"><span class="ph">«уточняется»</span></div></article>
+<article class="service "><h3>Макияж</h3><div class="price"><span class="ph">«уточняется»</span></div></article>
+<article class="service "><h3>Укладка</h3><div class="price"><span class="ph">«уточняется»</span></div></article>
+<article class="service "><h3>Перманентный макияж</h3><div class="price"><span class="ph">«уточняется»</span></div></article>
+      </div>
+    </section>
+
+    <section class="section" id="contacts">
+      <h2>Контакты</h2>
+      <div class="panel"><dl class='facts'><div class='row'><dt>Адрес</dt><dd>Москва, Рязанский проспект, 3Б, 109052</dd></div><div class='row'><dt>Метро</dt><dd>Нижегородская — 191 м</dd></div><div class='row'><dt>Телефон</dt><dd><a href="tel:+79957837221">+7 (995) 783-72-21</a></dd></div><div class='row'><dt>WhatsApp</dt><dd><a href="https://wa.me/79957837221" target="_blank" rel="noopener">написать</a></dd></div><div class='row'><dt>Telegram</dt><dd><a href="https://t.me/NOONEELSE_1" target="_blank" rel="noopener">@NOONEELSE_1</a> · <a href="https://t.me/NO_ONE_ELSE_nails" target="_blank" rel="noopener">@NO_ONE_ELSE_nails</a> <span class='hint'>(канал)</span></dd></div><div class='row'><dt>Email</dt><dd><span class="ph">«уточняется»</span></dd></div><div class='row'><dt>Часы</dt><dd>Ежедневно 10:00–22:00</dd></div><div class='row'><dt>Карта</dt><dd><a href="https://yandex.ru/maps/org/no_one_else/229392019797/" target="_blank" rel="noopener">Яндекс Карты</a></dd></div><div class='row'><dt>Онлайн-запись</dt><dd><a href="https://n999382.yclients.com/" target="_blank" rel="noopener">https://n999382.yclients.com/</a></dd></div></dl></div>
+    </section>
+  </main>
+  <footer class="wrap">Прототип лендинга, не официальный сайт заведения. На странице только данные из открытых карточек (Яндекс Карты, витрина clients.site), собранные 30.11.2026. Позиции без подтверждённой цены помечены «уточняется». Ничего никому не отправлялось.</footer>
+</body>
+</html>

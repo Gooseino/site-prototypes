@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex" />
+  <title>Barbers_msk — барбершоп на Мичуринском, Москва</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#0c0b0a; --card:#161311; --ink:#f3ece3; --muted:#b8aa9a; --line:#2a241f; --gold:#d7b377; --gold2:#f0d7a4; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    html { scroll-behavior:smooth; }
+    body { font-family:Manrope,system-ui,sans-serif; background:var(--bg); color:var(--ink); line-height:1.55; }
+    a { color:inherit; }
+    .wrap { width:min(1120px, calc(100% - 32px)); margin:0 auto; }
+    .ph { border:1px dashed #8a6d3b; color:#e8c888; background:#2a1f10; }
+    header { position:sticky; top:0; z-index:20; backdrop-filter:blur(14px); background:rgba(12,11,10,.82); border-bottom:1px solid var(--line); }
+    .nav { display:flex; align-items:center; justify-content:space-between; padding:14px 0; gap:16px; }
+    .logo { font-family:"Bebas Neue",sans-serif; font-size:28px; letter-spacing:.08em; }
+    .logo span { color:var(--gold); }
+    nav a { color:var(--muted); text-decoration:none; font-size:14px; margin-left:22px; }
+    nav a:hover { color:var(--ink); }
+    .btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; background:var(--gold); color:#1a140c; text-decoration:none; font-weight:700; padding:12px 18px; border-radius:999px; }
+    .btn.ghost { background:transparent; color:var(--ink); border:1px solid var(--line); }
+    .hero { padding:56px 0 40px; display:grid; grid-template-columns:1.05fr .95fr; gap:36px; align-items:center; }
+    .eyebrow { color:var(--gold); letter-spacing:.18em; text-transform:uppercase; font-size:12px; font-weight:700; margin-bottom:16px; }
+    h1 { font-family:"Bebas Neue",sans-serif; font-size:clamp(56px, 10vw, 108px); line-height:.86; letter-spacing:.02em; }
+    .lead { margin:22px 0 28px; color:var(--muted); max-width:42ch; font-size:18px; }
+    .hero-card { background:linear-gradient(180deg,#1c1814,#120f0d); border:1px solid var(--line); border-radius:24px; padding:8px 28px 20px; }
+    .hero-card .facts .row { grid-template-columns:110px 1fr; }
+    .hero-card a { color:var(--gold2); }
+    h2 { font-family:"Bebas Neue",sans-serif; font-size:48px; letter-spacing:.04em; margin-bottom:8px; }
+    .section { padding:24px 0 64px; }
+    .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+    .service { background:var(--card); border:1px solid var(--line); border-radius:20px; padding:22px; }
+    .service h3 { font-size:18px; margin-bottom:8px; }
+    .price { color:var(--gold); }
+    footer { border-top:1px solid var(--line); padding:32px 0 48px; color:var(--muted); font-size:13px; }
+    
+    img { max-width:100%; height:auto; display:block; }
+    .hero-photo, .shot img { object-fit:cover; width:100%; }
+    .hero-photo { border-radius:24px; height:min(560px, 70vw); width:100%; }
+    .gallery { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; }
+    .shot { margin:0; background:transparent; }
+    .shot img { border-radius:16px; aspect-ratio:4/3; background:#222; }
+    .shot figcaption { color:var(--muted); font-size:12px; margin-top:8px; line-height:1.4; }
+    .ph { display:inline-block; font-size:11px; letter-spacing:.04em; padding:2px 8px; border-radius:999px; }
+    .hint { font-size:13px; color:var(--muted); margin-top:8px; }
+    .facts { display:grid; gap:0; }
+    .facts .row { display:grid; grid-template-columns:140px 1fr; gap:12px; padding:10px 0; border-bottom:1px solid var(--line); }
+    .facts dt { color:var(--muted); font-size:13px; }
+    .facts dd { margin:0; }
+    .note { color:var(--muted); font-size:14px; margin:0 0 20px; max-width:70ch; }
+    .price { margin-top:12px; font-weight:700; }
+    .hero-actions, .cta-row { display:flex; flex-wrap:wrap; gap:10px; }
+    @media (max-width:900px) { .gallery { grid-template-columns:repeat(2,1fr); } .facts .row { grid-template-columns:1fr; gap:2px; } }
+
+    .hero-photo { border-radius:24px; height:420px; }
+    @media (max-width:800px) {
+      nav { display:none; }
+      .hero, .grid { grid-template-columns:1fr; }
+      .hero { padding-top:36px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="logo">BARBERS<span>_</span>MSK</div>
+      <nav>
+        <a href="#gallery">Фото</a>
+        <a href="#services">Услуги</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a class="btn" href="tel:+79999188869">Записаться</a>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Барбершоп · м. Раменки</p>
+        <h1>Стрижём<br>на совесть.</h1>
+        <p class="lead">Мужские стрижки, борода и уход на Мичуринском проспекте. Цены — с витрины салона и карточки Яндекс Карт.</p>
+        <div class="hero-actions">
+          <a class="btn" href="tel:+79999188869">+7 (999) 918-88-69</a>
+          <a class="btn ghost" href="https://wa.me/79999188869" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="btn ghost" href="https://t.me/barbers_msk69" target="_blank" rel="noopener">Telegram</a>
+          <a class="btn ghost" href="https://yandex.ru/maps/org/barbers_msk/101910156300/" target="_blank" rel="noopener">Маршрут</a>
+        </div>
+      </div>
+      <img class="hero-photo" src="img/01-interior-hall.jpg" alt="Интерьер зала: красные барбер-кресла, кирпичная стена, зеркала с подсветкой и логотип на стене." />
+    </section>
+
+    <section class="section" id="gallery">
+      <h2>Зал и работы</h2>
+      <p class="note">Фото с официальной галереи карточки Яндекс Карт этого адреса. Стоковые и сгенерированные снимки не использовались.</p>
+      <div class="gallery">
+        <figure class="shot "><img src="img/01-interior-hall.jpg" alt="Интерьер зала: красные барбер-кресла, кирпичная стена, зеркала с подсветкой и логотип на стене." loading="lazy" width="1280" height="853" /><figcaption>Интерьер зала: красные барбер-кресла, кирпичная стена, зеркала с подсветкой и логотип на стене.</figcaption></figure>
+<figure class="shot "><img src="img/02-interior-chairs.jpg" alt="Интерьер: два красных кресла у зеркал, кирпичная стена и рабочая зона." loading="lazy" width="852" height="1024" /><figcaption>Интерьер: два красных кресла у зеркал, кирпичная стена и рабочая зона.</figcaption></figure>
+<figure class="shot "><img src="img/03-workstation.jpg" alt="Рабочее место барбера: деревянная стойка, инструменты, зеркало и кирпичная кладка." loading="lazy" width="1280" height="853" /><figcaption>Рабочее место барбера: деревянная стойка, инструменты, зеркало и кирпичная кладка.</figcaption></figure>
+<figure class="shot "><img src="img/04-beard-result.jpg" alt="Пример работы: мужской портрет после стрижки и оформления бороды (аспекты Яндекса: Staff, Barbers, Beard care)." loading="lazy" width="853" height="1280" /><figcaption>Пример работы: мужской портрет после стрижки и оформления бороды (аспекты Яндекса: Staff, Barbers, Beard care).</figcaption></figure>
+<figure class="shot "><img src="img/05-interior-two-stations.jpg" alt="Интерьер зала: два кресла, тёплый деревянный пол, стеллаж с косметикой." loading="lazy" width="1125" height="1118" /><figcaption>Интерьер зала: два кресла, тёплый деревянный пол, стеллаж с косметикой.</figcaption></figure>
+<figure class="shot "><img src="img/06-interior-wide.jpg" alt="Широкий кадр интерьера: кресло у окна, зеркала и стеллажи с продукцией." loading="lazy" width="1280" height="865" /><figcaption>Широкий кадр интерьера: кресло у окна, зеркала и стеллажи с продукцией.</figcaption></figure>
+<figure class="shot "><img src="img/07-beard-service.jpg" alt="Мастер в процессе оформления бороды, на фоне полки с уходовыми средствами (аспекты: Staff, Beard care)." loading="lazy" width="1280" height="960" /><figcaption>Мастер в процессе оформления бороды, на фоне полки с уходовыми средствами (аспекты: Staff, Beard care).</figcaption></figure>
+<figure class="shot "><img src="img/08-haircut.jpg" alt="Работа мастеров: мужская стрижка в зале (аспекты: Staff, Barbers, Haircut)." loading="lazy" width="1125" height="839" /><figcaption>Работа мастеров: мужская стрижка в зале (аспекты: Staff, Barbers, Haircut).</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <h2>Услуги и цены</h2>
+      <p class="note">Прайс с витрины <a href="https://barbersmsk.clients.site/" style="color:var(--gold2)">barbersmsk.clients.site</a> (11 позиций, совпадает с числом в каталоге представителя на Яндексе). На карточке также указан диапазон мужской стрижки: 800–2300 ₽.</p>
+      <div class="grid">
+        <article class="service "><h3>Мужская стрижка у барбера</h3><div class="price">1 600 ₽</div></article>
+<article class="service "><h3>Стрижка у топ-барбера</h3><div class="price">2 000 ₽</div></article>
+<article class="service "><h3>Стрижка ножницами</h3><div class="price">2 300 ₽</div></article>
+<article class="service "><h3>Стрижка под машинку</h3><div class="price">1 000 ₽</div></article>
+<article class="service "><h3>Стрижка папа-сын</h3><div class="price">2 800 ₽</div></article>
+<article class="service "><h3>Детская стрижка</h3><div class="price">1 600 ₽</div></article>
+<article class="service "><h3>Моделирование бороды у топ-барбера</h3><div class="price">1 700 ₽</div></article>
+<article class="service "><h3>Камуфляж бороды и усов</h3><div class="price">1 500 ₽</div></article>
+<article class="service "><h3>Бритье головы опасной бритвой</h3><div class="price">1 600 ₽</div></article>
+<article class="service "><h3>Окантовка головы</h3><div class="price">500 ₽</div></article>
+<article class="service "><h3>Удаление волос из носа</h3><div class="price">300 ₽</div></article>
+      </div>
+    </section>
+
+    <section class="section" id="contacts">
+      <h2>Контакты</h2>
+      <div class="hero-card">
+        <dl class='facts'><div class='row'><dt>Адрес</dt><dd>Москва, Мичуринский проспект, 27к1, 119607</dd></div><div class='row'><dt>Метро</dt><dd>Раменки — 135 м</dd></div><div class='row'><dt>Телефон</dt><dd><a href="tel:+79999188869">+7 (999) 918-88-69</a></dd></div><div class='row'><dt>WhatsApp</dt><dd><a href="https://wa.me/79999188869" target="_blank" rel="noopener">написать</a></dd></div><div class='row'><dt>Telegram</dt><dd><a href="https://t.me/barbers_msk69" target="_blank" rel="noopener">@barbers_msk69</a></dd></div><div class='row'><dt>ВКонтакте</dt><dd><a href="https://vk.ru/barbers_msk" target="_blank" rel="noopener">vk.ru/barbers_msk</a></dd></div><div class='row'><dt>Email</dt><dd><span class="ph">«уточняется»</span></dd></div><div class='row'><dt>Часы</dt><dd>Ежедневно 10:00–22:00</dd></div><div class='row'><dt>Карта</dt><dd><a href="https://yandex.ru/maps/org/barbers_msk/101910156300/" target="_blank" rel="noopener">Яндекс Карты</a></dd></div></dl>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">Прототип лендинга, не официальный сайт заведения. На странице только данные из открытых карточек (Яндекс Карты, витрина clients.site), собранные 30.11.2026. Позиции без подтверждённой цены помечены «уточняется». Ничего никому не отправлялось.</div>
+  </footer>
+</body>
+</html>

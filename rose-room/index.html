@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex" />
+  <title>Rose Room — цветы на Флотской, Москва</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Sora:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#fbf6f2; --ink:#3a2428; --muted:#7a5d62; --line:#eadfd8; --rose:#9c3b4a; --deep:#5c1e28; --card:#fff; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:Sora,system-ui,sans-serif; background:var(--bg); color:var(--ink); line-height:1.6; }
+    a { color:var(--rose); }
+    .wrap { width:min(1080px, calc(100% - 32px)); margin:0 auto; }
+    .ph { border:1px dashed #c48; color:#7a2a3a; background:#f8e6ea; }
+    header { display:flex; justify-content:space-between; align-items:center; padding:20px 0; }
+    .logo { font-family:Fraunces,serif; font-size:26px; color:var(--deep); text-decoration:none; }
+    .btn { background:var(--deep); color:#fff; text-decoration:none; padding:11px 16px; border-radius:999px; font-size:14px; font-weight:500; display:inline-flex; }
+    .btn.ghost { background:transparent; color:var(--deep); border:1px solid var(--line); }
+    .hero { display:grid; grid-template-columns:1fr 1fr; gap:36px; align-items:center; padding:28px 0 20px; }
+    h1 { font-family:Fraunces,serif; font-size:clamp(42px, 8vw, 72px); line-height:1.02; font-weight:500; }
+    .lead { margin-top:16px; color:var(--muted); font-size:18px; max-width:34ch; }
+    .section { padding:32px 0; }
+    h2 { font-family:Fraunces,serif; font-size:36px; font-weight:500; margin-bottom:12px; }
+    .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; }
+    .service { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:20px; }
+    .service h3 { font-family:Fraunces,serif; font-size:24px; font-weight:500; margin-bottom:6px; }
+    .service p { color:var(--muted); font-size:14px; }
+    .price { color:var(--deep); }
+    .panel { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:8px 24px 16px; }
+    footer { color:var(--muted); font-size:13px; padding:20px 0 48px; }
+    
+    img { max-width:100%; height:auto; display:block; }
+    .hero-photo, .shot img { object-fit:cover; width:100%; }
+    .hero-photo { border-radius:24px; height:min(560px, 70vw); width:100%; }
+    .gallery { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; }
+    .shot { margin:0; background:transparent; }
+    .shot img { border-radius:16px; aspect-ratio:4/3; background:#222; }
+    .shot figcaption { color:var(--muted); font-size:12px; margin-top:8px; line-height:1.4; }
+    .ph { display:inline-block; font-size:11px; letter-spacing:.04em; padding:2px 8px; border-radius:999px; }
+    .hint { font-size:13px; color:var(--muted); margin-top:8px; }
+    .facts { display:grid; gap:0; }
+    .facts .row { display:grid; grid-template-columns:140px 1fr; gap:12px; padding:10px 0; border-bottom:1px solid var(--line); }
+    .facts dt { color:var(--muted); font-size:13px; }
+    .facts dd { margin:0; }
+    .note { color:var(--muted); font-size:14px; margin:0 0 20px; max-width:70ch; }
+    .price { margin-top:12px; font-weight:700; }
+    .hero-actions, .cta-row { display:flex; flex-wrap:wrap; gap:10px; }
+    @media (max-width:900px) { .gallery { grid-template-columns:repeat(2,1fr); } .facts .row { grid-template-columns:1fr; gap:2px; } }
+
+    .hero-photo { border-radius:24px; height:440px; }
+    .shot img { background:#efe4dc; }
+    @media (max-width:800px) { .hero, .grid { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <a class="logo" href="#">Rose Room</a>
+    <a class="btn" href="tel:+79267560962">Позвонить</a>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <h1>Цветы на Флотской.</h1>
+        <p class="lead">Точка по адресу Флотская улица, 7с1, этаж 1. На сайте только контакты и цены этой карточки Яндекс Карт — филиал на Карамышевской набережной сюда не подмешивали.</p>
+        <div class="hero-actions" style="margin-top:24px">
+          <a class="btn" href="tel:+79267560962">+7 (926) 756-09-62</a>
+          <a class="btn ghost" href="https://max.ru/u/f9LHodD0cOLZQmI9oALwgUdef1Aer76F2mnY_PSsG6wDQO_sjiGQ7XwRwcs" target="_blank" rel="noopener">MAX</a>
+          <a class="btn ghost" href="https://yandex.ru/maps/org/rose_room/204508437083/" target="_blank" rel="noopener">Маршрут</a>
+        </div>
+      </div>
+      <img class="hero-photo" src="img/01-storefront.jpg" alt="Витрина и вывеска «ЦВЕТЫ &amp; ДЕКОР / ROSE ROOM» в торговом центре." />
+    </section>
+
+    <section class="section" id="gallery">
+      <h2>Витрина и букеты</h2>
+      <p class="note">Фото из официальной галереи карточки Яндекс Карт этой точки: витрина, интерьер и готовые букеты. Снимки другого филиала и стоковые изображения не использовались.</p>
+      <div class="gallery">
+        <figure class="shot "><img src="img/01-storefront.jpg" alt="Витрина и вывеска «ЦВЕТЫ &amp; ДЕКОР / ROSE ROOM» в торговом центре." loading="lazy" width="1280" height="718" /><figcaption>Витрина и вывеска «ЦВЕТЫ &amp; ДЕКОР / ROSE ROOM» в торговом центре.</figcaption></figure>
+<figure class="shot "><img src="img/02-mall-facade.jpg" alt="Фасад точки в галерее ТЦ: вывеска «ЦВЕТЫ / ДЕКОР» в коридоре." loading="lazy" width="1024" height="768" /><figcaption>Фасад точки в галерее ТЦ: вывеска «ЦВЕТЫ / ДЕКОР» в коридоре.</figcaption></figure>
+<figure class="shot "><img src="img/03-shop-interior.jpg" alt="Интерьер магазина: стеллажи с декором, подарками и кашпо, круглая витрина в центре." loading="lazy" width="1280" height="960" /><figcaption>Интерьер магазина: стеллажи с декором, подарками и кашпо, круглая витрина в центре.</figcaption></figure>
+<figure class="shot "><img src="img/04-flower-display.jpg" alt="Витрина/холодильник со срезанными цветами: розы и сборные букеты." loading="lazy" width="960" height="1280" /><figcaption>Витрина/холодильник со срезанными цветами: розы и сборные букеты.</figcaption></figure>
+<figure class="shot "><img src="img/05-bouquet-vase.jpg" alt="Авторский букет в вазе (аспект Яндекса: Bouquets)." loading="lazy" width="1080" height="1080" /><figcaption>Авторский букет в вазе (аспект Яндекса: Bouquets).</figcaption></figure>
+<figure class="shot "><img src="img/06-boxed-bouquet.jpg" alt="Букет в коробке из белых и сиреневых цветов, в руках клиента/флориста." loading="lazy" width="1000" height="1000" /><figcaption>Букет в коробке из белых и сиреневых цветов, в руках клиента/флориста.</figcaption></figure>
+<figure class="shot "><img src="img/07-bouquet-pastel.jpg" alt="Сборный букет в розовой упаковке (аспект: Bouquets)." loading="lazy" width="1000" height="1000" /><figcaption>Сборный букет в розовой упаковке (аспект: Bouquets).</figcaption></figure>
+<figure class="shot "><img src="img/08-bouquet-burgundy.jpg" alt="Букет с бордовыми и белыми цветами в упаковке (аспект: Bouquets)." loading="lazy" width="1080" height="1080" /><figcaption>Букет с бордовыми и белыми цветами в упаковке (аспект: Bouquets).</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <h2>Букеты и цены</h2>
+      <p class="note">На карточке заявлено 8 позиций каталога представителя; в превью с ценой пришли три букета — их и показываем. Блоки «Авторские букеты», «Монобукеты» и «В корзине» на карточке ведут в Яндекс Цветы, а не в прайс этой точки, поэтому на сайт их не выносим.</p>
+      <div class="grid">
+        <article class="service "><h3>Букет сине-сиреневых оттенков</h3><p>Глубокие синие и сиреневые оттенки в букет из гортензии, ирисов, хризантем и спрей-роз.</p><div class="price">7 100 ₽ / 1 шт.</div></article>
+<article class="service "><h3>Французские розы и эвкалипт</h3><p>Роскошный букет из красных французских роз и эвкалипта</p><div class="price">7 000 ₽ / 1 шт.</div></article>
+<article class="service "><h3>Круглый букет из ароматных роз</h3><p>Круглый букет из ароматных роз Кэндл Лайт, статицы, хлопка и спрей-роз.</p><div class="price">6 500 ₽ / 1 шт.</div></article>
+      </div>
+    </section>
+
+    <section class="section" id="contacts">
+      <h2>Контакты этой точки</h2>
+      <p class="note">Telegram и WhatsApp сети в открытых источниках относятся к другому адресу (Карамышевская наб., 2А) — для Флотской оставляем «уточняется». На карточке этой точки есть аккаунт в MAX.</p>
+      <div class="panel"><dl class='facts'><div class='row'><dt>Адрес</dt><dd>Москва, Флотская улица, 7с1, этаж 1, 125581</dd></div><div class='row'><dt>Метро</dt><dd>Речной вокзал — 1,5 км</dd></div><div class='row'><dt>Телефон</dt><dd><a href="tel:+79267560962">+7 (926) 756-09-62</a></dd></div><div class='row'><dt>WhatsApp</dt><dd><span class="ph">«уточняется»</span></dd></div><div class='row'><dt>Telegram</dt><dd><span class="ph">«уточняется»</span></dd></div><div class='row'><dt>MAX</dt><dd><a href="https://max.ru/u/f9LHodD0cOLZQmI9oALwgUdef1Aer76F2mnY_PSsG6wDQO_sjiGQ7XwRwcs" target="_blank" rel="noopener">аккаунт в MAX</a></dd></div><div class='row'><dt>Email</dt><dd><span class="ph">«уточняется»</span></dd></div><div class='row'><dt>Часы</dt><dd>Ежедневно 10:00–22:00</dd></div><div class='row'><dt>Карта</dt><dd><a href="https://yandex.ru/maps/org/rose_room/204508437083/" target="_blank" rel="noopener">Яндекс Карты</a></dd></div></dl></div>
+    </section>
+  </main>
+  <footer class="wrap">Прототип лендинга, не официальный сайт заведения. На странице только данные из открытых карточек (Яндекс Карты, витрина clients.site), собранные 30.11.2026. Позиции без подтверждённой цены помечены «уточняется». Ничего никому не отправлялось.</footer>
+</body>
+</html>

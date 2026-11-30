@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex" />
+  <title>Топ-Фото — фотосалон на Декабристов, Отрадное</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#f6f3ee; --ink:#141414; --muted:#5c5852; --line:#e2ddd4; --acc:#1f4bff; --card:#fff; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:Outfit,system-ui,sans-serif; background:var(--bg); color:var(--ink); line-height:1.55; }
+    a { color:var(--acc); }
+    .wrap { width:min(1100px, calc(100% - 32px)); margin:0 auto; }
+    .ph { border:1px dashed #9aa; color:#334; background:#eef; }
+    header { padding:20px 0; display:flex; justify-content:space-between; align-items:center; }
+    .brand { font-weight:700; letter-spacing:-.04em; font-size:22px; color:var(--ink); text-decoration:none; }
+    .brand i { font-family:"Instrument Serif",serif; font-style:italic; font-weight:400; }
+    .cta, .btn { background:var(--ink); color:#fff; text-decoration:none; padding:11px 16px; border-radius:999px; font-weight:600; font-size:14px; display:inline-flex; }
+    .btn.ghost { background:transparent; color:var(--ink); border:1px solid var(--line); }
+    .hero { display:grid; grid-template-columns:1.1fr .9fr; gap:40px; align-items:end; padding:24px 0 48px; }
+    h1 { font-family:"Instrument Serif",serif; font-size:clamp(44px, 8vw, 86px); line-height:.95; font-weight:400; letter-spacing:-.03em; }
+    .lead { margin-top:18px; font-size:18px; color:var(--muted); max-width:36ch; }
+    .section { padding:20px 0 56px; }
+    h2 { font-family:"Instrument Serif",serif; font-size:42px; font-weight:400; margin-bottom:12px; }
+    .grid { display:grid; grid-template-columns:repeat(2,1fr); gap:14px; }
+    .service { background:var(--card); border:1px solid var(--line); border-radius:20px; padding:22px; }
+    .service h3 { font-size:18px; margin-bottom:8px; }
+    .price { color:var(--acc); }
+    .panel { background:var(--card); border:1px solid var(--line); border-radius:24px; padding:8px 28px 20px; }
+    footer { border-top:1px solid var(--line); padding:28px 0 40px; color:var(--muted); font-size:13px; }
+    
+    img { max-width:100%; height:auto; display:block; }
+    .hero-photo, .shot img { object-fit:cover; width:100%; }
+    .hero-photo { border-radius:24px; height:min(560px, 70vw); width:100%; }
+    .gallery { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; }
+    .shot { margin:0; background:transparent; }
+    .shot img { border-radius:16px; aspect-ratio:4/3; background:#222; }
+    .shot figcaption { color:var(--muted); font-size:12px; margin-top:8px; line-height:1.4; }
+    .ph { display:inline-block; font-size:11px; letter-spacing:.04em; padding:2px 8px; border-radius:999px; }
+    .hint { font-size:13px; color:var(--muted); margin-top:8px; }
+    .facts { display:grid; gap:0; }
+    .facts .row { display:grid; grid-template-columns:140px 1fr; gap:12px; padding:10px 0; border-bottom:1px solid var(--line); }
+    .facts dt { color:var(--muted); font-size:13px; }
+    .facts dd { margin:0; }
+    .note { color:var(--muted); font-size:14px; margin:0 0 20px; max-width:70ch; }
+    .price { margin-top:12px; font-weight:700; }
+    .hero-actions, .cta-row { display:flex; flex-wrap:wrap; gap:10px; }
+    @media (max-width:900px) { .gallery { grid-template-columns:repeat(2,1fr); } .facts .row { grid-template-columns:1fr; gap:2px; } }
+
+    .hero-photo { border-radius:28px; height:460px; }
+    .shot img { background:#ddd; }
+    @media (max-width:800px) { .hero, .grid { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <a class="brand" href="#">Топ-<i>Фото</i></a>
+    <a class="cta" href="tel:+79254748589">Позвонить</a>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <h1>Фото на документы, печать и студия в Отрадном.</h1>
+        <p class="lead">Салон на улице Декабристов, 27. Цены ниже — с карточки Яндекс Карт и витрины top-photo.clients.site.</p>
+        <div class="hero-actions" style="margin-top:22px">
+          <a class="btn" href="tel:+79254748589">+7 (925) 474-85-89</a>
+          <a class="btn ghost" href="https://yandex.ru/maps/org/top_foto/88019155017/" target="_blank" rel="noopener">Маршрут</a>
+        </div>
+      </div>
+      <img class="hero-photo" src="img/01-reception.jpg" alt="Ресепшен салона с логотипом TOP PHOTO, стойка и зона ожидания." />
+    </section>
+
+    <section class="section" id="gallery">
+      <h2>Студия</h2>
+      <p class="note">Снимки из официальной галереи карточки Яндекс Карт этого адреса: ресепшен, зал, вход и фасад.</p>
+      <div class="gallery">
+        <figure class="shot "><img src="img/01-reception.jpg" alt="Ресепшен салона с логотипом TOP PHOTO, стойка и зона ожидания." loading="lazy" width="1280" height="720" /><figcaption>Ресепшен салона с логотипом TOP PHOTO, стойка и зона ожидания.</figcaption></figure>
+<figure class="shot "><img src="img/02-studio-room.jpg" alt="Съёмочная комната: осветительный зонт, цветной фон, рабочий стол." loading="lazy" width="1280" height="720" /><figcaption>Съёмочная комната: осветительный зонт, цветной фон, рабочий стол.</figcaption></figure>
+<figure class="shot "><img src="img/03-interior-displays.jpg" alt="Интерьер: витрины с фотокнигами и примерами работ, белая стойка." loading="lazy" width="1280" height="720" /><figcaption>Интерьер: витрины с фотокнигами и примерами работ, белая стойка.</figcaption></figure>
+<figure class="shot "><img src="img/04-display-cases.jpg" alt="Витрины с примерами печати и фоторамками внутри салона." loading="lazy" width="1280" height="720" /><figcaption>Витрины с примерами печати и фоторамками внутри салона.</figcaption></figure>
+<figure class="shot "><img src="img/05-entrance-hallway.jpg" alt="Коридор и указатель «ВХОД» к салону внутри здания (аспект Яндекса: Location)." loading="lazy" width="1280" height="872" /><figcaption>Коридор и указатель «ВХОД» к салону внутри здания (аспект Яндекса: Location).</figcaption></figure>
+<figure class="shot "><img src="img/06-studio-door.jpg" alt="Дверь фотоателье с вывеской «ФОТОАТЕЛЬЕ» и табличками." loading="lazy" width="720" height="1280" /><figcaption>Дверь фотоателье с вывеской «ФОТОАТЕЛЬЕ» и табличками.</figcaption></figure>
+<figure class="shot "><img src="img/07-neon-sign.jpg" alt="Вечерняя вывеска в окне с надписью «ФОТО» (аспект: Location)." loading="lazy" width="720" height="1280" /><figcaption>Вечерняя вывеска в окне с надписью «ФОТО» (аспект: Location).</figcaption></figure>
+<figure class="shot "><img src="img/08-building-facade.jpg" alt="Фасад здания, в котором находится салон, улица Декабристов (аспект: Location)." loading="lazy" width="1200" height="800" /><figcaption>Фасад здания, в котором находится салон, улица Декабристов (аспект: Location).</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <h2>Услуги и цены</h2>
+      <p class="note">На карточке заявлен каталог из 77 позиций; ниже — все цены, которые удалось снять с превью Яндекса и витрины clients.site. Остальные позиции каталога — «уточняется».</p>
+      <div class="grid">
+        <article class="service "><h3>Комплект фотографий на документы 4 шт.</h3><p>Фото на паспорт РФ, Загран, Визу, Мед книжку, Студенческий и пр. У нас профессиональная техника и яркий свет. Умеем фотографировать красиво, делаем ретушь. Всего за 5 минут!</p><div class="price">700 ₽ / 4 шт.</div></article>
+<article class="service "><h3>Бизнес фото (портрет)</h3><p>Сфотографируем вас для бизнес портрета, сайта, и др. Сделаем ретушь и подкорректируем нюансы!</p><div class="price">1 800 ₽ / 1 шт.</div></article>
+<article class="service "><h3>Распечатка документов ЦВЕТ.</h3><p>Распечатаем ваши документы, проекты и презентации, включая формат А3 (30х40см).
+С флешки, почты или вотс аппа и телеграмма.</p><div class="price">60 ₽</div></article>
+<article class="service "><h3>Распечатка документов Ч/Б</h3><p>Распечатаем ваши документы, проекты и презентации включая формат А3 (30х40см).
+ С флешки, почты, вотс аппа и телеграмма.</p><div class="price">30 ₽ / 1 шт.</div></article>
+<article class="service "><h3>Печать фотографий А6 10х15 см</h3><p>Напечатаем ваши фотографии с любых носителей (почты, вотс ап), на качественной и плотной фотобумаге, с великолепной цветоперередачей и яркостью!</p><div class="price">50 ₽ / 1 шт.</div></article>
+<article class="service "><h3>Печать фото под &quot;Полароид&quot;</h3><p>Напечатаем ваши фотографии с модным ретро-эффектом &quot;Полароид&quot;! Кадрируем, накладываем рамку, печатаем и обрезаем лишнее, и вуа-ля, не отличишь от оригинала!</p><div class="price">80 ₽ / 1 шт.</div></article>
+<article class="service "><h3>Комплект &quot;Красивое фото на Паспорт&quot;</h3><p>В комплект входит 4 шт. напечатанные на фотобумаге, художественная ретушь и отправка электронной версии на E-Mail.</p><div class="price">900 ₽ / 4 шт.</div></article>
+<article class="service "><h3>Фото для лотереи Грин Кард</h3><p>Делаем только правильные фотографии для ежегодной лотереи Грин Кард, США.  Проверяем готовое фото на специализированной программе Astar. С нашими фотографиями выигрывают! Сделай шаг на встречу своей мечте!</p><div class="price">600 ₽ / 1 шт.</div></article>
+<article class="service "><h3>Проявка и оцифровка фотоплёнок</h3><p>Проявим и оцифруем фотоплёнку любого формата, для вашего семейного фотоархива! Стоимость проявки от 390р., стоимость оцифровки от 750р. за плёнку.</p><div class="price">390 ₽ / 1 шт.</div></article>
+<article class="service "><h3>Оцифровка видеокассет VHS, MiniDV, VHS-C, VIDEO8, HI8</h3><p>Оцифруем ваш семейные видеозаписи с видеокассет абсолютно любого типа (VHS, MiniDV, VHS-C, VIDEO8, HI8)!
+Уберем выцветание и поправим звук. Не дадим времени испортить наши воспоминания!</p><div class="price">23 ₽ / за 1 мин</div></article>
+<article class="service "><h3>Печать фотографий для крафтовых фотоальбомов</h3><div class="price">80 ₽ за 1 шт.</div></article>
+<article class="service "><h3>Печать фото под &quot;Полароид&quot;</h3><div class="price">80 ₽ за 1 шт.</div></article>
+<article class="service "><h3>Фото на паспорт РФ\Заграничный паспорт</h3><div class="price">700 ₽ за 4 шт.</div></article>
+<article class="service "><h3>Новогодний шар с вашей фотографией</h3><div class="price">300 ₽ за 1 шт.</div></article>
+<article class="service "><h3>Готовые 3D стикеры для телефона</h3><div class="price">150 ₽ за 1 шт.</div></article>
+<article class="service "><h3>3D Стикеры на телефон с вашим изображением</h3><div class="price">600 ₽ за 4 шт.</div></article>
+<article class="service "><h3>Фото на документы 6 шт.</h3><div class="price">800 ₽ за 6 шт.</div></article>
+<article class="service "><h3>Проявка и оцифровка фотоплёнок</h3><div class="price">390 ₽ за 1 шт.</div></article>
+<article class="service "><h3>Оцифровка Аудио кассет, лент, катушек, аудиобобин, грампластинок, микрокассет для диктофона.</h3><div class="price">23 ₽</div></article>
+<article class="service "><h3>Предметная фотосъёмка</h3><div class="price">350 ₽ за 1 шт.</div></article>
+<article class="service "><h3>Комплект фотографий на документы - &quot;На все случаи жизни!&quot;</h3><div class="price">1 900 ₽ за 1 шт.</div></article>
+<article class="service "><h3>Фото для лотереи Грин Кард</h3><div class="price">600 ₽ за 1 шт.</div></article>
+      </div>
+    </section>
+
+    <section class="section" id="contacts">
+      <h2>Контакты</h2>
+      <p class="note">График по Яндекс Картам: ежедневно 10:30–20:00. В Google Maps в партии 1 было указано 10:00–20:00 — на сайте ставим время с карточки Яндекса. Ссылку вида t.me/+79254748589 с карточки и витрины не показываем как рабочий Telegram: это не публичный @username.</p>
+      <div class="panel"><dl class='facts'><div class='row'><dt>Адрес</dt><dd>Москва, улица Декабристов, 27, вход с торца здания, этаж 1, 127490</dd></div><div class='row'><dt>Метро</dt><dd>Отрадное — 238 м</dd></div><div class='row'><dt>Телефон</dt><dd><a href="tel:+79254748589">+7 (925) 474-85-89</a></dd></div><div class='row'><dt>WhatsApp</dt><dd><span class="ph">«уточняется»</span></dd></div><div class='row'><dt>Telegram</dt><dd><span class="ph">«уточняется»</span></dd></div><div class='row'><dt>Email</dt><dd><span class="ph">«уточняется»</span></dd></div><div class='row'><dt>Часы</dt><dd>Ежедневно 10:30–20:00</dd></div><div class='row'><dt>Карта</dt><dd><a href="https://yandex.ru/maps/org/top_foto/88019155017/" target="_blank" rel="noopener">Яндекс Карты</a></dd></div></dl></div>
+    </section>
+  </main>
+  <footer class="wrap">Прототип лендинга, не официальный сайт заведения. На странице только данные из открытых карточек (Яндекс Карты, витрина clients.site), собранные 30.11.2026. Позиции без подтверждённой цены помечены «уточняется». Ничего никому не отправлялось.</footer>
+</body>
+</html>
