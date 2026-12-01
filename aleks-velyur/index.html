@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex,nofollow" />
+  <title>Алекс Велюр — ателье на Ленинском проспекте, 45</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Karla:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#16120f;--ink:#f6eee6;--muted:#c2b2a4;--line:#3a312a;--accent:#c4a06a;--accent2:#e8d2a8;--card:#211b16;--header:rgba(22,18,15,.9);--btn-ink:#1c1410; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    html { scroll-behavior:smooth; }
+    body { font-family:Karla,system-ui,sans-serif; background:var(--bg); color:var(--ink); line-height:1.55; }
+    a { color:var(--accent); }
+    .wrap { width:min(1120px, calc(100% - 32px)); margin:0 auto; }
+    header { position:sticky; top:0; z-index:20; backdrop-filter:blur(14px); background:var(--header); border-bottom:1px solid var(--line); }
+    .nav { display:flex; align-items:center; justify-content:space-between; padding:14px 0; gap:16px; }
+    .logo { font-family:"Cormorant Garamond",serif; font-size:22px; letter-spacing:.04em; text-decoration:none; color:var(--ink); line-height:1.15; }
+    .logo span { color:var(--accent); }
+    .demo { font-size:11px; letter-spacing:.04em; color:var(--muted); border:1px solid var(--line); padding:3px 8px; border-radius:999px; white-space:nowrap; }
+    nav a { color:var(--muted); text-decoration:none; font-size:14px; margin-left:22px; }
+    nav a:hover { color:var(--ink); }
+    .btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; background:var(--accent); color:var(--btn-ink); text-decoration:none; font-weight:700; padding:12px 18px; border-radius:999px; }
+    .btn.ghost { background:transparent; color:var(--ink); border:1px solid var(--line); font-weight:600; }
+    .hero { padding:56px 0 40px; display:grid; grid-template-columns:1.05fr .95fr; gap:36px; align-items:center; }
+    .eyebrow { color:var(--accent); letter-spacing:.16em; text-transform:uppercase; font-size:12px; font-weight:700; margin-bottom:16px; }
+    h1 { font-family:"Cormorant Garamond",serif; font-size:clamp(40px, 7vw, 80px); line-height:.95; font-weight:600; }
+    .lead { margin:22px 0 28px; color:var(--muted); max-width:44ch; font-size:18px; }
+    h2 { font-family:"Cormorant Garamond",serif; font-size:clamp(32px, 5vw, 48px); font-weight:600; margin-bottom:8px; }
+    .section { padding:24px 0 64px; }
+    .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+    .service { background:var(--card); border:1px solid var(--line); border-radius:20px; padding:22px; }
+    .service h3 { font-size:17px; margin-bottom:8px; font-weight:600; line-height:1.35; }
+    .cat { color:var(--muted); font-size:12px; margin-bottom:8px; letter-spacing:.02em; }
+    .price { color:var(--accent); margin-top:12px; font-weight:700; }
+    .promo { font-size:13px; color:var(--muted); margin-top:8px; }
+    .ph { display:inline-block; font-size:11px; letter-spacing:.04em; padding:2px 8px; border-radius:999px; border:1px dashed var(--accent); color:var(--ink); background:transparent; }
+    footer { border-top:1px solid var(--line); padding:32px 0 48px; color:var(--muted); font-size:13px; }
+    img { max-width:100%; height:auto; display:block; }
+    .hero-photo, .shot img { object-fit:cover; width:100%; }
+    .hero-photo { border-radius:24px; height:min(520px, 70vw); width:100%; background:var(--card); }
+    .gallery { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; }
+    .shot { margin:0; background:transparent; }
+    .shot img { border-radius:16px; aspect-ratio:4/3; background:var(--card); }
+    .shot figcaption { color:var(--muted); font-size:12px; margin-top:8px; line-height:1.4; }
+    .hint { font-size:13px; color:var(--muted); margin-top:6px; }
+    .facts { display:grid; gap:0; }
+    .facts .row { display:grid; grid-template-columns:140px 1fr; gap:12px; padding:10px 0; border-bottom:1px solid var(--line); }
+    .facts dt { color:var(--muted); font-size:13px; }
+    .facts dd { margin:0; }
+    .note { color:var(--muted); font-size:14px; margin:0 0 20px; max-width:75ch; }
+    .hero-actions, .cta-row { display:flex; flex-wrap:wrap; gap:10px; }
+    .panel { background:var(--card); border:1px solid var(--line); border-radius:24px; padding:8px 28px 20px; }
+    @media (max-width:900px) {
+      .gallery { grid-template-columns:repeat(2,1fr); }
+      .facts .row { grid-template-columns:1fr; gap:2px; }
+    }
+    @media (max-width:800px) {
+      nav { display:none; }
+      .hero, .grid { grid-template-columns:1fr; }
+      .hero { padding-top:36px; }
+      .nav .demo { display:none; }
+    }
+    </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="logo">Alex Velour</div>
+      <span class="demo">демо-концепт</span>
+      <nav>
+        <a href="#gallery">Фото</a>
+        <a href="#services">Услуги</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a class="btn" href="https://wa.me/79654040206" target="_blank" rel="noopener">Написать</a>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Ателье · м. Ленинский проспект</p>
+        <h1>Алекс Велюр<br>на Ленинском, 45.</h1>
+        <p class="lead">Авторское ателье Алекс Велюр, Ленинский проспект, 45. Пошив, ремонт и химчистка — цены с карточки Яндекс Карт.</p>
+        <div class="hero-actions">
+          <a class="btn" href="https://wa.me/79654040206" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="btn ghost" href="tel:+79654040206">+7 (965) 404-02-06</a>
+          <a class="btn ghost" href="https://yandex.ru/maps/org/alex_velour/242789586995/" target="_blank" rel="noopener">Маршрут</a>
+        </div>
+      </div>
+      <img class="hero-photo" src="img/01-interior-brand-stand.jpg" alt="Интерьер ателье: манекен с платьем и стойка «AV ALEX VELOUR»." />
+    </section>
+
+    <section class="section" id="gallery">
+      <h2>Ателье и работы</h2>
+      <p class="note">Фото с официальной галереи карточки Яндекс Карт этого адреса. Стоковые и сгенерированные снимки не использовались.</p>
+      <div class="gallery">
+        <figure class="shot"><img src="img/01-interior-brand-stand.jpg" alt="Интерьер ателье: манекен с платьем и стойка «AV ALEX VELOUR»." loading="lazy" width="1280" height="957" /><figcaption>Интерьер ателье: манекен с платьем и стойка «AV ALEX VELOUR».</figcaption></figure><figure class="shot"><img src="img/02-interior-dresses.jpg" alt="Манекены с платьями у зеркала в зале ателье." loading="lazy" width="1280" height="1280" /><figcaption>Манекены с платьями у зеркала в зале ателье.</figcaption></figure><figure class="shot"><img src="img/03-interior-fitting-room.jpg" alt="Примерочная: манекен, рейл, зеркало и жёлтый стул." loading="lazy" width="1280" height="957" /><figcaption>Примерочная: манекен, рейл, зеркало и жёлтый стул.</figcaption></figure><figure class="shot"><img src="img/04-work-cutting.jpg" alt="Пример работы: мастер кроит ткань на столе, на шее сантиметр." loading="lazy" width="1280" height="960" /><figcaption>Пример работы: мастер кроит ткань на столе, на шее сантиметр.</figcaption></figure><figure class="shot"><img src="img/05-facade-entrance.jpg" alt="Вход: вывеска «АТЕЛЬЕ», на двери табличка «Ателье «Алекс Велюр»»; рядом РЕСО и табличка Wildberries." loading="lazy" width="957" height="1280" /><figcaption>Вход: вывеска «АТЕЛЬЕ», на двери табличка «Ателье «Алекс Велюр»»; рядом РЕСО и табличка Wildberries.</figcaption></figure><figure class="shot"><img src="img/06-work-dress-fitting.jpg" alt="Пример работы: платье на манекене подгоняют в мастерской, на фоне стена с нитками." loading="lazy" width="1280" height="1280" /><figcaption>Пример работы: платье на манекене подгоняют в мастерской, на фоне стена с нитками.</figcaption></figure><figure class="shot"><img src="img/07-work-tulle-dress.jpg" alt="Пример работы: платье с тюлевой юбкой на манекене." loading="lazy" width="960" height="1280" /><figcaption>Пример работы: платье с тюлевой юбкой на манекене.</figcaption></figure><figure class="shot"><img src="img/08-work-knitwear-label.jpg" alt="Пример работы: вязаное изделие с биркой ALEX VELOUR." loading="lazy" width="1280" height="960" /><figcaption>Пример работы: вязаное изделие с биркой ALEX VELOUR.</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <h2>Услуги и цены</h2>
+      <p class="note">Подборка с вкладки «Товары и услуги» карточки Яндекс Карт. На карте полный прайс шире. В каталог не включены позиции, которых уже нет в живом прайсе Яндекса.</p>
+      <div class="grid">
+        <article class="service"><div class="cat">АТЕЛЬЕ ОДЕЖДЫ</div><h3>Подшить укоротить брюки в ателье</h3><div class="price">1 500 ₽</div></article><article class="service"><div class="cat">РЕМОНТ ОДЕЖДЫ</div><h3>Замена молнии на одежде</h3><div class="price">2 100 ₽</div></article><article class="service"><h3>Ремонт одежды</h3><div class="price">800 ₽</div></article><article class="service"><h3>Срочный ремонт одежды</h3><div class="price">2 000 ₽</div></article><article class="service"><h3>Замена подкладки на куртке</h3><div class="price">6750 р.</div></article><article class="service"><h3>Зашить пуховик. Зашить дырку на пуховике</h3><div class="price">4750 р.</div></article><article class="service"><div class="cat">ВЕРХНЯЯ ОДЕЖДА</div><h3>Ремонт пуховиков</h3><div class="price">4 750 ₽</div></article><article class="service"><div class="cat">ВЕРХНЯЯ ОДЕЖДА</div><h3>Ремонт молнии на куртке</h3><div class="price">6 000 ₽</div></article><article class="service"><div class="cat">ВЕРХНЯЯ ОДЕЖДА</div><h3>Укоротить рукава пальто</h3><div class="price">3 000 ₽</div></article><article class="service"><div class="cat">ВЕРХНЯЯ ОДЕЖДА</div><h3>Ушить куртку</h3><div class="price">5 300 ₽</div></article><article class="service"><div class="cat">ПОШИВ ОДЕЖДЫ</div><h3>Пошив платьев</h3><div class="price">48 000 ₽</div></article><article class="service"><div class="cat">ПОШИВ ОДЕЖДЫ</div><h3>Пошив пальто</h3><div class="price">80 000 ₽</div></article><article class="service"><div class="cat">АТЕЛЬЕ ОДЕЖДЫ</div><h3>Химчистка одежды</h3><div class="price">650 ₽</div></article><article class="service"><div class="cat">ШУБЫ И МЕХ</div><h3>Химчистка шуб</h3><div class="price">5 000 ₽</div></article><article class="service"><div class="cat">КОЖАНАЯ ОДЕЖДА</div><h3>Ремонт кожаных курток. Починить кожаную куртку</h3><div class="price">2 000 ₽</div></article><article class="service"><h3>Подшив низа футболок и кроёного трикотажа.</h3><div class="price">2 100 ₽</div></article>
+      </div>
+    </section>
+
+    <section class="section" id="contacts">
+      <h2>Контакты</h2>
+      <div class="panel"><dl class='facts'><div class='row'><dt>Адрес</dt><dd>Москва, Ленинский проспект, 45, 119334</dd></div><div class='row'><dt>Метро</dt><dd>м. Ленинский проспект (1,07 км), м. Площадь Гагарина (1,18 км)</dd></div><div class='row'><dt>Телефон</dt><dd><a href="tel:+79654040206">+7 (965) 404-02-06</a> <span class='hint'>(Мастер на связи)</span></dd></div><div class='row'><dt>WhatsApp</dt><dd><a href="https://wa.me/79654040206" target="_blank" rel="noopener">написать</a></dd></div><div class='row'><dt>Telegram</dt><dd>@alexvelour_bot <span class='hint'>(информационный бот, не для переписки)</span></dd></div><div class='row'><dt>Часы</dt><dd>Пн–сб 11:00–20:00; вс выходной</dd></div><div class='row'><dt>Карта</dt><dd><a href="https://yandex.ru/maps/org/alex_velour/242789586995/" target="_blank" rel="noopener">Яндекс Карты</a></dd></div><div class='row'><dt>Онлайн-запись</dt><dd><a href="https://alexvelour.clients.site/" target="_blank" rel="noopener">витрина clients.site</a></dd></div></dl></div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">Это демо-концепт лендинга, не официальный сайт заведения. На странице только данные из открытых карточек (Яндекс Карты), собранные 01.12.2026. Позиции без подтверждённой цены помечены «цена уточняется».</div>
+  </footer>
+</body>
+</html>
