@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex,nofollow" />
+  <title>LuneRich — салон в Некрасовке, Москва</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Gilda+Display&family=Karla:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#f3f1ea;--ink:#2a2a22;--muted:#66705f;--line:#ddd8cb;--accent:#6b7a4a;--accent2:#4a5634;--card:#fffcf6;--header:rgba(243,241,234,.92);--btn-ink:#fff; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    html { scroll-behavior:smooth; }
+    body { font-family:Karla,system-ui,sans-serif; background:var(--bg); color:var(--ink); line-height:1.55; }
+    a { color:var(--accent); }
+    .wrap { width:min(1160px, calc(100% - 32px)); margin:0 auto; }
+    header { position:sticky; top:0; z-index:20; backdrop-filter:blur(14px); background:var(--header); border-bottom:1px solid var(--line); }
+    .nav { display:flex; align-items:center; justify-content:space-between; padding:14px 0; gap:16px; }
+    .logo { font-family:"Gilda Display",serif; font-size:22px; letter-spacing:.04em; text-decoration:none; color:var(--ink); line-height:1.15; }
+    .demo { font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); border:1px solid var(--line); padding:3px 8px; border-radius:999px; white-space:nowrap; }
+    nav a { color:var(--muted); text-decoration:none; font-size:14px; margin-left:22px; }
+    nav a:hover { color:var(--ink); }
+    .btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; background:var(--accent); color:var(--btn-ink); text-decoration:none; font-weight:700; padding:12px 18px; border-radius:999px; }
+    .btn.ghost { background:transparent; color:var(--ink); border:1px solid var(--line); font-weight:600; }
+    .hero { padding:56px 0 40px; display:grid; grid-template-columns:1.05fr .95fr; gap:36px; align-items:center; }
+    .eyebrow { color:var(--accent); letter-spacing:.16em; text-transform:uppercase; font-size:12px; font-weight:700; margin-bottom:16px; }
+    h1 { font-family:"Gilda Display",serif; font-size:clamp(40px, 7vw, 80px); line-height:.95; font-weight:600; }
+    .lead { margin:22px 0 28px; color:var(--muted); max-width:46ch; font-size:18px; }
+    h2 { font-family:"Gilda Display",serif; font-size:clamp(32px, 5vw, 52px); font-weight:600; margin-bottom:8px; }
+    .section { padding:24px 0 64px; }
+    .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+    .service { background:var(--card); border:1px solid var(--line); border-radius:20px; padding:22px; }
+    .service h3 { font-size:17px; margin-bottom:8px; font-weight:600; line-height:1.35; }
+    .cat { color:var(--muted); font-size:12px; margin-bottom:8px; letter-spacing:.02em; }
+    .price { color:var(--accent); margin-top:12px; font-weight:700; }
+    .promo { font-size:13px; color:var(--muted); margin-top:8px; }
+    .ph { display:inline-block; font-size:11px; letter-spacing:.04em; padding:2px 8px; border-radius:999px; border:1px dashed var(--accent); color:var(--ink); background:transparent; }
+    footer { border-top:1px solid var(--line); padding:32px 0 48px; color:var(--muted); font-size:13px; }
+    img { max-width:100%; height:auto; display:block; }
+    .hero-photo, .shot img { object-fit:cover; width:100%; }
+    .hero-photo { border-radius:24px; height:min(520px, 70vw); width:100%; background:var(--card); }
+    .gallery { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; }
+    .shot { margin:0; background:transparent; }
+    .shot img { border-radius:16px; aspect-ratio:4/3; background:var(--card); }
+    .shot figcaption { color:var(--muted); font-size:12px; margin-top:8px; line-height:1.4; }
+    .hint { font-size:13px; color:var(--muted); margin-top:6px; }
+    .facts { display:grid; gap:0; }
+    .facts .row { display:grid; grid-template-columns:140px 1fr; gap:12px; padding:10px 0; border-bottom:1px solid var(--line); }
+    .facts dt { color:var(--muted); font-size:13px; }
+    .facts dd { margin:0; }
+    .note { color:var(--muted); font-size:14px; margin:0 0 20px; max-width:75ch; }
+    .hero-actions, .cta-row { display:flex; flex-wrap:wrap; gap:10px; }
+    .panel { background:var(--card); border:1px solid var(--line); border-radius:24px; padding:8px 28px 20px; }
+    @media (max-width:900px) {
+      .gallery { grid-template-columns:repeat(2,1fr); }
+      .facts .row { grid-template-columns:1fr; gap:2px; }
+    }
+    @media (max-width:800px) {
+      nav { display:none; }
+      .hero, .grid { grid-template-columns:1fr; }
+      .hero { padding-top:36px; }
+      .nav .demo { display:none; }
+    }
+    
+        .hero { grid-template-columns:1.15fr .85fr; align-items:end; padding:64px 0 28px; gap:48px; }
+        h1 { letter-spacing:-.03em; font-weight:500; }
+        .hero-photo { border-radius:4px 4px 48px 4px; height:min(580px, 75vw); }
+        .gallery { grid-template-columns:1fr 1fr; gap:20px; }
+        .shot img { border-radius:4px; aspect-ratio:16/11; }
+        .service { border-radius:4px; }
+        
+    </style>
+</head>
+<body class="layout-editorial">
+  <header>
+    <div class="wrap nav">
+      <div class="logo">LuneRich</div>
+      <span class="demo">демо-концепт</span>
+      <nav>
+        <a href="#gallery">Фото</a>
+        <a href="#services">Услуги</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a class="btn" href="https://wa.me/79104363031" target="_blank" rel="noopener">Записаться</a>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Салон · м. Некрасовка</p>
+        <h1>LuneRich<br>в Некрасовке.</h1>
+        <p class="lead">Студия на Рождественской улице, 39: маникюр, педикюр, брови и ресницы. Цены — с карточки Яндекс Карт.</p>
+        <div class="hero-actions">
+          <a class="btn" href="https://wa.me/79104363031" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="btn ghost" href="tel:+79104363031">+7 (910) 436-30-31</a>
+          <a class="btn ghost" href="https://yandex.ru/maps/org/lunerich/57456459999/" target="_blank" rel="noopener">Маршрут</a>
+        </div>
+      </div>
+      <img class="hero-photo" src="img/02-interior-lounge.jpg" alt="Зона ожидания LuneRich с зеркалом и зелёным декором." />
+    </section>
+
+    <section class="section" id="gallery">
+      <h2>Студия</h2>
+      <p class="note">Фото с официальной галереи карточки Яндекс Карт этого адреса. Стоковые и сгенерированные снимки не использовались.</p>
+      <div class="gallery">
+        <figure class="shot"><img src="img/01-work-manicure.jpg" alt="Мастер за маникюром в светлом кабинете." loading="lazy" width="853" height="1280" /><figcaption>Мастер за маникюром в светлом кабинете.</figcaption></figure><figure class="shot"><img src="img/02-interior-lounge.jpg" alt="Зона ожидания LuneRich с зеркалом и зелёным декором." loading="lazy" width="853" height="1280" /><figcaption>Зона ожидания LuneRich с зеркалом и зелёным декором.</figcaption></figure><figure class="shot"><img src="img/03-interior-hall.jpg" alt="Зал студии с логотипом LuneRich и витриной." loading="lazy" width="853" height="1280" /><figcaption>Зал студии с логотипом LuneRich и витриной.</figcaption></figure><figure class="shot"><img src="img/04-entrance-stairs.jpg" alt="Крыльцо и пандус входа в студию." loading="lazy" width="960" height="1280" /><figcaption>Крыльцо и пандус входа в студию.</figcaption></figure><figure class="shot"><img src="img/05-entrance-sign.jpg" alt="Вывеска LuneRich над входом." loading="lazy" width="960" height="1280" /><figcaption>Вывеска LuneRich над входом.</figcaption></figure><figure class="shot"><img src="img/06-work-nails.jpg" alt="Пример работы: нюдовый маникюр." loading="lazy" width="1280" height="1280" /><figcaption>Пример работы: нюдовый маникюр.</figcaption></figure><figure class="shot"><img src="img/07-work-brows-lashes.jpg" alt="Пример работы: брови и ресницы." loading="lazy" width="720" height="1280" /><figcaption>Пример работы: брови и ресницы.</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <h2>Услуги и цены</h2>
+      <p class="note">Подборка из каталога на карточке Яндекс Карт. Рекламные пакеты advert, если дублируют каталог, на страницу не дублировал.</p>
+      <div class="grid">
+        <article class="service"><h3>Педикюр «КОМПЛЕКС 3» (обработка стопы SMART + обработка пальчиков + покрытие гель-лаком + ремонт 1-3 ногтей)</h3><div class="price">3 500 ₽</div></article><article class="service"><h3>Педикюр «КОМПЛЕКС 2» (обработка пальчиков + покрытие гель-лаком + ремонт 1-3 ногтей)</h3><div class="price">3 000 ₽</div></article><article class="service"><h3>«КОМПЛЕКС 1» (Снятие, маникюр, однотонное покрытие, выравнивание)</h3><div class="price">2 700 ₽</div></article><article class="service"><h3>«КОМПЛЕКС 2» (Снятие, маникюр, укрепление гелем, ремонт 1-5 ногтей, дизайн 1-4 ногтей)</h3><div class="price">3 000 ₽</div></article><article class="service"><div class="cat">Оформление бровей</div><h3>Долговременная укладка бровей</h3><div class="price">2 700 ₽</div></article><article class="service"><div class="cat">Оформление бровей</div><h3>Архитектура бровей (окрашивание + коррекция)</h3><div class="price">1 800 ₽</div></article><article class="service"><div class="cat">Дизайн ногтей</div><h3>Френч / Лунный дизайн</h3><div class="price">500 ₽</div></article><article class="service"><div class="cat">Дизайн ногтей</div><h3>Градиент / Сложный креативный дизайн</h3><div class="price">1 000 ₽</div></article><article class="service"><div class="cat">Наращивание и ламинирование ресниц</div><h3>Наращивание уголков ресниц</h3><div class="price">2 500 ₽</div></article><article class="service"><div class="cat">Наращивание и ламинирование ресниц</div><h3>Классика (наращивание ресниц, 1 объем)</h3><div class="price">3 000 ₽</div></article>
+      </div>
+    </section>
+
+    <section class="section" id="contacts">
+      <h2>Контакты</h2>
+      <div class="panel"><dl class='facts'><div class='row'><dt>Адрес</dt><dd>Москва, Рождественская улица, 39</dd></div><div class='row'><dt>График</dt><dd>ежедневно, 10:00–21:00</dd></div><div class='row'><dt>Телефон</dt><dd><a href="tel:+79104363031">+7 (910) 436-30-31</a></dd></div><div class='row'><dt>WhatsApp</dt><dd><a href="https://wa.me/79104363031" target="_blank" rel="noopener">https://wa.me/79104363031</a></dd></div><div class='row'><dt>Telegram</dt><dd><a href="https://t.me/lunerich_studio" target="_blank" rel="noopener">@lunerich_studio</a> <span class='hint'>(канал)</span></dd></div><div class='row'><dt>Карта</dt><dd><a href="https://yandex.ru/maps/org/lunerich/57456459999/" target="_blank" rel="noopener">Яндекс Карты</a></dd></div><div class='row'><dt>Онлайн-запись</dt><dd><a href="https://lunerich.clients.site/" target="_blank" rel="noopener">витрина clients.site</a> · <a href="https://dikidi.ru/488749" target="_blank" rel="noopener">Dikidi</a></dd></div></dl></div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">Это демо-концепт лендинга, не официальный сайт заведения. На странице только данные из открытых карточек (Яндекс Карты), собранные 01.12.2026. Позиции без подтверждённой цены помечены «цена уточняется».</div>
+  </footer>
+</body>
+</html>

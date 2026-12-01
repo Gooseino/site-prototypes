@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex,nofollow" />
+  <title>Томасина — студия груминга на улице Наташи Ковшовой, Москва</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;500;700&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#f6eef6;--ink:#3a2440;--muted:#6d5874;--line:#e6d3ea;--accent:#9b4d9a;--accent2:#6c2e74;--card:#fffafd;--header:rgba(246,238,246,.92);--btn-ink:#fff; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    html { scroll-behavior:smooth; }
+    body { font-family:Nunito,system-ui,sans-serif; background:var(--bg); color:var(--ink); line-height:1.55; }
+    a { color:var(--accent); }
+    .wrap { width:min(1160px, calc(100% - 32px)); margin:0 auto; }
+    header { position:sticky; top:0; z-index:20; backdrop-filter:blur(14px); background:var(--header); border-bottom:1px solid var(--line); }
+    .nav { display:flex; align-items:center; justify-content:space-between; padding:14px 0; gap:16px; }
+    .logo { font-family:"Lilita One",sans-serif; font-size:22px; letter-spacing:.04em; text-decoration:none; color:var(--ink); line-height:1.15; }
+    .demo { font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); border:1px solid var(--line); padding:3px 8px; border-radius:999px; white-space:nowrap; }
+    nav a { color:var(--muted); text-decoration:none; font-size:14px; margin-left:22px; }
+    nav a:hover { color:var(--ink); }
+    .btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; background:var(--accent); color:var(--btn-ink); text-decoration:none; font-weight:700; padding:12px 18px; border-radius:999px; }
+    .btn.ghost { background:transparent; color:var(--ink); border:1px solid var(--line); font-weight:600; }
+    .hero { padding:56px 0 40px; display:grid; grid-template-columns:1.05fr .95fr; gap:36px; align-items:center; }
+    .eyebrow { color:var(--accent); letter-spacing:.16em; text-transform:uppercase; font-size:12px; font-weight:700; margin-bottom:16px; }
+    h1 { font-family:"Lilita One",sans-serif; font-size:clamp(40px, 7vw, 80px); line-height:.95; font-weight:600; }
+    .lead { margin:22px 0 28px; color:var(--muted); max-width:46ch; font-size:18px; }
+    h2 { font-family:"Lilita One",sans-serif; font-size:clamp(32px, 5vw, 52px); font-weight:600; margin-bottom:8px; }
+    .section { padding:24px 0 64px; }
+    .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+    .service { background:var(--card); border:1px solid var(--line); border-radius:20px; padding:22px; }
+    .service h3 { font-size:17px; margin-bottom:8px; font-weight:600; line-height:1.35; }
+    .cat { color:var(--muted); font-size:12px; margin-bottom:8px; letter-spacing:.02em; }
+    .price { color:var(--accent); margin-top:12px; font-weight:700; }
+    .promo { font-size:13px; color:var(--muted); margin-top:8px; }
+    .ph { display:inline-block; font-size:11px; letter-spacing:.04em; padding:2px 8px; border-radius:999px; border:1px dashed var(--accent); color:var(--ink); background:transparent; }
+    footer { border-top:1px solid var(--line); padding:32px 0 48px; color:var(--muted); font-size:13px; }
+    img { max-width:100%; height:auto; display:block; }
+    .hero-photo, .shot img { object-fit:cover; width:100%; }
+    .hero-photo { border-radius:24px; height:min(520px, 70vw); width:100%; background:var(--card); }
+    .gallery { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; }
+    .shot { margin:0; background:transparent; }
+    .shot img { border-radius:16px; aspect-ratio:4/3; background:var(--card); }
+    .shot figcaption { color:var(--muted); font-size:12px; margin-top:8px; line-height:1.4; }
+    .hint { font-size:13px; color:var(--muted); margin-top:6px; }
+    .facts { display:grid; gap:0; }
+    .facts .row { display:grid; grid-template-columns:140px 1fr; gap:12px; padding:10px 0; border-bottom:1px solid var(--line); }
+    .facts dt { color:var(--muted); font-size:13px; }
+    .facts dd { margin:0; }
+    .note { color:var(--muted); font-size:14px; margin:0 0 20px; max-width:75ch; }
+    .hero-actions, .cta-row { display:flex; flex-wrap:wrap; gap:10px; }
+    .panel { background:var(--card); border:1px solid var(--line); border-radius:24px; padding:8px 28px 20px; }
+    @media (max-width:900px) {
+      .gallery { grid-template-columns:repeat(2,1fr); }
+      .facts .row { grid-template-columns:1fr; gap:2px; }
+    }
+    @media (max-width:800px) {
+      nav { display:none; }
+      .hero, .grid { grid-template-columns:1fr; }
+      .hero { padding-top:36px; }
+      .nav .demo { display:none; }
+    }
+    
+        .hero { display:grid; grid-template-columns:1fr; padding:0 0 12px; }
+        .hero-band { background:var(--card); border:1px solid var(--line); border-radius:0 0 32px 32px;
+            padding:48px 8px 36px; margin:0 -4px 28px; }
+        .hero h1 { letter-spacing:-.02em; }
+        .hero-photos { display:grid; grid-template-columns:2fr 1fr; gap:12px; }
+        .hero-photo { height:min(520px, 70vw); border-radius:20px; }
+        .hero-side { display:grid; gap:12px; }
+        .hero-side img { width:100%; height:100%; object-fit:cover; border-radius:16px; }
+        .gallery { grid-template-columns:repeat(3,1fr); }
+        @media (max-width:800px) { .hero-photos, .hero-side { grid-template-columns:1fr; } }
+        
+    </style>
+</head>
+<body class="layout-band">
+  <header>
+    <div class="wrap nav">
+      <div class="logo">Томасина</div>
+      <span class="demo">демо-концепт</span>
+      <nav>
+        <a href="#gallery">Фото</a>
+        <a href="#services">Услуги</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a class="btn" href="https://wa.me/79030141076" target="_blank" rel="noopener">Записаться</a>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <div class="hero-band">
+        <p class="eyebrow">Груминг · м. Озёрная</p>
+        <h1>Томасина<br>на Ковшовой.</h1>
+        <p class="lead">Студия груминга на улице Наташи Ковшовой, 11: нежилой подъезд с вывеской «ФОТО», этаж 1, офис 1. Цены — с карточки Яндекс Карт.</p>
+        <div class="hero-actions">
+          <a class="btn" href="https://wa.me/79030141076" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="btn ghost" href="tel:+79030141076">+7 (903) 014-10-76</a>
+          <a class="btn ghost" href="https://t.me/Tomasinagrooming" target="_blank" rel="noopener">@Tomasinagrooming</a>
+          <a class="btn ghost" href="https://yandex.ru/maps/org/tomasina/64916005379/" target="_blank" rel="noopener">Маршрут</a>
+        </div>
+      </div>
+      <div class="hero-photos">
+        <img class="hero-photo" src="img/01-work-cavalier.jpg" alt="Кавалер-кинг-чарльз-спаниель на столе после груминга." />
+        <div class='hero-side'><img src="img/02-work-cat.jpg" alt="Кот на груминг-столе в сиреневом кабинете." /><img src="img/03-master-with-dog.jpg" alt="Мастер со стриженной собакой на фоне логотипа студии." /></div>
+      </div>
+    </section>
+
+    <section class="section" id="gallery">
+      <h2>Студия</h2>
+      <p class="note">Фото с официальной галереи карточки Яндекс Карт этого адреса. Стоковые и сгенерированные снимки не использовались.</p>
+      <div class="gallery">
+        <figure class="shot"><img src="img/01-work-cavalier.jpg" alt="Кавалер-кинг-чарльз-спаниель на столе после груминга." loading="lazy" width="960" height="1280" /><figcaption>Кавалер-кинг-чарльз-спаниель на столе после груминга.</figcaption></figure><figure class="shot"><img src="img/02-work-cat.jpg" alt="Кот на груминг-столе в сиреневом кабинете." loading="lazy" width="1280" height="960" /><figcaption>Кот на груминг-столе в сиреневом кабинете.</figcaption></figure><figure class="shot"><img src="img/03-master-with-dog.jpg" alt="Мастер со стриженной собакой на фоне логотипа студии." loading="lazy" width="1280" height="1280" /><figcaption>Мастер со стриженной собакой на фоне логотипа студии.</figcaption></figure><figure class="shot"><img src="img/04-entrance-photo-sign.jpg" alt="Вход в подъезд с вывеской «ФОТО», как на карточке." loading="lazy" width="960" height="1280" /><figcaption>Вход в подъезд с вывеской «ФОТО», как на карточке.</figcaption></figure><figure class="shot"><img src="img/05-entrance-door.jpg" alt="Дверь студии с табличкой и штендером." loading="lazy" width="924" height="763" /><figcaption>Дверь студии с табличкой и штендером.</figcaption></figure><figure class="shot"><img src="img/06-directory-sign.jpg" alt="Указатель в подъезде: Томасина, студия груминга." loading="lazy" width="975" height="1280" /><figcaption>Указатель в подъезде: Томасина, студия груминга.</figcaption></figure><figure class="shot"><img src="img/07-interior-green.jpg" alt="Интерьер кабинета: зелёные стены, кушетка и полки." loading="lazy" width="960" height="1280" /><figcaption>Интерьер кабинета: зелёные стены, кушетка и полки.</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <h2>Услуги и цены</h2>
+      <p class="note">Все 17 позиций с ценами — с вкладки «Товары и услуги» карточки Яндекс Карт.</p>
+      <div class="grid">
+        <article class="service"><div class="cat">Услуги</div><h3>Ультразвуковая чистка зубов для собак</h3><div class="price">2 500 ₽ / 3 кг</div></article><article class="service"><div class="cat">Услуги</div><h3>Стрижка пуделя</h3><div class="price">3 700 ₽</div></article><article class="service"><div class="cat">Услуги</div><h3>Стрижка йорка</h3><div class="price">3 000 ₽</div></article><article class="service"><div class="cat">Услуги</div><h3>Стрижка шпица</h3><div class="price">3 600 ₽</div></article><article class="service"><div class="cat">Услуги</div><h3>Экспресс-линька Корги</h3><div class="price">3 900 ₽</div></article><article class="service"><div class="cat">Услуги</div><h3>Экспресс-линька кошки</h3><div class="price">3 800 ₽</div></article><article class="service"><div class="cat">Услуги</div><h3>Стрижка кошки</h3><div class="price">3 500 ₽</div></article><article class="service"><div class="cat">Услуги</div><h3>Стрижка когтей</h3><div class="price">400 ₽ / 1 шт.</div></article><article class="service"><div class="cat">Услуги</div><h3>Маска по типу шерсти</h3><div class="price">600 ₽ / 1 шт.</div></article><article class="service"><div class="cat">Услуги</div><h3>Озоновая ванна для собак мелких пород</h3><div class="price">1 500 ₽ / 1 шт.</div></article><article class="service"><div class="cat">Услуги</div><h3>Чистка параанальных желез</h3><div class="price">400 ₽ / 1 шт.</div></article><article class="service"><div class="cat">Услуги</div><h3>Декор стразами</h3><div class="price">250 ₽ / 1 шт.</div></article><article class="service"><div class="cat">Услуги</div><h3>Чистка зубов пастой</h3><div class="price">500 ₽ / 1 шт.</div></article><article class="service"><div class="cat">Услуги</div><h3>Экспресс-линька кролика</h3><div class="price">3 000 ₽</div></article><article class="service"><div class="cat">Услуги</div><h3>Стрижка мальтипу</h3><div class="price">4 000 ₽</div></article><article class="service"><div class="cat">Услуги</div><h3>Экспресс-линька для короткошерстной чихуа-хуа</h3><div class="price">2 800 ₽ / 1 шт.</div></article><article class="service"><div class="cat">Услуги</div><h3>Стрижка чихуа-хуа</h3><div class="price">3 000 ₽</div></article>
+      </div>
+    </section>
+
+    <section class="section" id="contacts">
+      <h2>Контакты</h2>
+      <div class="panel"><dl class='facts'><div class='row'><dt>Адрес</dt><dd>Москва, улица Наташи Ковшовой, 11<br><span class='hint'>Нежилой подъезд. С вывеской ФОТО, этаж 1, офис номер 1</span></dd></div><div class='row'><dt>График</dt><dd>ежедневно, 10:00–20:00</dd></div><div class='row'><dt>Телефон</dt><dd><a href="tel:+79030141076">+7 (903) 014-10-76</a></dd></div><div class='row'><dt>WhatsApp</dt><dd><a href="https://wa.me/79030141076" target="_blank" rel="noopener">https://wa.me/79030141076</a></dd></div><div class='row'><dt>Telegram</dt><dd><a href="https://t.me/Tomasinagrooming" target="_blank" rel="noopener">@Tomasinagrooming</a> <span class='hint'>(личный аккаунт)</span></dd></div><div class='row'><dt>Карта</dt><dd><a href="https://yandex.ru/maps/org/tomasina/64916005379/" target="_blank" rel="noopener">Яндекс Карты</a></dd></div></dl></div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">Это демо-концепт лендинга, не официальный сайт заведения. На странице только данные из открытых карточек (Яндекс Карты), собранные 01.12.2026. Позиции без подтверждённой цены помечены «цена уточняется».</div>
+  </footer>
+</body>
+</html>

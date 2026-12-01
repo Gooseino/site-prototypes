@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex,nofollow" />
+  <title>Веломеханика — велосервис на Первомайской, Москва</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Source+Serif+4:wght@400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#f3efe6;--ink:#1c1914;--muted:#5f574c;--line:#d9d0c2;--accent:#2f5d3a;--accent2:#1e3f28;--card:#fffaf2;--header:rgba(243,239,230,.92);--btn-ink:#fff; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    html { scroll-behavior:smooth; }
+    body { font-family:"Source Serif 4",Georgia,serif; background:var(--bg); color:var(--ink); line-height:1.55; }
+    a { color:var(--accent); }
+    .wrap { width:min(1160px, calc(100% - 32px)); margin:0 auto; }
+    header { position:sticky; top:0; z-index:20; backdrop-filter:blur(14px); background:var(--header); border-bottom:1px solid var(--line); }
+    .nav { display:flex; align-items:center; justify-content:space-between; padding:14px 0; gap:16px; }
+    .logo { font-family:"Oswald",sans-serif; font-size:22px; letter-spacing:.04em; text-decoration:none; color:var(--ink); line-height:1.15; }
+    .demo { font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); border:1px solid var(--line); padding:3px 8px; border-radius:999px; white-space:nowrap; }
+    nav a { color:var(--muted); text-decoration:none; font-size:14px; margin-left:22px; }
+    nav a:hover { color:var(--ink); }
+    .btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; background:var(--accent); color:var(--btn-ink); text-decoration:none; font-weight:700; padding:12px 18px; border-radius:999px; }
+    .btn.ghost { background:transparent; color:var(--ink); border:1px solid var(--line); font-weight:600; }
+    .hero { padding:56px 0 40px; display:grid; grid-template-columns:1.05fr .95fr; gap:36px; align-items:center; }
+    .eyebrow { color:var(--accent); letter-spacing:.16em; text-transform:uppercase; font-size:12px; font-weight:700; margin-bottom:16px; }
+    h1 { font-family:"Oswald",sans-serif; font-size:clamp(40px, 7vw, 80px); line-height:.95; font-weight:600; }
+    .lead { margin:22px 0 28px; color:var(--muted); max-width:46ch; font-size:18px; }
+    h2 { font-family:"Oswald",sans-serif; font-size:clamp(32px, 5vw, 52px); font-weight:600; margin-bottom:8px; }
+    .section { padding:24px 0 64px; }
+    .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+    .service { background:var(--card); border:1px solid var(--line); border-radius:20px; padding:22px; }
+    .service h3 { font-size:17px; margin-bottom:8px; font-weight:600; line-height:1.35; }
+    .cat { color:var(--muted); font-size:12px; margin-bottom:8px; letter-spacing:.02em; }
+    .price { color:var(--accent); margin-top:12px; font-weight:700; }
+    .promo { font-size:13px; color:var(--muted); margin-top:8px; }
+    .ph { display:inline-block; font-size:11px; letter-spacing:.04em; padding:2px 8px; border-radius:999px; border:1px dashed var(--accent); color:var(--ink); background:transparent; }
+    footer { border-top:1px solid var(--line); padding:32px 0 48px; color:var(--muted); font-size:13px; }
+    img { max-width:100%; height:auto; display:block; }
+    .hero-photo, .shot img { object-fit:cover; width:100%; }
+    .hero-photo { border-radius:24px; height:min(520px, 70vw); width:100%; background:var(--card); }
+    .gallery { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; }
+    .shot { margin:0; background:transparent; }
+    .shot img { border-radius:16px; aspect-ratio:4/3; background:var(--card); }
+    .shot figcaption { color:var(--muted); font-size:12px; margin-top:8px; line-height:1.4; }
+    .hint { font-size:13px; color:var(--muted); margin-top:6px; }
+    .facts { display:grid; gap:0; }
+    .facts .row { display:grid; grid-template-columns:140px 1fr; gap:12px; padding:10px 0; border-bottom:1px solid var(--line); }
+    .facts dt { color:var(--muted); font-size:13px; }
+    .facts dd { margin:0; }
+    .note { color:var(--muted); font-size:14px; margin:0 0 20px; max-width:75ch; }
+    .hero-actions, .cta-row { display:flex; flex-wrap:wrap; gap:10px; }
+    .panel { background:var(--card); border:1px solid var(--line); border-radius:24px; padding:8px 28px 20px; }
+    @media (max-width:900px) {
+      .gallery { grid-template-columns:repeat(2,1fr); }
+      .facts .row { grid-template-columns:1fr; gap:2px; }
+    }
+    @media (max-width:800px) {
+      nav { display:none; }
+      .hero, .grid { grid-template-columns:1fr; }
+      .hero { padding-top:36px; }
+      .nav .demo { display:none; }
+    }
+    
+        .hero { display:block; padding:48px 0 12px; }
+        .hero-grid { display:block; }
+        .hero h1 { max-width:16ch; margin-bottom:12px; }
+        .hero-photo { width:100%; height:min(560px, 70vw); border-radius:8px 8px 28px 28px; margin:28px 0 0; }
+        .hero-actions { margin-top:8px; }
+        .gallery { grid-template-columns:1fr 1fr 1fr; }
+        .shot img { border-radius:8px; aspect-ratio:1/1; }
+        
+    </style>
+</head>
+<body class="layout-stack">
+  <header>
+    <div class="wrap nav">
+      <div class="logo">Веломеханика</div>
+      <span class="demo">демо-концепт</span>
+      <nav>
+        <a href="#gallery">Фото</a>
+        <a href="#services">Услуги</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a class="btn" href="https://wa.me/79652502505" target="_blank" rel="noopener">Написать</a>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Велосервис · м. Первомайская</p>
+        <h1>Веломеханика<br>на Первомайской.</h1>
+        <p class="lead">Мастерская на Первомайской улице, 58, корпус 1. Цены обслуживания и ремонта — с карточки Яндекс Карт. Позиция «Велоремонт в Измайлово» в прайсе — название услуги, не адрес этой точки.</p>
+        <div class="hero-actions">
+          <a class="btn" href="https://wa.me/79652502505" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="btn ghost" href="tel:+79652502505">+7 (965) 250-25-05</a>
+          <a class="btn ghost" href="https://yandex.ru/maps/org/cycling_mechanics/18917290439/" target="_blank" rel="noopener">Маршрут</a>
+        </div>
+      </div>
+      <img class="hero-photo" src="img/04-facade-sign.jpg" alt="Окно с вывеской «ВЕЛОМЕХАНИКА»." />
+    </section>
+
+    <section class="section" id="gallery">
+      <h2>Как выглядит мастерская</h2>
+      <p class="note">Фото с официальной галереи карточки Яндекс Карт этого адреса. Стоковые и сгенерированные снимки не использовались.</p>
+      <div class="gallery">
+        <figure class="shot"><img src="img/01-interior-workbench.jpg" alt="Рабочий стол веломастерской с инструментом и деталями." loading="lazy" width="1280" height="960" /><figcaption>Рабочий стол веломастерской с инструментом и деталями.</figcaption></figure><figure class="shot"><img src="img/02-work-handlebar.jpg" alt="Руль и инструменты на столе во время ремонта." loading="lazy" width="1280" height="960" /><figcaption>Руль и инструменты на столе во время ремонта.</figcaption></figure><figure class="shot"><img src="img/03-entrance-stairs.jpg" alt="Вход в мастерскую: крыльцо и вывеска на окне." loading="lazy" width="960" height="720" /><figcaption>Вход в мастерскую: крыльцо и вывеска на окне.</figcaption></figure><figure class="shot"><img src="img/04-facade-sign.jpg" alt="Окно с вывеской «ВЕЛОМЕХАНИКА»." loading="lazy" width="1280" height="1000" /><figcaption>Окно с вывеской «ВЕЛОМЕХАНИКА».</figcaption></figure><figure class="shot"><img src="img/05-entrance-door.jpg" alt="Вход в мастерскую со стороны двора." loading="lazy" width="960" height="1280" /><figcaption>Вход в мастерскую со стороны двора.</figcaption></figure><figure class="shot"><img src="img/06-interior-tools.jpg" alt="Интерьер мастерской: верстак, стойки с инструментом и колёса." loading="lazy" width="1280" height="960" /><figcaption>Интерьер мастерской: верстак, стойки с инструментом и колёса.</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <h2>Услуги и цены</h2>
+      <p class="note">Подборка с вкладки «Товары и услуги» карточки Яндекс Карт. Полный каталог шире. Цены из поля features (прокат) на эту страницу не выносил — в каталоге ремонта их нет.</p>
+      <div class="grid">
+        <article class="service"><div class="cat">Колеса велосипеда</div><h3>Бортировка колеса стандарт</h3><div class="price">500 ₽</div></article><article class="service"><div class="cat">Колеса велосипеда</div><h3>Колесо. Исправление «восьмёрки»</h3><div class="price">500 ₽</div></article><article class="service"><div class="cat">Колеса велосипеда</div><h3>Регулировка конусов. Втулки на насыпных подшипниках</h3><div class="price">400 ₽</div></article><article class="service"><div class="cat">Тормоза</div><h3>Тормоз V/U-Brake. Замена колодок, настройка</h3><div class="price">900 ₽</div></article><article class="service"><div class="cat">Тормоза</div><h3>Тормоз V/U-Brake. Настроить</h3><div class="price">550 ₽</div></article><article class="service"><div class="cat">Тормоза</div><h3>Тормоз дисковый. Настроить</h3><div class="price">600 ₽</div></article><article class="service"><div class="cat">Ремонт велосипеда</div><h3>Велоремонт в Измайлово</h3><div class="price">500 ₽ / 1 шт.</div></article><article class="service"><div class="cat">Задний амортизатор</div><h3>Подкачка воздушного заднего амортизатора</h3><div class="price">200 ₽</div></article><article class="service"><div class="cat">Задний амортизатор</div><h3>Задний воздушный амортизатор базовое ТО</h3><div class="price">4 500 ₽</div></article><article class="service"><h3>Задний амортизатор. Снять/установить</h3><div class="price">500 ₽</div></article><article class="service"><h3>Вилка эластомерная. ТО без снятия/установки</h3><div class="price">3 500 ₽</div></article><article class="service"><h3>Вилка эластомерная. Замена пружины</h3><div class="price">950 ₽</div></article><article class="service"><div class="cat">Вилка</div><h3>Замена сальников</h3><div class="price">990 ₽</div></article><article class="service"><div class="cat">Ремонт рамы велосипеда</div><h3>Хвостовик заднего переключателя («Петух»). Замена</h3><div class="price">400 ₽</div></article><article class="service"><div class="cat">Ремонт рамы велосипеда</div><h3>Хвостовик заднего переключателя («Петух»). Правка</h3><div class="price">499 ₽</div></article><article class="service"><div class="cat">Ремонт рамы велосипеда</div><h3>Седло. Снять/установить</h3><div class="price">300 ₽</div></article><article class="service"><div class="cat">Ремонт колеса велосипеда</div><h3>Ремонт замена камеры</h3><div class="price">550 ₽ / 1 шт.</div></article><article class="service"><div class="cat">Прокат велосипеда</div><h3>Прокат велосипедов Велопрокат</h3><div class="price">450 ₽</div></article>
+      </div>
+    </section>
+
+    <section class="section" id="contacts">
+      <h2>Контакты</h2>
+      <div class="panel"><dl class='facts'><div class='row'><dt>Адрес</dt><dd>Москва, Первомайская улица, 58, корп. 1</dd></div><div class='row'><dt>График</dt><dd>пн-пт 12:00–20:00; сб,вс 12:00–19:30</dd></div><div class='row'><dt>Телефон</dt><dd><a href="tel:+79652502505">+7 (965) 250-25-05</a></dd></div><div class='row'><dt>WhatsApp</dt><dd><a href="https://wa.me/79652502505" target="_blank" rel="noopener">https://wa.me/79652502505</a></dd></div><div class='row'><dt>Telegram</dt><dd><a href="https://t.me/CraftCycles" target="_blank" rel="noopener">@CraftCycles</a> <span class='hint'>(группа)</span></dd></div><div class='row'><dt>Карта</dt><dd><a href="https://yandex.ru/maps/org/cycling_mechanics/18917290439/" target="_blank" rel="noopener">Яндекс Карты</a></dd></div></dl></div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">Это демо-концепт лендинга, не официальный сайт заведения. На странице только данные из открытых карточек (Яндекс Карты), собранные 01.12.2026. Позиции без подтверждённой цены помечены «цена уточняется».</div>
+  </footer>
+</body>
+</html>

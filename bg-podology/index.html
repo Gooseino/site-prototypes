@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex,nofollow" />
+  <title>Подологический центр — Молодогвардейская, 19к1, Москва</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Literata:wght@500;600;700&family=Nunito+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#eef6f4;--ink:#1c2b29;--muted:#5b6d6a;--line:#d4e4e0;--accent:#1f6f64;--accent2:#0e4a43;--card:#fff;--header:rgba(238,246,244,.92);--btn-ink:#fff; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    html { scroll-behavior:smooth; }
+    body { font-family:"Nunito Sans",system-ui,sans-serif; background:var(--bg); color:var(--ink); line-height:1.55; }
+    a { color:var(--accent); }
+    .wrap { width:min(1160px, calc(100% - 32px)); margin:0 auto; }
+    header { position:sticky; top:0; z-index:20; backdrop-filter:blur(14px); background:var(--header); border-bottom:1px solid var(--line); }
+    .nav { display:flex; align-items:center; justify-content:space-between; padding:14px 0; gap:16px; }
+    .logo { font-family:"Literata",serif; font-size:22px; letter-spacing:.04em; text-decoration:none; color:var(--ink); line-height:1.15; }
+    .demo { font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); border:1px solid var(--line); padding:3px 8px; border-radius:999px; white-space:nowrap; }
+    nav a { color:var(--muted); text-decoration:none; font-size:14px; margin-left:22px; }
+    nav a:hover { color:var(--ink); }
+    .btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; background:var(--accent); color:var(--btn-ink); text-decoration:none; font-weight:700; padding:12px 18px; border-radius:999px; }
+    .btn.ghost { background:transparent; color:var(--ink); border:1px solid var(--line); font-weight:600; }
+    .hero { padding:56px 0 40px; display:grid; grid-template-columns:1.05fr .95fr; gap:36px; align-items:center; }
+    .eyebrow { color:var(--accent); letter-spacing:.16em; text-transform:uppercase; font-size:12px; font-weight:700; margin-bottom:16px; }
+    h1 { font-family:"Literata",serif; font-size:clamp(40px, 7vw, 80px); line-height:.95; font-weight:600; }
+    .lead { margin:22px 0 28px; color:var(--muted); max-width:46ch; font-size:18px; }
+    h2 { font-family:"Literata",serif; font-size:clamp(32px, 5vw, 52px); font-weight:600; margin-bottom:8px; }
+    .section { padding:24px 0 64px; }
+    .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+    .service { background:var(--card); border:1px solid var(--line); border-radius:20px; padding:22px; }
+    .service h3 { font-size:17px; margin-bottom:8px; font-weight:600; line-height:1.35; }
+    .cat { color:var(--muted); font-size:12px; margin-bottom:8px; letter-spacing:.02em; }
+    .price { color:var(--accent); margin-top:12px; font-weight:700; }
+    .promo { font-size:13px; color:var(--muted); margin-top:8px; }
+    .ph { display:inline-block; font-size:11px; letter-spacing:.04em; padding:2px 8px; border-radius:999px; border:1px dashed var(--accent); color:var(--ink); background:transparent; }
+    footer { border-top:1px solid var(--line); padding:32px 0 48px; color:var(--muted); font-size:13px; }
+    img { max-width:100%; height:auto; display:block; }
+    .hero-photo, .shot img { object-fit:cover; width:100%; }
+    .hero-photo { border-radius:24px; height:min(520px, 70vw); width:100%; background:var(--card); }
+    .gallery { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; }
+    .shot { margin:0; background:transparent; }
+    .shot img { border-radius:16px; aspect-ratio:4/3; background:var(--card); }
+    .shot figcaption { color:var(--muted); font-size:12px; margin-top:8px; line-height:1.4; }
+    .hint { font-size:13px; color:var(--muted); margin-top:6px; }
+    .facts { display:grid; gap:0; }
+    .facts .row { display:grid; grid-template-columns:140px 1fr; gap:12px; padding:10px 0; border-bottom:1px solid var(--line); }
+    .facts dt { color:var(--muted); font-size:13px; }
+    .facts dd { margin:0; }
+    .note { color:var(--muted); font-size:14px; margin:0 0 20px; max-width:75ch; }
+    .hero-actions, .cta-row { display:flex; flex-wrap:wrap; gap:10px; }
+    .panel { background:var(--card); border:1px solid var(--line); border-radius:24px; padding:8px 28px 20px; }
+    @media (max-width:900px) {
+      .gallery { grid-template-columns:repeat(2,1fr); }
+      .facts .row { grid-template-columns:1fr; gap:2px; }
+    }
+    @media (max-width:800px) {
+      nav { display:none; }
+      .hero, .grid { grid-template-columns:1fr; }
+      .hero { padding-top:36px; }
+      .nav .demo { display:none; }
+    }
+    
+    </style>
+</head>
+<body class="layout-split">
+  <header>
+    <div class="wrap nav">
+      <div class="logo">Подологический центр</div>
+      <span class="demo">демо-концепт</span>
+      <nav>
+        <a href="#gallery">Фото</a>
+        <a href="#services">Услуги</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a class="btn" href="https://wa.me/79939144080" target="_blank" rel="noopener">Записаться</a>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Подология · м. Молодёжная</p>
+        <h1>Подологический<br>центр.</h1>
+        <p class="lead">На Молодогвардейской улице, 19, корпус 1. Цены приёма и обработки — с карточки Яндекс Карт.</p>
+        <div class="hero-actions">
+          <a class="btn" href="https://wa.me/79939144080" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="btn ghost" href="tel:+79939144080">+7 (993) 914-40-80</a>
+          <a class="btn ghost" href="https://t.me/bg_podology" target="_blank" rel="noopener">@bg_podology</a>
+          <a class="btn ghost" href="https://yandex.ru/maps/org/podologicheskiy_tsentr/21526514006/" target="_blank" rel="noopener">Маршрут</a>
+        </div>
+      </div>
+      <img class="hero-photo" src="img/03-interior-cabinet.jpg" alt="Кабинет с анатомическими плакатами и оборудованием." />
+    </section>
+
+    <section class="section" id="gallery">
+      <h2>Кабинет</h2>
+      <p class="note">Фото с официальной галереи карточки Яндекс Карт этого адреса. Стоковые и сгенерированные снимки не использовались.</p>
+      <div class="gallery">
+        <figure class="shot"><img src="img/01-work-treatment.jpg" alt="Приём: обработка стопы под лампой." loading="lazy" width="960" height="1280" /><figcaption>Приём: обработка стопы под лампой.</figcaption></figure><figure class="shot"><img src="img/02-interior-waiting.jpg" alt="Зона ожидания с бирюзовой занавесью." loading="lazy" width="960" height="1280" /><figcaption>Зона ожидания с бирюзовой занавесью.</figcaption></figure><figure class="shot"><img src="img/03-interior-cabinet.jpg" alt="Кабинет с анатомическими плакатами и оборудованием." loading="lazy" width="1280" height="1041" /><figcaption>Кабинет с анатомическими плакатами и оборудованием.</figcaption></figure><figure class="shot"><img src="img/04-work-specialist.jpg" alt="Специалист за работой в кабинете." loading="lazy" width="960" height="1280" /><figcaption>Специалист за работой в кабинете.</figcaption></figure><figure class="shot"><img src="img/05-entrance-yard.jpg" alt="Вход во двор дома, где расположен центр." loading="lazy" width="960" height="720" /><figcaption>Вход во двор дома, где расположен центр.</figcaption></figure><figure class="shot"><img src="img/06-entrance-canopy.jpg" alt="Крыльцо с табличкой подологического центра." loading="lazy" width="1024" height="768" /><figcaption>Крыльцо с табличкой подологического центра.</figcaption></figure><figure class="shot"><img src="img/07-sign.jpg" alt="Вывеска: Подологический центр, часы работы и телефон." loading="lazy" width="960" height="1280" /><figcaption>Вывеска: Подологический центр, часы работы и телефон.</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <h2>Услуги и цены</h2>
+      <p class="note">Подборка из каталога на карточке Яндекс Карт (34 позиции с ценами в полном прайсе).</p>
+      <div class="grid">
+        <article class="service"><div class="cat">Подология</div><h3>Аппаратный маникюр 1 категория (без осложнения)</h3><div class="price">2 500 ₽</div></article><article class="service"><div class="cat">Подология</div><h3>Аппаратный маникюр 3 категории (с тяжелыми осложнениями)</h3><div class="price">3 000 ₽</div></article><article class="service"><div class="cat">Подология</div><h3>Аппаратный/классический маникюр 1 категория (без осложнений)</h3><div class="price">2 500 ₽</div></article><article class="service"><div class="cat">Подология</div><h3>Аппаратный/классический маникюр 2 категория (с осложнениями)</h3><div class="price">3 000 ₽</div></article><article class="service"><div class="cat">Подология</div><h3>Аппаратный/классический маникюр 3 категории (с тяжелыми осложнениями)</h3><div class="price">3 600 ₽</div></article><article class="service"><div class="cat">Подология</div><h3>Взятие образца ногтевой пластины</h3><div class="price">700 ₽</div></article><article class="service"><div class="cat">Подология</div><h3>Гигиенический педикюр 1 категория (без осложнений)</h3><div class="price">5 100 ₽</div></article><article class="service"><div class="cat">Подология</div><h3>Гигиенический педикюр осложненный 2 категория (1 проблемная зона на стопе/ногте)</h3><div class="price">6 000 ₽</div></article><article class="service"><div class="cat">Подология</div><h3>Гигиенический педикюр осложненный 3 категории (тяжелые патологии стоп/ногтей)</h3><div class="price">6 600 ₽</div></article><article class="service"><div class="cat">Подология</div><h3>Изготовление индивидуального ортеза из силикона (простой)</h3><div class="price">2 000 ₽</div></article><article class="service"><div class="cat">Подология</div><h3>Изготовление индивидуального ортеза из силикона (сложный)</h3><div class="price">3 000 ₽</div></article><article class="service"><div class="cat">Подология</div><h3>Исправление ногтевой пластины 2 категории (повторно)</h3><div class="price">4 200 ₽</div></article><article class="service"><div class="cat">Подология</div><h3>Исправление формы ногтевой пластины 1 категории</h3><div class="price">4 800 ₽</div></article><article class="service"><div class="cat">Подология</div><h3>Исправление формы ногтевой пластины 1 категории (повторно)</h3><div class="price">4 000 ₽</div></article><article class="service"><div class="cat">Подология</div><h3>Исправление формы ногтевой пластины 2 категории</h3><div class="price">6 600 ₽</div></article><article class="service"><div class="cat">Подология</div><h3>Консультация</h3><div class="price">2 000 ₽</div></article><article class="service"><div class="cat">Подология</div><h3>Консультация (повторно)</h3><div class="price">1 000 ₽</div></article><article class="service"><div class="cat">Подология</div><h3>Маникюр+ снятие+укрепление гелием+ покрытие гель лаком</h3><div class="price">5 000 ₽</div></article>
+      </div>
+    </section>
+
+    <section class="section" id="contacts">
+      <h2>Контакты</h2>
+      <div class="panel"><dl class='facts'><div class='row'><dt>Адрес</dt><dd>Москва, Молодогвардейская улица, 19, корп. 1</dd></div><div class='row'><dt>График</dt><dd>ежедневно, 09:00–21:00</dd></div><div class='row'><dt>Телефон</dt><dd><a href="tel:+79939144080">+7 (993) 914-40-80</a></dd></div><div class='row'><dt>WhatsApp</dt><dd><a href="https://wa.me/79939144080" target="_blank" rel="noopener">https://wa.me/79939144080</a></dd></div><div class='row'><dt>Telegram</dt><dd><a href="https://t.me/bg_podology" target="_blank" rel="noopener">@bg_podology</a> <span class='hint'>(личный аккаунт)</span></dd></div><div class='row'><dt>Карта</dt><dd><a href="https://yandex.ru/maps/org/podologicheskiy_tsentr/21526514006/" target="_blank" rel="noopener">Яндекс Карты</a></dd></div><div class='row'><dt>Онлайн-запись</dt><dd><a href="https://bg-podology.clients.site/" target="_blank" rel="noopener">витрина clients.site</a> · <a href="https://n987462.yclients.ru/" target="_blank" rel="noopener">YClients</a></dd></div></dl></div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">Это демо-концепт лендинга, не официальный сайт заведения. На странице только данные из открытых карточек (Яндекс Карты), собранные 01.12.2026. Позиции без подтверждённой цены помечены «цена уточняется».</div>
+  </footer>
+</body>
+</html>
