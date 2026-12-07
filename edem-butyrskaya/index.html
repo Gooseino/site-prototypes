@@ -2,6 +2,9 @@
 <html lang="ru" data-theme="dark">
 <head>
 <meta charset="utf-8">
+<meta name="color-scheme" content="only light">
+<meta name="darkreader-lock">
+<meta name="theme-color" content="#141414">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ЭдЭм — ювелирная мастерская, Бутырская улица, 86Б, Москва</title>
 <meta name="description" content="Ювелирная мастерская «ЭдЭм»: ремонт ювелирных изделий, лазерная пайка, гравировка, изготовление ключей. Москва, Бутырская улица, 86Б. Рейтинг 5,0 на Яндекс Картах.">
@@ -143,7 +146,7 @@ footer{margin-top:60px;border-top:1px solid #ffffff14;padding:22px 0 90px;color:
 .mnav{min-width:0;display:none;gap:16px;overflow-x:auto;font-size:14px;color:#c4c8ce;white-space:nowrap;scrollbar-width:none;flex:1}
 /* Theme, search, comparison and review photos */
 :root{color-scheme:dark;--line:#ffffff18;--control:#3a3d42;--control-hover:#4a4e54;--heading:#fff;--nav-text:#c4c8ce;--review-text:#d6d8dc;--link:#4aa3ff;--placeholder:#2a2d31;--overlay:#101113e8}
-:root[data-theme="light"]{color-scheme:light;--bg:#f5f6f8;--nav:#fff;--card:#fff;--card2:#e8edf3;--tx:#27313d;--mut:#596575;--blue:#0876d8;--blue2:#0863b4;--line:#dce1e8;--control:#e4e9ef;--control-hover:#d7dfe8;--heading:#182431;--nav-text:#455263;--review-text:#394553;--link:#096ac6;--placeholder:#e8edf3;--overlay:#f5f6f8f2}
+:root[data-theme="light"]{color-scheme:only light;--bg:#ffffff;--nav:#ffffff;--card:#f7f8fa;--card2:#edf0f4;--tx:#27313d;--mut:#596575;--blue:#0876d8;--blue2:#0863b4;--line:#dce1e8;--control:#e4e9ef;--control-hover:#d7dfe8;--heading:#182431;--nav-text:#455263;--review-text:#394553;--link:#096ac6;--placeholder:#edf0f4;--overlay:#fffffff2}
 h1,h2,h3,.price,.rsum .big,.rev-h b,.hrs .today{color:var(--heading)}
 .links,.mnav,.tab{color:var(--nav-text)}
 .links a:hover,.links a.on,.mnav a.on,.tab.on{color:var(--heading)}
@@ -207,7 +210,8 @@ footer{color:var(--mut)}
 /* Consistent page canvas and loading surfaces across both themes. */
 html,body{background-color:var(--bg);color:var(--tx)}
 :root[data-theme="dark"]{color-scheme:dark}
-:root[data-theme="light"]{color-scheme:light}
+:root[data-theme="light"]{color-scheme:only light}
+html[data-theme="light"],html[data-theme="light"] body{background-color:#ffffff!important;color:#27313d;color-scheme:only light}
 .review-photo{background:var(--placeholder)}
 </style>
 </head>
@@ -320,7 +324,7 @@ html,body{background-color:var(--bg);color:var(--tx)}
  var $=function(s,c){return (c||document).querySelector(s)},$$=function(s,c){return [].slice.call((c||document).querySelectorAll(s))};
  /* theme */
  var theme=$('#theme-toggle'),root=document.documentElement;
- function setTheme(value,save){root.dataset.theme=value;var label=value==='light'?'Включить тёмную тему':'Включить светлую тему';theme.setAttribute('aria-label',label);theme.title=label;if(save){try{localStorage.setItem('edem-theme',value)}catch(e){}}}
+ function setTheme(value,save){root.dataset.theme=value;var metaTheme=document.querySelector('meta[name="theme-color"]');if(metaTheme)metaTheme.content=value==='light'?'#ffffff':'#141414';var label=value==='light'?'Включить тёмную тему':'Включить светлую тему';theme.setAttribute('aria-label',label);theme.title=label;if(save){try{localStorage.setItem('edem-theme',value)}catch(e){}}}
  setTheme(root.dataset.theme==='light'?'light':'dark',false);
  theme.onclick=function(){setTheme(root.dataset.theme==='light'?'dark':'light',true)};
  /* before / after */
