@@ -1,66 +1,269 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
-<meta charset="UTF-8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex,nofollow">
 <title>ЭдЭм — ювелирная мастерская, Бутырская улица, 86Б, Москва</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Fira+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<meta name="description" content="Ювелирная мастерская «ЭдЭм»: ремонт ювелирных изделий, лазерная пайка, гравировка, изготовление ключей. Москва, Бутырская улица, 86Б. Рейтинг 5,0 на Яндекс Картах.">
 <style>
-:root{--bg:#f1ede4;--ink:#1f1c17;--muted:#655d50;--line:#dcd3c2;--accent:#2f5d3a;--accent2:#1e3f28;--card:#fbf8f1;--header:rgba(241,237,228,.9);--btn-ink:#fff;--r:28px;}
-*{box-sizing:border-box;margin:0;padding:0} html{scroll-behavior:smooth}
-body{font-family:"Fira Sans",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
-a{color:var(--accent)} img{max-width:100%;display:block}
-.wrap{width:min(1160px,calc(100% - 32px));margin:0 auto}
-header{position:sticky;top:0;z-index:20;backdrop-filter:blur(12px);background:var(--header);border-bottom:1px solid var(--line)}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
-.logo{font-family:"Yeseva One",serif;font-size:21px;color:var(--ink);text-decoration:none;line-height:1.15}
-.demo{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);border:1px solid var(--line);padding:3px 8px;border-radius:999px;white-space:nowrap}
-nav a{color:var(--muted);text-decoration:none;font-size:14px;margin-left:20px}
-.btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:var(--btn-ink);text-decoration:none;font-weight:700;padding:13px 20px;border-radius:var(--r)}
-.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
-.actions{display:flex;flex-wrap:wrap;gap:10px}
-.eyebrow{color:var(--accent);letter-spacing:.16em;text-transform:uppercase;font-size:12px;font-weight:700;margin-bottom:14px}
-h1{font-family:"Yeseva One",serif;font-size:clamp(38px,6.4vw,78px);line-height:1;font-weight:700}
-h1 small{display:block;font-size:.36em;font-weight:500;margin-top:14px;color:var(--muted);line-height:1.25}
-h2{font-family:"Yeseva One",serif;font-size:clamp(28px,4.4vw,46px);margin-bottom:10px;line-height:1.1}
-.lead{margin:20px 0 26px;color:var(--muted);font-size:18px;max-width:48ch}
-.section{padding:28px 0 60px} .note{color:var(--muted);font-size:14px;margin:0 0 20px;max-width:75ch}
-.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;margin:8px 0 40px}
-.fact{background:var(--card);padding:18px} .fact b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:6px;font-weight:600}
-.hero-photo{width:100%;height:min(540px,70vw);object-fit:cover;border-radius:var(--r);background:var(--card)}
-.gallery{display:grid;gap:12px} .gallery.grid3{grid-template-columns:repeat(3,1fr)} .gallery.grid4{grid-template-columns:repeat(4,1fr)}
-.gallery.grid2{grid-template-columns:repeat(2,1fr)} .gallery.strip{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
-.gallery.strip .shot{flex:0 0 min(420px,80vw);scroll-snap-align:start}
-.shot img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r);background:var(--card)} .gallery.grid2 .shot img{aspect-ratio:16/10}
-.shot figcaption{color:var(--muted);font-size:12px;margin-top:6px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.service{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
-.service h3{font-size:16px;font-weight:600;line-height:1.35} .cat{color:var(--muted);font-size:12px;margin-bottom:6px}
-.price{color:var(--accent);font-weight:700;margin-top:10px}
-.menu{columns:2;column-gap:48px} .mcat{font-family:"Yeseva One",serif;font-size:20px;margin:18px 0 8px;break-after:avoid;color:var(--accent)}
-.mrow{display:flex;align-items:baseline;gap:8px;padding:7px 0;break-inside:avoid} .mn{max-width:70%}
-.dots{flex:1;border-bottom:1px dotted var(--muted);opacity:.6;transform:translateY(-4px)} .mp{font-weight:700;white-space:nowrap;color:var(--accent)}
-.ptable{width:100%;border-collapse:collapse;background:var(--card);border-radius:var(--r);overflow:hidden;border:1px solid var(--line)}
-.ptable th,.ptable td{text-align:left;padding:13px 16px;border-bottom:1px solid var(--line);vertical-align:top}
-.ptable th{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)} .tp{white-space:nowrap;font-weight:700;color:var(--accent);text-align:right}
-.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:8px 22px}
-.row{display:grid;grid-template-columns:150px 1fr;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)} .row:last-child{border-bottom:0}
-.row dt{color:var(--muted);font-size:14px} .hint{color:var(--muted);font-size:13px}
-.cta{background:var(--accent);color:var(--btn-ink);border-radius:var(--r);padding:40px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px;margin:10px 0 60px}
-.cta h2{color:var(--btn-ink);margin:0} .cta .btn{background:var(--btn-ink);color:var(--accent)}
-footer{border-top:1px solid var(--line);padding:30px 0 46px;color:var(--muted);font-size:13px}
-@media(max-width:860px){.grid,.gallery.grid3,.gallery.grid4{grid-template-columns:1fr 1fr}.menu{columns:1}nav a.hide-m{display:none}.row{grid-template-columns:1fr}}
-@media(max-width:520px){.grid,.gallery.grid3,.gallery.grid4,.gallery.grid2{grid-template-columns:1fr}}
-.hero{text-align:center;padding:70px 0 26px} .hero h1{font-size:clamp(46px,9vw,120px);text-transform:uppercase;letter-spacing:-.01em}
-.hero .lead{margin-left:auto;margin-right:auto} .hero .actions{justify-content:center}
-.trip{display:grid;grid-template-columns:1fr 1.4fr 1fr;gap:12px;margin-top:40px} .trip img{width:100%;height:min(380px,50vw);object-fit:cover;border-radius:var(--r)}
-@media(max-width:860px){.trip{grid-template-columns:1fr}.trip img:not(:nth-child(2)){display:none}}</style>
+:root{--bg:#141414;--nav:#26282b;--card:#1f2124;--card2:#2a2d31;--tx:#e9eaec;--mut:#9aa0a8;--blue:#1a8cff;--blue2:#0f78e6;--r:18px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{background:var(--bg);color:var(--tx);font:15px/1.5 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;color:inherit}
+h1,h2,h3{color:#fff;line-height:1.2}
+.wrap{max-width:820px;margin:0 auto;padding:0 20px}
+/* nav */
+.nav{position:sticky;top:0;z-index:50;background:var(--nav);height:56px;box-shadow:0 1px 0 #00000055}
+.nav .in{max-width:1100px;height:100%;margin:0 auto;padding:0 20px;display:flex;align-items:center;gap:22px}
+.logo{width:34px;height:34px;border-radius:50%;flex:none;background:radial-gradient(circle at 30% 25%,#2d7fc4,#0e3f6e);border:2px solid #5fb0f2;display:grid;place-items:center;font-weight:800;font-size:11px;color:#fff;letter-spacing:-.3px}
+.links{display:flex;gap:20px;font-size:14px;color:#c4c8ce}
+.links a:hover,.links a.on{color:#fff}
+.nav .sp{flex:1}
+.ni{display:flex;flex-direction:column;align-items:center;font-size:10px;color:#aeb3ba;gap:2px;line-height:1}
+.ni svg{width:17px;height:17px}
+.pbtn{background:var(--blue);color:#fff;border-radius:999px;padding:9px 18px;font-weight:600;font-size:14px;white-space:nowrap}
+.pbtn{flex:none}.pbtn .short{display:none}
+.pbtn:hover{background:var(--blue2)}
+/* hero */
+.hero{padding-top:34px;padding-bottom:10px}
+.hero-top{display:flex;justify-content:space-between;gap:20px;align-items:flex-start}
+.rate{flex-wrap:wrap;font-size:12px;color:#d6d8dc;display:flex;align-items:center;gap:6px}
+.rate .st{color:#ffc933;letter-spacing:1px}
+.rate a{color:#4aa3ff}
+h1{font-size:40px;font-weight:700;margin:10px 0 8px}
+.tag{color:var(--mut);font-size:14px;max-width:470px}
+.badge{width:110px;height:110px;border-radius:50%;flex:none;background:radial-gradient(circle at 30% 25%,#2f86cf,#0b365f);border:3px solid #5fb0f2;display:grid;place-items:center;text-align:center;color:#fff;font-weight:800;font-size:26px;line-height:1;box-shadow:0 6px 24px #0008}
+.badge small{display:block;font-size:9px;font-weight:600;letter-spacing:1.2px;margin-top:6px;opacity:.9;text-transform:uppercase}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 14px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:12px;font-weight:600;font-size:14px;background:#3a3d42;color:#fff;transition:.15s}
+.btn:hover{background:#4a4e54}
+.btn.blue{background:var(--blue)}.btn.blue:hover{background:var(--blue2)}
+.btn.white{background:#fff;color:#1c2330}.btn.white:hover{background:#e6e9ef}
+.btn svg{width:16px;height:16px}
+.meta{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:12.5px;color:var(--mut);margin-bottom:22px}
+.meta span{display:flex;align-items:center;gap:6px}
+.meta svg{width:14px;height:14px}
+.open{color:#5ed38a}.closed{color:#ff8a80}
+.banner{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:2.2/1;background:#222}
+.banner img{width:100%;height:100%;object-fit:cover;display:block}
+.banner .ad{position:absolute;right:18px;bottom:18px;max-width:75%;background:#0f4468e6;border:2px solid #4b8fb5;border-radius:10px;padding:11px 16px;font-weight:700;font-size:14px;color:#fff}
+.banner .bl{position:absolute;left:16px;top:16px;width:84px;height:84px}
+/* sections */
+section{padding:46px 0 6px}
+h2{font-size:26px;font-weight:700;margin-bottom:6px}
+.sub{color:var(--mut);font-size:13px;margin-bottom:20px;max-width:620px}
+/* slider */
+.slider{position:relative}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:var(--r);gap:0}
+.track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:start;display:grid;grid-template-columns:1fr 1fr;background:#f1f2f6;color:#1b2030;min-height:250px}
+.slide img{width:100%;height:100%;object-fit:cover;display:block;min-height:250px;max-height:300px}
+.slide-t{padding:26px 30px;display:flex;flex-direction:column;justify-content:center;gap:8px;align-items:flex-start}
+.slide-t h3{color:#262a45;font-size:18px;font-weight:600}
+.slide-p{color:#0f6fdc;font-weight:700;font-size:20px}
+.slide-t p{font-size:13px;color:#3a3f55}
+.slide-t .btn{margin-top:8px}
+.arr{position:absolute;top:50%;transform:translateY(-50%);width:34px;height:34px;border-radius:50%;background:#3b3f46cc;color:#fff;font-size:18px;display:grid;place-items:center;z-index:2}
+.arr.l{left:-12px}.arr.r{right:-12px}
+.dots{display:flex;gap:8px;justify-content:center;margin-top:16px}
+.dots i{width:28px;height:3px;border-radius:2px;background:#555a62;cursor:pointer}
+.dots i.on{background:#fff}
+/* catalog */
+.tabs{display:flex;flex-wrap:wrap;gap:6px 22px;margin:14px 0 22px}
+.tab{background:none;color:#c4c8ce;font-size:13px;padding:4px 0;border-bottom:2px solid transparent}
+.tab.on{color:#fff;border-color:var(--blue)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.svc{display:flex;flex-direction:column}
+.tile{aspect-ratio:1/1;border-radius:var(--r);background:#fff;display:grid;place-items:center;font-size:64px;margin-bottom:10px}
+.svc-c{font-size:11px;color:var(--mut);text-transform:uppercase;letter-spacing:.5px}
+.svc h3{font-size:15px;font-weight:600;margin:3px 0}
+.price{font-weight:700;color:#fff;font-size:15px}
+.svc p{font-size:12.5px;color:var(--mut);margin-top:4px}
+.more{display:block;margin:26px auto 0;background:#3a3d42;border-radius:12px;padding:11px 26px;font-weight:600;font-size:14px}
+.more:hover{background:#4a4e54}
+.hidden{display:none!important}
+/* reviews */
+.rsum{display:flex;align-items:center;gap:18px;background:var(--card);border-radius:var(--r);padding:20px 24px;margin:14px 0 20px;flex-wrap:wrap}
+.rsum .big{font-size:44px;font-weight:700;color:#fff;line-height:1}
+.rsum .st{color:#ffc933;font-size:18px;letter-spacing:2px}
+.rsum small{color:var(--mut);display:block;margin-top:2px}
+.rsum .btn{margin-left:auto}
+.revs{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.rev{background:var(--card);border-radius:var(--r);padding:18px}
+.rev-h{display:flex;gap:12px;align-items:center;margin-bottom:10px}
+.rev-h b{display:block;font-size:14px;color:#fff}
+.rev-h span{font-size:12px;color:var(--mut)}
+.rev-h .stars{margin-left:auto;color:#ffc933;font-size:13px;letter-spacing:1px}
+.ava{width:38px;height:38px;border-radius:50%;background:#34506f;color:#fff;display:grid;place-items:center;font-weight:700;flex:none}
+.rev p{font-size:13.5px;color:#d6d8dc;white-space:pre-line;display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden}
+.rev.open p{-webkit-line-clamp:unset;display:block}
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.ph{aspect-ratio:1/1;border-radius:14px;overflow:hidden;background:#222;display:block}
+.ph img{width:100%;height:100%;object-fit:cover;display:block;transition:.25s}
+.ph:hover img{transform:scale(1.05)}
+.lb{position:fixed;inset:0;background:#000d;z-index:100;display:none;align-items:center;justify-content:center;flex-direction:column;gap:10px;padding:20px}
+.lb.on{display:flex}
+.lb img{max-width:100%;max-height:82vh;border-radius:10px}
+.lb span{color:#ddd;font-size:13px}
+/* contacts */
+.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.panel{background:var(--card);border-radius:var(--r);padding:20px 22px}
+.row{display:flex;gap:14px;padding:9px 0;border-bottom:1px solid #ffffff12;font-size:14px}
+.row:last-child{border:0}
+.row dt{width:96px;color:var(--mut);flex:none;font-size:13px}
+.row dd{flex:1}
+.row a{color:#4aa3ff}
+.hrs{display:grid;grid-template-columns:auto auto;gap:3px 14px;justify-content:start;font-size:14px}
+.hrs .today{color:#fff;font-weight:700}
+.map{border-radius:var(--r);overflow:hidden;background:#1f2124;min-height:300px;display:flex;flex-direction:column}
+.map iframe{border:0;width:100%;flex:1;min-height:300px;filter:none}
+.map .ml{padding:12px 16px;font-size:13px;display:flex;justify-content:space-between;gap:10px;background:var(--card)}
+.map .ml a{color:#4aa3ff}
+footer{margin-top:60px;border-top:1px solid #ffffff14;padding:22px 0 90px;color:#6f757d;font-size:12px}
+.fab{display:none}
+@media(max-width:760px){
+ .links{display:none}.nav .in{gap:12px}.ni{display:none}
+ .hero{padding-top:22px}h1{font-size:30px}.badge{width:76px;height:76px;font-size:18px}.badge small{display:none}
+ .banner{aspect-ratio:1.5/1}.banner .ad{font-size:12px;right:10px;bottom:10px;padding:8px 11px}
+ .slide{grid-template-columns:1fr}.slide img{max-height:200px;min-height:180px}.slide-t{padding:18px 20px}
+ .arr{display:none}
+ .grid{grid-template-columns:1fr 1fr;gap:14px}.tile{font-size:48px}
+ .revs,.cgrid{grid-template-columns:1fr}
+ .gal{grid-template-columns:1fr 1fr}
+ .rsum .btn{margin-left:0}
+ .mnav{display:flex!important}.nav .pbtn .full{display:none}.nav .pbtn .short{display:inline}.pbtn{padding:8px 14px}.nav .in{padding:0 14px}
+ .acts .btn{flex:1 1 40%;justify-content:center}
+}
+.mnav{min-width:0;display:none;gap:16px;overflow-x:auto;font-size:14px;color:#c4c8ce;white-space:nowrap;scrollbar-width:none;flex:1}
+</style>
 </head>
 <body>
-<header><div class="wrap nav"><a class="logo" href="#">ЭдЭм</a><span class="demo">демо-концепт</span><nav><a class="hide-m" href="#photos">Фото</a><a class="hide-m" href="#services">Цены</a><a href="#contacts">Контакты</a></nav></div></header>
-<main class="wrap"><section class="hero"><div class="eyebrow">Ювелирная мастерская · м. Дмитровская</div><h1>ЭдЭм<small>Ювелирная мастерская</small></h1><p class="lead">ЭдЭм — ювелирная мастерская по адресу Бутырская улица, 86Б. Ниже — услуги с ценами, график и фото с карточки на Яндекс Картах.</p><div class="actions"><a class="btn" href="https://wa.me/79268000230" target="_blank" rel="noopener">Написать в WhatsApp</a><a class="btn ghost" href="tel:+79268000230">+7 (926) 800-02-30</a></div><div class="trip"><img src=img/02-services.jpg alt=><img src=img/01-interior.jpg alt=><img src=img/03-services.jpg alt=></div></section><div class="facts"><div class="fact"><b>Режим работы</b>пн,вт 10:00–21:00</div><div class="fact"><b>Адрес</b>Бутырская улица, 86Б<br><span class=hint>этаж 2, офис 1</span></div><div class="fact"><b>Рейтинг</b>5,0 на Яндекс Картах · 181 оценок</div><div class="fact"><b>Метро</b>м. Дмитровская (49 м)</div></div><section class="section" id="photos"><h2>Фото</h2><p class="note">Снимки из галереи карточки этого адреса на Яндекс Картах. Стоковые и сгенерированные изображения не использовались.</p><div class="gallery strip"><figure class="shot"><img src="img/01-interior.jpg" alt="Рабочее место ювелира" loading="lazy"><figcaption>Рабочее место ювелира</figcaption></figure><figure class="shot"><img src="img/02-services.jpg" alt="Ремонт подвески: до и после" loading="lazy"><figcaption>Ремонт подвески: до и после</figcaption></figure><figure class="shot"><img src="img/03-services.jpg" alt="Кольцо с жемчугом" loading="lazy"><figcaption>Кольцо с жемчугом</figcaption></figure><figure class="shot"><img src="img/04-exterior.jpg" alt="Витрина мастерской" loading="lazy"><figcaption>Витрина мастерской</figcaption></figure><figure class="shot"><img src="img/05-devices.jpg" alt="Станок для ключей" loading="lazy"><figcaption>Станок для ключей</figcaption></figure><figure class="shot"><img src="img/06-exterior.jpg" alt="Вход с улицы" loading="lazy"><figcaption>Вход с улицы</figcaption></figure><figure class="shot"><img src="img/07-services.jpg" alt="Ремонт крестика" loading="lazy"><figcaption>Ремонт крестика</figcaption></figure></div></section><section class="section" id="services"><h2>Услуги и цены</h2><p class="note">Позиции и цены — с вкладки «Цены» карточки на Яндекс Картах (всего позиций в каталоге: 22). Окончательную стоимость уточняйте у мастера.</p><div class="grid"><article class="service"><div class=cat>Ремонт</div><h3>Ремонт чемоданов</h3><div class="price">1 000 ₽ / 1 шт.</div></article><article class="service"><div class=cat>Ключ (заготовка) / Ключ (заготовка)</div><h3>Пульты от ворот и шлагбаумов</h3><div class="price">1 500 ₽ / 1 шт.</div></article><article class="service"><div class=cat>Ключ (заготовка)</div><h3>Чипы - транспондеры</h3><div class="price">2 500 ₽ / 1 шт.</div></article><article class="service"><div class=cat>Ремонт очков</div><h3>Ремонт очков</h3><div class="price">800 ₽ / 1 шт.</div></article><article class="service"><div class=cat>Металлоремонт</div><h3>Ремонт ювелирных изделии</h3><div class="price">700 ₽ / 1 шт.</div></article><article class="service"><div class=cat>Печати и Штампы</div><h3>Изготовление печати и штампы</h3><div class="price">1 200 ₽ / 1 шт.</div></article><article class="service"><div class=cat>Металоремонт</div><h3>Гравировка на любых поверхностях</h3><div class="price">650 ₽ / 1 шт.</div></article><article class="service"><div class=cat>Дом быта</div><h3>Изготовление ключей</h3><div class="price">250 ₽ / 1 шт.</div></article><article class="service"><div class=cat>Ювелирные работы</div><h3>Ремонт ювелирных изделий</h3><div class="price">950 ₽ / 1 шт.</div></article><article class="service"><div class=cat>КЛЮЧИ</div><h3>Изготовление ключей</h3><div class="price">650 ₽ / 1 шт.</div></article><article class="service"><div class=cat>ключи</div><h3>Изготовления ключей вертикальные</h3><div class="price">400 ₽ / 1 шт.</div></article><article class="service"><div class=cat>Ремонт Часов</div><h3>Ремешок для наручных часов</h3><div class="price">700 ₽ / 1 шт.</div></article><article class="service"><div class=cat>ГРАВИРОВКА</div><h3>Гравировка на стекле</h3><div class="price">800 ₽ / 1 шт.</div></article><article class="service"><div class=cat>Ювелиное украшение</div><h3>РЕМОНТ ЗОЛОТЫХ ИЗДЕЛИИ</h3><div class="price">1 200 ₽ / 1 шт.</div></article><article class="service"><div class=cat>РЕМОНТ ЧАСОВ</div><h3>Замена стекло на часах</h3><div class="price">1 500 ₽ / 1 шт.</div></article><article class="service"><div class=cat>Ключи вертикальный</div><h3>Изготовления ключей KALE</h3><div class="price">450 ₽ / 1 шт.</div></article><article class="service"><div class=cat>Ключ (заготовка) / Ключ (заготовка)</div><h3>Домофонные ключи (таблетки)</h3><div class="price">250 ₽ / 1 шт.</div></article><article class="service"><div class=cat>Металоремонт</div><h3>Лазерная пайка</h3><div class="price">800 ₽ / 1 шт.</div></article></div></section><section class="section" id="contacts"><h2>Контакты</h2><dl class="panel"><div class="row"><dt>WhatsApp</dt><dd><a href="https://wa.me/79268000230" target="_blank" rel="noopener">+79268000230</a></dd></div><div class="row"><dt>Телефон</dt><dd><a href="tel:+79268000230">+7 (926) 800-02-30</a></dd></div><div class="row"><dt>Telegram</dt><dd><a href="https://t.me/+79268000230" target="_blank" rel="noopener">t.me/+79268000230</a></dd></div><div class="row"><dt>Адрес</dt><dd>Москва, Бутырская улица, 86Б, этаж 2, офис 1</dd></div><div class="row"><dt>Режим</dt><dd>пн,вт 10:00–21:00</dd></div><div class="row"><dt>Карта</dt><dd><a href="https://yandex.ru/maps/org/yuvelirnaya_masterskaya/83793820292/" target="_blank" rel="noopener">Открыть на Яндекс Картах</a></dd></div></dl></section><div class="cta"><h2>Записаться в ЭдЭм</h2><a class="btn" href="https://wa.me/79268000230" target="_blank" rel="noopener">Написать в WhatsApp</a></div></main>
-<footer><div class="wrap">Это демо-концепт лендинга, не официальный сайт заведения. На странице только данные из открытой карточки на Яндекс Картах, собранные 01.12.2026: адрес, контакты, график, фото и цены. Цены могут отличаться — уточняйте у заведения.</div></footer>
+<header class="nav"><div class="in">
+ <a href="#top" class="logo" aria-label="ЭдЭм">ЭдЭм</a>
+ <nav class="links"><a href="#promo">Акции</a><a href="#catalog">Каталог</a><a href="#reviews">Отзывы</a><a href="#photos">Фото</a><a href="#contacts">Контакты</a></nav>
+ <nav class="mnav"><a href="#promo">Акции</a><a href="#catalog">Каталог</a><a href="#reviews">Отзывы</a><a href="#photos">Фото</a><a href="#contacts">Контакты</a></nav>
+ <span class="sp"></span>
+ <a class="ni" href="https://wa.me/79268000230" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.7-5.2A8.5 8.5 0 1 1 21 12z"/></svg>Написать</a>
+ <a class="ni" href="https://yandex.ru/maps/?rtext=~55.80794,37.582257&rtt=auto" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/></svg>Как доехать</a>
+ <a class="pbtn" href="tel:+79268000230"><span class="full">+7 926 800-02-30</span><span class="short">Позвонить</span></a>
+</div></header>
+
+<main id="top">
+<div class="wrap hero">
+ <div class="hero-top"><div>
+  <div class="rate"><span class="st">★★★★★</span><b>5,0</b><span style="white-space:nowrap">на <a href="https://yandex.ru/maps/org/yuvelirnaya_masterskaya/83793820292/reviews/" target="_blank" rel="noopener">Яндекс Картах</a></span><span>· 181 оценка</span></div>
+  <h1>ЭдЭм</h1>
+  <div class="tag">Ювелирная мастерская. Ремонт ювелирных изделий, лазерная пайка, гравировка, изготовление ключей</div>
+ </div><div class="badge"><div>ЭдЭм<small>мастерская</small></div></div></div>
+ <div class="acts">
+  <a class="btn blue" href="tel:+79268000230"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Позвонить</a>
+  <a class="btn" href="https://yandex.ru/maps/?rtext=~55.80794,37.582257&rtt=auto" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/></svg>Как доехать</a>
+  <a class="btn" href="https://wa.me/79268000230" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.7-5.2A8.5 8.5 0 1 1 21 12z"/></svg>WhatsApp</a>
+ </div>
+ <div class="meta">
+  <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Москва, Бутырская улица, 86Б, этаж 2, офис 1</span>
+  <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><b id="status" class="open">Открыто</b>&nbsp;<span id="hrsnow" style="gap:0">· пн–сб 10:00–21:00</span></span>
+ </div>
+ <div class="banner"><img src="img/04-exterior.jpg" alt="Витрина мастерской ЭдЭм"><div class="ad">Москва, Бутырская улица, 86Б</div></div>
+</div>
+
+<div class="wrap" id="promo"><section>
+ <h2>Акции и услуги</h2>
+ <p class="sub">Действующих акций в карточке мастерской сейчас нет — здесь основные услуги с реальными ценами «от».</p>
+ <div class="slider"><button class="arr l" aria-label="Назад">‹</button><div class="track" id="track"><div class="slide"><img src="img/02-services.jpg" alt="Ремонт ювелирных изделий" loading="lazy"><div class="slide-t"><h3>Ремонт ювелирных изделий</h3><div class="slide-p">от 700 ₽</div><p>Золото, серебро и бижутерия. Срочный ремонт, точную стоимость уточнит мастер.</p><a class="btn white" href="https://wa.me/79268000230?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%20%D1%8E%D0%B2%D0%B5%D0%BB%D0%B8%D1%80%D0%BD%D1%8B%D1%85%20%D0%B8%D0%B7%D0%B4%D0%B5%D0%BB%D0%B8%D0%B9." target="_blank" rel="noopener">Подробности</a></div></div><div class="slide"><img src="img/03-services.jpg" alt="Постановка камней" loading="lazy"><div class="slide-t"><h3>Постановка камней</h3><div class="slide-p">450 ₽</div><p>Фианит, муассанит, циркон.</p><a class="btn white" href="https://wa.me/79268000230?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0%20%D0%BA%D0%B0%D0%BC%D0%BD%D0%B5%D0%B9." target="_blank" rel="noopener">Подробности</a></div></div><div class="slide"><img src="img/01-interior.jpg" alt="Лазерная пайка и гравировка" loading="lazy"><div class="slide-t"><h3>Лазерная пайка и гравировка</h3><div class="slide-p">от 650 ₽</div><p>Гравировка на стекле, металле, пластике и ювелирных изделиях — от 650 ₽. Лазерная пайка любой сложности — 800 ₽.</p><a class="btn white" href="https://wa.me/79268000230?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%B3%D1%80%D0%B0%D0%B2%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0%20/%20%D0%BB%D0%B0%D0%B7%D0%B5%D1%80%D0%BD%D0%B0%D1%8F%20%D0%BF%D0%B0%D0%B9%D0%BA%D0%B0." target="_blank" rel="noopener">Подробности</a></div></div><div class="slide"><img src="img/07-services.jpg" alt="Ремонт золотых изделий" loading="lazy"><div class="slide-t"><h3>Ремонт золотых изделий</h3><div class="slide-p">1 200 ₽</div><p>Срочный ремонт в вашем присутствии.</p><a class="btn white" href="https://wa.me/79268000230?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%20%D0%B7%D0%BE%D0%BB%D0%BE%D1%82%D1%8B%D1%85%20%D0%B8%D0%B7%D0%B4%D0%B5%D0%BB%D0%B8%D0%B9." target="_blank" rel="noopener">Подробности</a></div></div><div class="slide"><img src="img/05-devices.jpg" alt="Изготовление ключей" loading="lazy"><div class="slide-t"><h3>Изготовление ключей</h3><div class="slide-p">от 250 ₽</div><p>Срочное изготовление, точную стоимость определит мастер. Вертикальные ключи — от 400 ₽, время изготовления 5–10 минут.</p><a class="btn white" href="https://wa.me/79268000230?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9D%D1%83%D0%B6%D0%BD%D0%BE%20%D0%B8%D0%B7%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BA%D0%BB%D1%8E%D1%87." target="_blank" rel="noopener">Подробности</a></div></div><div class="slide"><img src="img/06-exterior.jpg" alt="Пульты, домофонные и автоключи" loading="lazy"><div class="slide-t"><h3>Пульты, домофонные и автоключи</h3><div class="slide-p">от 250 ₽</div><p>Домофонные ключи — от 250 ₽, пульты от ворот и шлагбаумов — от 1 500 ₽, автомобильные ключи — от 1 500 ₽, чипы-транспондеры — 2 500 ₽.</p><a class="btn white" href="https://wa.me/79268000230?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D1%8E%D1%82%20%D0%BF%D1%83%D0%BB%D1%8C%D1%82%D1%8B%20/%20%D0%B4%D0%BE%D0%BC%D0%BE%D1%84%D0%BE%D0%BD%D0%BD%D1%8B%D0%B5%20/%20%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%BE%D0%B1%D0%B8%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5%20%D0%BA%D0%BB%D1%8E%D1%87%D0%B8." target="_blank" rel="noopener">Подробности</a></div></div></div><button class="arr r" aria-label="Вперёд">›</button></div>
+ <div class="dots" id="dots"><i data-d="0"></i><i data-d="1"></i><i data-d="2"></i><i data-d="3"></i><i data-d="4"></i><i data-d="5"></i></div>
+</section></div>
+
+<div class="wrap" id="catalog"><section>
+ <h2>Каталог</h2>
+ <div class="tabs" id="tabs"><button class="tab on" data-f="all">Все</button><button class="tab" data-f="Ювелирные изделия">Ювелирные изделия</button><button class="tab" data-f="Гравировка и пайка">Гравировка и пайка</button><button class="tab" data-f="Ключи и пульты">Ключи и пульты</button><button class="tab" data-f="Часы и очки">Часы и очки</button><button class="tab" data-f="Печати и штампы">Печати и штампы</button><button class="tab" data-f="Другое">Другое</button></div>
+ <div class="grid" id="grid"><article class="svc" data-cat="Ювелирные изделия" data-i="0"><div class="tile">💍</div><div class="svc-b"><div class="svc-c">Ювелирные изделия</div><h3>Ставка камней</h3><div class="price">450 ₽</div><p>Фианит муассанит циркон</p></div></article><article class="svc" data-cat="Ювелирные изделия" data-i="1"><div class="tile">💍</div><div class="svc-b"><div class="svc-c">Ювелирные изделия</div><h3>Ремонт ювелирных изделии</h3><div class="price">700 ₽</div><p>Срочный ремонт. Золото, серебро и бижутерия. точную стоимость уточнит у мастера.</p></div></article><article class="svc" data-cat="Ювелирные изделия" data-i="2"><div class="tile">💍</div><div class="svc-b"><div class="svc-c">Ювелирные изделия</div><h3>Ремонт ювелирных изделий</h3><div class="price">950 ₽</div><p>Срочный ремонт.</p></div></article><article class="svc" data-cat="Ювелирные изделия" data-i="3"><div class="tile">💍</div><div class="svc-b"><div class="svc-c">Ювелирные изделия</div><h3>Ремонт золотых изделии</h3><div class="price">1 200 ₽</div><p>Срочный ремонт в вашей присутствии</p></div></article><article class="svc" data-cat="Гравировка и пайка" data-i="4"><div class="tile">✨</div><div class="svc-b"><div class="svc-c">Гравировка и пайка</div><h3>Гравировка на любых поверхностях</h3><div class="price">650 ₽</div><p>Гравировка на стекле,металле, пластик,ювелирных изделиях. По всем вопросам обращаться мастеру.</p></div></article><article class="svc" data-cat="Гравировка и пайка" data-i="5"><div class="tile">✨</div><div class="svc-b"><div class="svc-c">Гравировка и пайка</div><h3>Лазерная пайка</h3><div class="price">800 ₽</div><p>Лазерная пайка любой сложности.По всем вопросам свяжитесь с мастером.</p></div></article><article class="svc" data-cat="Гравировка и пайка" data-i="6"><div class="tile">✨</div><div class="svc-b"><div class="svc-c">Гравировка и пайка</div><h3>Гравировка на стекле</h3><div class="price">800 ₽</div><p>Быстро и качественно сделаем!</p></div></article><article class="svc" data-cat="Ключи и пульты" data-i="7"><div class="tile">🔑</div><div class="svc-b"><div class="svc-c">Ключи и пульты</div><h3>Домофонные ключи (таблетки)</h3><div class="price">250 ₽</div><p>Изготовление домофонных ключей любой сложности.</p></div></article><article class="svc" data-cat="Ключи и пульты" data-i="8"><div class="tile">🔑</div><div class="svc-b"><div class="svc-c">Ключи и пульты</div><h3>Изготовление ключей</h3><div class="price">250 ₽</div><p>Срочное изготовление. Точное стоимость ключа определит мастер при изготовлении.</p></div></article><article class="svc" data-cat="Ключи и пульты" data-i="9"><div class="tile">🔑</div><div class="svc-b"><div class="svc-c">Ключи и пульты</div><h3>Изготовления ключей вертикальные</h3><div class="price">400 ₽</div><p>Время изготовления 5 минут</p></div></article><article class="svc" data-cat="Ключи и пульты" data-i="10"><div class="tile">🔑</div><div class="svc-b"><div class="svc-c">Ключи и пульты</div><h3>Изготовления ключей KALE</h3><div class="price">450 ₽</div><p>Время изготовления 10 минут</p></div></article><article class="svc" data-cat="Ключи и пульты" data-i="11"><div class="tile">🔑</div><div class="svc-b"><div class="svc-c">Ключи и пульты</div><h3>Изготовление ключей</h3><div class="price">650 ₽</div><p>Время изготовления 10 минут</p></div></article><article class="svc" data-cat="Ключи и пульты" data-i="12"><div class="tile">🔑</div><div class="svc-b"><div class="svc-c">Ключи и пульты</div><h3>Пульты от ворот и шлагбаумов</h3><div class="price">1 500 ₽</div><p>Изготовление и копировка.</p></div></article><article class="svc" data-cat="Ключи и пульты" data-i="13"><div class="tile">🔑</div><div class="svc-b"><div class="svc-c">Ключи и пульты</div><h3>Автомобильные ключи любой марки</h3><div class="price">1 500 ₽</div><p>Изготовление авто мото ключей.уточнить у мастера все нюансы.</p></div></article><article class="svc" data-cat="Ключи и пульты" data-i="14"><div class="tile">🔑</div><div class="svc-b"><div class="svc-c">Ключи и пульты</div><h3>Изготовление домофонные ключи ПИК</h3><div class="price">1 500 ₽</div><p>С гарантией</p></div></article><article class="svc" data-cat="Ключи и пульты" data-i="15"><div class="tile">🔑</div><div class="svc-b"><div class="svc-c">Ключи и пульты</div><h3>Пульт от ворот и шлагбаумов</h3><div class="price">1 900 ₽</div><p>Срочное копирование</p></div></article><article class="svc" data-cat="Ключи и пульты" data-i="16"><div class="tile">🔑</div><div class="svc-b"><div class="svc-c">Ключи и пульты</div><h3>Чипы - транспондеры</h3><div class="price">2 500 ₽</div><p>Программирование авто мото пультов и транспондеров.По всем вопросам связаться с мастером.</p></div></article><article class="svc" data-cat="Часы и очки" data-i="17"><div class="tile">⌚</div><div class="svc-b"><div class="svc-c">Часы и очки</div><h3>Ремешок для наручных часов</h3><div class="price">700 ₽</div><p>Подбор для любых часов</p></div></article><article class="svc" data-cat="Часы и очки" data-i="18"><div class="tile">⌚</div><div class="svc-b"><div class="svc-c">Часы и очки</div><h3>Ремонт очков</h3><div class="price">800 ₽</div><p>Лазерная пайка</p></div></article><article class="svc" data-cat="Часы и очки" data-i="19"><div class="tile">⌚</div><div class="svc-b"><div class="svc-c">Часы и очки</div><h3>Замена стекло на часах</h3><div class="price">1 500 ₽</div></div></article><article class="svc" data-cat="Печати и штампы" data-i="20"><div class="tile">🔖</div><div class="svc-b"><div class="svc-c">Печати и штампы</div><h3>Изготовление печати и штампы</h3><div class="price">1 200 ₽</div><p>Срочное изготовление</p></div></article><article class="svc" data-cat="Другое" data-i="21"><div class="tile">🧳</div><div class="svc-b"><div class="svc-c">Другое</div><h3>Ремонт чемоданов</h3><div class="price">1 000 ₽</div><p>Заранее можно согласовать с мастером</p></div></article></div>
+ <button class="more" id="more">Показать ещё</button>
+ <p class="sub" style="margin:18px 0 0">Цены указаны по данным карточки на Яндекс Картах. Точную стоимость определяет мастер.</p>
+</section></div>
+
+<div class="wrap" id="reviews"><section>
+ <h2>Отзывы</h2>
+ <div class="rsum"><div class="big">5,0</div><div><div class="st">★★★★★</div><small>181 оценка на Яндекс Картах · 147 отзывов</small></div>
+  <a class="btn white" href="https://yandex.ru/maps/org/yuvelirnaya_masterskaya/83793820292/reviews/" target="_blank" rel="noopener">Все отзывы на Яндекс Картах</a></div>
+ <div class="revs" id="revs"><article class="rev" data-i="0"><div class="rev-h"><div class="ava">6</div><div><b>6566</b><span>15 ноября</span></div><div class="stars">★★★★★</div></div><p>Починили кольцо быстро и качественно.
+Спасибо. 
+Кстати, что за металл, случайно не помните? Забыл спросить сразу.
+Ниже фотографии до/после.</p></article><article class="rev" data-i="1"><div class="rev-h"><div class="ava">Т</div><div><b>Татьяна Варгина</b><span>17 августа</span></div><div class="stars">★★★★★</div></div><p>Оставила любимое колечка уменьшить в размере, а это сложнее чем растянуть. Сделали всё на отлично, ещё и почистили. Хожу на смотреться не могу😂</p></article><article class="rev" data-i="2"><div class="rev-h"><div class="ava">А</div><div><b>Анна Швачева (Кулажко)</b><span>13 августа</span></div><div class="stars">★★★★★</div></div><p>Замечательное место с чудесными сотрудниками) Мастер Эдик изготовил 5 ключей очень быстро и сделал очень красивую гравировку на лазере для моего котика😍 Спасибо большое за Ваш труд, процветания💖</p></article><article class="rev" data-i="3"><div class="rev-h"><div class="ava">Р</div><div><b>Рамос А.Л.</b><span>10 августа</span></div><div class="stars">★★★★★</div></div><p>Отлично выполненная работа, тактичное общение с клиентом, оперативное устранение неполадок. Рекомендую, и буду сам обращаться далее.</p></article><article class="rev" data-i="4"><div class="rev-h"><div class="ava">1</div><div><b>1-2-3</b><span>5 августа</span></div><div class="stars">★★★★★</div></div><p>Лучшая мастерская. Качество / скорость / цена.
+Мастер - золотые руки.</p></article><article class="rev" data-i="5"><div class="rev-h"><div class="ava">Ш</div><div><b>Шигорева Наталья</b><span>18 июля</span></div><div class="stars">★★★★★</div></div><p>Распаялись звенья на золотой цепочке. Мастер за полчаса все сделал. Цена очень даже приемлемая!</p></article><article class="rev" data-i="6"><div class="rev-h"><div class="ava">Е</div><div><b>Елизавета Жгун</b><span>16 июля</span></div><div class="stars">★★★★★</div></div><p>Замечательный мастер! Нам нужно было уменьшить на полтора размера колечко, в нескольких мастерских отказали из-за толщины материала. Но мастер Эдуард сделал всё в лучшем виде за пару часов. Ношу и не могу нарадоваться. Большое спасибо мастеру за качественную и честную работу!</p></article><article class="rev" data-i="7"><div class="rev-h"><div class="ava">И</div><div><b>Иван</b><span>16 июля</span></div><div class="stars">★★★★★</div></div><p>Отличный мастер! Быстро, надежно и без накруток цены. Спасибо!</p></article><article class="rev" data-i="8"><div class="rev-h"><div class="ava">Л</div><div><b>Леонид 89/55</b><span>10 июня</span></div><div class="stars">★★★★★</div></div><p>В период &quot;трудного поиска решения проблем&quot; в нашей семье обручальное колечко моей ненаглядной отправилось в полёт с 24го этажа. Но на следующий день &quot;решение&quot; было найдено. А так же и само кольцо. Конечно, сильно изогнуто и поцарапано, собственно как и наши отношения, но найдено - а значит и решение было принято правильное.
+Со всем остальным помог мастер. Восстановил геометрию и отполировал лучше прежнего. После чего оно вернулось на своё законное место ровно в тот самый день, когда было одето в первый раз.
+
+Благодарю Мастера. Он не только починил кольцо, он помог сохранить и укрепить семью.</p></article><article class="rev" data-i="9"><div class="rev-h"><div class="ava">С</div><div><b>Светлана</b><span>10 июня</span></div><div class="stars">★★★★★</div></div><p>Хорошая мастерская, приветливый мастер,  спаял обрыв на золотой цепочке очень быстро и бесплатно почистил, рекомендую, будем снова обращаться, цены приемлемые.</p></article></div>
+ <button class="more" id="morer">Показать ещё</button>
+ <p class="sub" style="margin:18px 0 0">Показаны 10 отзывов с Яндекс Карт, без изменений.</p>
+</section></div>
+
+<div class="wrap" id="photos"><section>
+ <h2>Фото</h2><p class="sub">Фотографии мастерской и работ с карточки на Яндекс Картах.</p>
+ <div class="gal"><a class="ph" href="img/04-exterior.jpg" data-t="Витрина мастерской"><img src="img/04-exterior.jpg" alt="Витрина мастерской" loading="lazy"></a><a class="ph" href="img/01-interior.jpg" data-t="Рабочее место ювелира"><img src="img/01-interior.jpg" alt="Рабочее место ювелира" loading="lazy"></a><a class="ph" href="img/02-services.jpg" data-t="Ремонт подвески: до и после"><img src="img/02-services.jpg" alt="Ремонт подвески: до и после" loading="lazy"></a><a class="ph" href="img/03-services.jpg" data-t="Кольцо с жемчугом"><img src="img/03-services.jpg" alt="Кольцо с жемчугом" loading="lazy"></a><a class="ph" href="img/07-services.jpg" data-t="Ремонт крестика"><img src="img/07-services.jpg" alt="Ремонт крестика" loading="lazy"></a><a class="ph" href="img/05-devices.jpg" data-t="Станок для ключей"><img src="img/05-devices.jpg" alt="Станок для ключей" loading="lazy"></a><a class="ph" href="img/06-exterior.jpg" data-t="Вход с улицы"><img src="img/06-exterior.jpg" alt="Вход с улицы" loading="lazy"></a></div>
+ <p style="margin-top:14px"><a class="btn" href="https://yandex.ru/maps/org/yuvelirnaya_masterskaya/83793820292/gallery/" target="_blank" rel="noopener">Все фото на Яндекс Картах</a></p>
+</section></div>
+
+<div class="wrap" id="contacts"><section>
+ <h2>Контакты</h2><p class="sub" style="margin-bottom:16px">Ювелирная мастерская ЭдЭм · дополнительно: лазерная гравировка</p>
+ <div class="cgrid">
+  <div class="panel"><dl>
+   <div class="row"><dt>Адрес</dt><dd>Москва, Бутырская улица, 86Б, этаж 2, офис 1</dd></div>
+   <div class="row"><dt>Метро</dt><dd>Дмитровская — 49 м</dd></div>
+   <div class="row"><dt>Телефон</dt><dd><a href="tel:+79268000230">+7 (926) 800-02-30</a></dd></div>
+   <div class="row"><dt>WhatsApp</dt><dd><a href="https://wa.me/79268000230" target="_blank" rel="noopener">Написать в WhatsApp</a></dd></div>
+   <div class="row"><dt>Telegram</dt><dd><a href="https://t.me/+79268000230" target="_blank" rel="noopener">Написать в Telegram</a></dd></div>
+   <div class="row"><dt>Время работы</dt><dd><div class="hrs" id="hrs">
+     <span>Понедельник</span><span>10:00–21:00</span><span>Вторник</span><span>10:00–21:00</span><span>Среда</span><span>10:00–21:00</span><span>Четверг</span><span>10:00–21:00</span><span>Пятница</span><span>10:00–21:00</span><span>Суббота</span><span>10:00–21:00</span><span>Воскресенье</span><span>выходной</span></div></dd></div>
+  </dl></div>
+  <div class="map"><iframe src="https://yandex.ru/map-widget/v1/?ll=37.582257%2C55.807940&z=16&pt=37.582257%2C55.807940%2Cpm2rdm" title="Карта: ЭдЭм, Бутырская улица, 86Б" loading="lazy"></iframe>
+   <div class="ml"><span>Бутырская улица, 86Б</span><a href="https://yandex.ru/maps/org/yuvelirnaya_masterskaya/83793820292/" target="_blank" rel="noopener">Открыть на Яндекс Картах</a></div></div>
+ </div>
+</section></div>
+</main>
+
+<footer><div class="wrap">Демо-концепт сайта, не официальный сайт заведения. Данные — из открытой карточки ЭдЭм на Яндекс Картах (адрес, контакты, график, фото, цены, отзывы); цены могут отличаться — уточняйте у мастерской. Сделано Дмитрием, бесплатный черновик только для ознакомления.</div></footer>
+
+<div class="lb" id="lb"><img alt=""><span></span></div>
+<script>
+(function(){
+ var $=function(s,c){return (c||document).querySelector(s)},$$=function(s,c){return [].slice.call((c||document).querySelectorAll(s))};
+ /* status, Moscow time */
+ var d=new Date(Date.now()+(new Date().getTimezoneOffset()+180)*60000),wd=d.getDay(),h=d.getHours()+d.getMinutes()/60;
+ var open=wd!==0&&h>=10&&h<21,st=$('#status');
+ st.textContent=open?'Открыто':(wd===0?'Выходной':'Закрыто');st.className=open?'open':'closed';
+ var rows=$$('#hrs span');var ti=(wd===0?6:wd-1)*2;rows[ti].className=rows[ti+1].className='today';
+ /* slider */
+ var tr=$('#track'),dots=$$('#dots i'),n=dots.length;
+ function cur(){return Math.round(tr.scrollLeft/tr.clientWidth)}
+ function go(i){tr.scrollTo({left:((i%n)+n)%n*tr.clientWidth,behavior:'smooth'})}
+ tr.addEventListener('scroll',function(){var c=cur();dots.forEach(function(x,i){x.className=i===c?'on':''})});
+ dots.forEach(function(x,i){x.onclick=function(){go(i)}});dots[0].className='on';
+ $('.arr.l').onclick=function(){go(cur()-1)};$('.arr.r').onclick=function(){go(cur()+1)};
+ /* catalog */
+ var cards=$$('#grid .svc'),filt='all',lim=9,more=$('#more');
+ function render(){var vis=cards.filter(function(c){return filt==='all'||c.dataset.cat===filt});
+  cards.forEach(function(c){c.classList.add('hidden')});
+  vis.forEach(function(c,i){if(i<lim)c.classList.remove('hidden')});
+  more.classList.toggle('hidden',vis.length<=lim)}
+ $$('#tabs .tab').forEach(function(t){t.onclick=function(){$$('#tabs .tab').forEach(function(x){x.classList.remove('on')});t.classList.add('on');filt=t.dataset.f;lim=9;render()}});
+ more.onclick=function(){lim+=9;render()};render();
+ /* reviews */
+ var rv=$$('#revs .rev'),rl=4,mr=$('#morer');
+ function rr(){rv.forEach(function(c,i){c.classList.toggle('hidden',i>=rl)});mr.classList.toggle('hidden',rl>=rv.length)}
+ mr.onclick=function(){rl+=4;rr()};rr();
+ rv.forEach(function(c){c.onclick=function(){c.classList.toggle('open')}});
+ /* lightbox */
+ var lb=$('#lb');
+ $$('.ph').forEach(function(a){a.onclick=function(e){e.preventDefault();$('img',lb).src=a.getAttribute('href');$('span',lb).textContent=a.dataset.t;lb.classList.add('on')}});
+ lb.onclick=function(){lb.classList.remove('on')};
+ /* nav highlight */
+ var ls=$$('.links a'),secs=ls.map(function(a){return $(a.getAttribute('href'))});
+ addEventListener('scroll',function(){var y=scrollY+120,c=-1;secs.forEach(function(s,i){if(s.offsetTop<=y)c=i});ls.forEach(function(a,i){a.classList.toggle('on',i===c)})},{passive:true});
+})();
+</script>
 </body>
 </html>
