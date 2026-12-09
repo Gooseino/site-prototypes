@@ -1,0 +1,8 @@
+:root{--cream:#f3efe4;--ink:#1b2833;--muted:#5a6570;--blue:#1f4e79;--blue-deep:#163a5c;--line:#ddd4c4;--card:#fffaf2;--font-display:'Iowan Old Style',Palatino,'Palatino Linotype','Liberation Serif',serif;--font-body:Manrope,sans-serif;--logo-h:clamp(160px,26vh,240px);}
+
+.side-card{display:block;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:16px}
+.side-card b{display:block;margin-bottom:6px}
+.side-card p{margin:0 0 8px;color:var(--muted);font-size:14px}
+@media(min-width:900px){.layout-split .band-grid{display:grid;grid-template-columns:260px 1fr;gap:22px;align-items:start}.layout-split .side-card{position:sticky;top:84px}}
+.pprice{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:14px}
+

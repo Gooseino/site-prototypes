@@ -1,0 +1,5 @@
+:root{--cream:#f5f1ea;--ink:#1c2430;--muted:#5e6a74;--blue:#245f86;--blue-deep:#183f5c;--line:#e0d6c8;--card:#fffdf8;--font-display:'Liberation Serif','Times New Roman',serif;--font-body:Manrope,sans-serif;--logo-h:clamp(160px,26vh,240px)}
+
+.layout-rail .hero,.layout-rail .band{box-shadow:inset 12px 0 0 var(--blue)}
+.layout-rail .hero h1{font-weight:700}
+

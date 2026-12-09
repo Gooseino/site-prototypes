@@ -424,6 +424,7 @@ footer {
   color: #8eae8c;
   font-size: 13px;
 }
+footer a { color: #d6ff3c; }
 
 @media (min-width: 800px) {
   .prices { grid-template-columns: 1fr 1fr; }

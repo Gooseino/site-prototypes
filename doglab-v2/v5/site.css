@@ -1,0 +1,6 @@
+:root{--cream:#f4f6f8;--ink:#1a2430;--muted:#60707c;--blue:#2c6cb0;--blue-deep:#1d5084;--line:#d7e0e8;--card:transparent;--font-display:Manrope,sans-serif;--font-body:Manrope,sans-serif;--logo-h:clamp(180px,30vh,280px)}
+
+.layout-air .hero{padding-top:calc(var(--header) + 40px)}
+.layout-air .prow{background:rgba(255,255,255,.72)}
+.layout-air .lead{font-weight:500}
+
