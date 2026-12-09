@@ -55,6 +55,23 @@
   var last = performance.now();
   var running = true;
   var stars = [];
+  var splashes = [];
+  var ptr = { x: 0, y: 0, tx: 0, ty: 0, on: false, vx: 0, vy: 0, energy: 0 };
+  function trackPointer(e) {
+    var rect = sticky.getBoundingClientRect();
+    var nx = e.clientX - rect.left;
+    var ny = e.clientY - rect.top;
+    ptr.vx = nx - ptr.tx;
+    ptr.vy = ny - ptr.ty;
+    ptr.tx = nx;
+    ptr.ty = ny;
+    ptr.on = true;
+    ptr.energy = Math.min(28, ptr.energy + Math.hypot(ptr.vx, ptr.vy) * 0.08);
+  }
+  window.addEventListener("pointermove", trackPointer, { passive: true });
+  window.addEventListener("pointerdown", trackPointer, { passive: true });
+  window.addEventListener("pointerup", function () { ptr.on = false; }, { passive: true });
+  window.addEventListener("pointercancel", function () { ptr.on = false; }, { passive: true });
 
   function narrow() { return window.innerWidth < 800; }
 
@@ -145,19 +162,24 @@
     var h = sticky.clientHeight || window.innerHeight;
     var mobile = w < 800;
     ctx.clearRect(0, 0, w, h);
+    ptr.x += (ptr.tx - ptr.x) * 0.28;
+    ptr.y += (ptr.ty - ptr.y) * 0.28;
+    ptr.energy *= 0.94;
 
     var grow = smooth(p);
-    var popT = clamp(p / 0.18, 0, 1);
-    var pop = popT < 0.62 ? (popT / 0.62) * 1.18 : 1.18 - ((popT - 0.62) / 0.38) * 0.18;
-    if (p > 0.18) pop = 1;
+    var popT = clamp(p / 0.16, 0, 1);
+    var pop = popT < 0.55 ? (popT / 0.55) * 1.28 : 1.28 - ((popT - 0.55) / 0.45) * 0.28;
+    if (p > 0.16) pop = 1;
     var minSide = Math.min(w, h);
     var maxSide = Math.max(w, h);
-    var outer = lerp(minSide * 0.16, maxSide * 0.72, grow) * (p < 0.2 ? lerp(0.72, 1, pop) : 1);
-    var inner = lerp(outer * 0.28, outer * 0.62, grow);
-    var cx = w * 0.5;
-    var cy = h * 0.5;
-    var steps = mobile ? 56 : 84;
-    var rimWob = outer * (0.035 + grow * 0.02);
+    var outer = lerp(minSide * 0.18, maxSide * 0.78, grow) * (p < 0.18 ? lerp(0.62, 1, pop) : 1);
+    var inner = lerp(outer * 0.22, outer * 0.66, grow);
+    var pull = ptr.on ? 0.16 + grow * 0.1 : 0.04;
+    var cx = w * 0.5 + clamp(ptr.x - w * 0.5, -w * 0.16, w * 0.16) * pull;
+    var cy = h * 0.5 + clamp(ptr.y - h * 0.5, -h * 0.14, h * 0.14) * pull;
+    var aim = Math.atan2((ptr.on ? ptr.y : h * 0.5) - cy, (ptr.on ? ptr.x : w * 0.5) - cx);
+    var steps = mobile ? 48 : 78;
+    var rimWob = outer * (0.045 + grow * 0.03 + ptr.energy * 0.004);
 
     if (p > 0.28) {
       for (var i = 0; i < stars.length; i++) {
@@ -188,9 +210,9 @@
     ctx.fillStyle = liquid;
     ctx.fill();
 
-    var arms = mobile ? 3 : 4;
-    var turns = lerp(Math.PI * 2.4, Math.PI * 4.6, grow);
-    var armW = outer * (mobile ? 0.07 : 0.062);
+    var arms = mobile ? 4 : 5;
+    var turns = lerp(Math.PI * 3.1, Math.PI * 6.2, grow);
+    var armW = outer * (mobile ? 0.085 : 0.074);
     for (var a = 0; a < arms; a++) {
       ribbon(cx, cy, spin + a * (Math.PI * 2 / arms), turns, inner * 0.72, outer * 0.9, armW, mobile ? 36 : 52);
       ctx.fillStyle = a % 2 ? "rgba(6,70,18,0.72)" : "rgba(12,100,24,0.58)";
@@ -248,32 +270,49 @@
       ctx.stroke();
     }
 
-    var drops = mobile ? 10 : 16;
-    for (i = 0; i < drops; i++) {
-      var life = (clock * (0.35 + (i % 5) * 0.04) + i * 0.17) % 1;
-      var ang = spin * 0.85 + i * (Math.PI * 2 / drops);
-      var dist = outer * (0.98 + life * (0.18 + grow * 0.28));
-      var x = cx + Math.cos(ang) * dist;
-      var y = cy + Math.sin(ang) * dist * 0.98;
-      var sz = (1 - life) * (mobile ? 7 : 9) + 1;
-      ctx.fillStyle = life < 0.5 ? "rgba(190,255,60,0.9)" : "rgba(236,255,170,0.8)";
+    var spawn = mobile ? 2 : 4;
+    if (ptr.energy > 6) spawn += mobile ? 1 : 3;
+    var cap = mobile ? 48 : 110;
+    for (i = 0; i < spawn && splashes.length < cap; i++) {
+      var near = ptr.on && Math.random() < 0.55;
+      var ang = near ? aim + (Math.random() - 0.5) * 0.9 : Math.random() * Math.PI * 2;
+      var speed = outer * (0.004 + Math.random() * 0.012) * (1 + ptr.energy * 0.04);
+      splashes.push({
+        x: cx + Math.cos(ang) * outer * 0.96,
+        y: cy + Math.sin(ang) * outer * 0.96,
+        vx: Math.cos(ang) * speed + ptr.vx * 0.15,
+        vy: Math.sin(ang) * speed + ptr.vy * 0.15,
+        life: 1,
+        sz: (mobile ? 4 : 6) + Math.random() * 6
+      });
+    }
+    for (i = splashes.length - 1; i >= 0; i--) {
+      var sp = splashes[i];
+      sp.x += sp.vx;
+      sp.y += sp.vy;
+      sp.vy += 0.04;
+      sp.life -= mobile ? 0.025 : 0.018;
+      if (sp.life <= 0) { splashes.splice(i, 1); continue; }
+      ctx.globalAlpha = sp.life;
+      ctx.fillStyle = sp.life > 0.5 ? "#d6ff4a" : "#f4ffc8";
       ctx.beginPath();
-      ctx.ellipse(x, y, sz * 0.7, sz * (1.1 + life), ang, 0, Math.PI * 2);
+      ctx.ellipse(sp.x, sp.y, sp.sz * 0.55 * sp.life, sp.sz * sp.life, Math.atan2(sp.vy, sp.vx), 0, Math.PI * 2);
       ctx.fill();
     }
+    ctx.globalAlpha = 1;
 
-    var sparks = mobile ? 8 : 14;
-    ctx.lineWidth = 1.6;
+    var sparks = mobile ? 12 : 22;
+    ctx.lineWidth = 1.7;
     for (i = 0; i < sparks; i++) {
-      life = (clock * 0.8 + i * 0.13) % 1;
-      ang = -spin * 1.3 + i * 0.9;
-      dist = outer * (1 + life * 0.22);
-      x = cx + Math.cos(ang) * dist;
-      y = cy + Math.sin(ang) * dist;
-      ctx.strokeStyle = "rgba(255,255,210," + (1 - life) * 0.85 + ")";
+      var life = (clock * (1.1 + ptr.energy * 0.05) + i * 0.11) % 1;
+      var ang = -spin * 1.8 + i * 0.7 + (ptr.on ? aim * 0.15 : 0);
+      var dist = outer * (1 + life * (0.28 + ptr.energy * 0.01));
+      var x = cx + Math.cos(ang) * dist;
+      var y = cy + Math.sin(ang) * dist;
+      ctx.strokeStyle = "rgba(255,255,220," + (1 - life) * 0.9 + ")";
       ctx.beginPath();
       ctx.moveTo(x, y);
-      ctx.lineTo(x + Math.cos(ang) * (8 + life * 16), y + Math.sin(ang) * (8 + life * 16));
+      ctx.lineTo(x + Math.cos(ang) * (10 + life * 22), y + Math.sin(ang) * (10 + life * 22));
       ctx.stroke();
     }
   }
@@ -300,7 +339,7 @@
     var dt = Math.min(0.05, (now - last) / 1000);
     last = now;
     var m = progress();
-    var speed = 0.7 + smooth(m.p) * smooth(m.p) * 3.4;
+    var speed = 1.05 + smooth(m.p) * smooth(m.p) * 6.4 + Math.min(3.2, ptr.energy * 0.12);
     spin += dt * speed;
     setBeyond(m.p > 0.42 || m.past);
     paintBg(m.p);
