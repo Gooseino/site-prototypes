@@ -3,447 +3,319 @@
 
   var root = document.documentElement;
   var reduced = root.classList.contains("prm");
+  var gate = document.getElementById("gate");
   var canvas = document.getElementById("vortex");
-  var track = document.getElementById("track");
-  var dock = document.getElementById("dock");
-  var hint = document.getElementById("hint");
-  if (!canvas || !track) return;
-
-  var ctx = canvas.getContext("2d", { alpha: true });
-  var stars = [];
-  var sprite = makeSprite();
-  var dpr = 1;
-  var priceShift = 0;
-  var galleryShift = 0;
-  var spin = 0;
-  var last = performance.now();
-  var lastDock = "";
-  var running = !reduced;
-
-  var beats = {
-    hero: document.querySelector(".beat-hero"),
-    services: document.querySelector(".beat-services"),
-    photos: document.querySelector(".beat-photos"),
-    why: document.querySelector(".beat-why")
-  };
-  var priceStream = document.querySelector("#services .stream");
-  var photoStream = document.querySelector("#photos .stream");
+  var sticky = document.querySelector(".gate-sticky");
+  var label = document.getElementById("gateLabel");
+  var themeMeta = document.querySelector('meta[name="theme-color"]');
+  var scifi = document.querySelector(".scifi");
+  if (!gate) return;
 
   function clamp(v, a, b) { return v < a ? a : v > b ? b : v; }
   function lerp(a, b, t) { return a + (b - a) * t; }
   function smooth(t) { t = clamp(t, 0, 1); return t * t * (3 - 2 * t); }
-  function range(p, a, b) { return smooth((p - a) / (b - a)); }
+
+  function setBeyond(on) {
+    root.classList.toggle("beyond", on);
+    if (themeMeta) themeMeta.setAttribute("content", on ? "#061008" : "#f6f3ec");
+  }
+
+  function sectionCurrent() {
+    var links = document.querySelectorAll("nav a");
+    var current = "";
+    var mark = window.innerHeight * 0.35;
+    ["services", "photos", "why", "contacts"].forEach(function (id) {
+      var el = document.getElementById(id);
+      if (!el) return;
+      var r = el.getBoundingClientRect();
+      if (r.top < mark && r.bottom > mark) current = id;
+    });
+    for (var i = 0; i < links.length; i++) {
+      var id = (links[i].getAttribute("href") || "").replace("#", "");
+      if (id && id === current) links[i].setAttribute("aria-current", "page");
+      else links[i].removeAttribute("aria-current");
+    }
+  }
+
+  if (reduced || !canvas || !sticky) {
+    function calmHeader() {
+      var top = scifi ? scifi.getBoundingClientRect().top : 9999;
+      setBeyond(top < 72);
+      sectionCurrent();
+    }
+    calmHeader();
+    window.addEventListener("scroll", calmHeader, { passive: true });
+    window.addEventListener("resize", calmHeader);
+    return;
+  }
+
+  var ctx = canvas.getContext("2d", { alpha: true });
+  var dpr = 1;
+  var spin = 0;
+  var last = performance.now();
+  var running = true;
+  var stars = [];
 
   function narrow() { return window.innerWidth < 800; }
 
-  function makeSprite() {
-    var c = document.createElement("canvas");
-    c.width = c.height = 64;
-    var g = c.getContext("2d");
-    var rad = g.createRadialGradient(32, 32, 0, 32, 32, 32);
-    rad.addColorStop(0, "rgba(255,255,236,1)");
-    rad.addColorStop(0.2, "rgba(226,255,150,0.95)");
-    rad.addColorStop(0.48, "rgba(120,255,40,0.28)");
-    rad.addColorStop(1, "rgba(120,255,40,0)");
-    g.fillStyle = rad;
-    g.fillRect(0, 0, 64, 64);
-    return c;
-  }
-
   function makeStars() {
-    var area = window.innerWidth * window.innerHeight;
-    var count = Math.max(40, Math.min(narrow() ? 70 : 140, Math.round(area / 12000)));
+    var count = narrow() ? 50 : 110;
     stars = [];
     for (var i = 0; i < count; i++) {
       stars.push({
         x: Math.random(),
         y: Math.random(),
-        r: Math.random() < 0.07 ? 1.8 : Math.random() * 1.15 + 0.25,
+        r: Math.random() < 0.08 ? 1.7 : Math.random() * 1.1 + 0.3,
         p: Math.random() * Math.PI * 2,
-        a: 0.25 + Math.random() * 0.75
+        a: 0.25 + Math.random() * 0.7
       });
     }
   }
 
   function resize() {
-    var cap = narrow() ? 1.25 : 1.6;
-    dpr = Math.min(window.devicePixelRatio || 1, cap);
-    var w = window.innerWidth;
-    var h = window.innerHeight;
-    canvas.width = Math.max(1, Math.round(w * dpr));
-    canvas.height = Math.max(1, Math.round(h * dpr));
+    var rect = sticky.getBoundingClientRect();
+    var w = Math.max(1, rect.width || window.innerWidth);
+    var h = Math.max(1, rect.height || window.innerHeight);
+    dpr = Math.min(window.devicePixelRatio || 1, narrow() ? 1.25 : 1.6);
+    canvas.width = Math.round(w * dpr);
+    canvas.height = Math.round(h * dpr);
     canvas.style.width = w + "px";
     canvas.style.height = h + "px";
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     makeStars();
-    measure();
   }
 
-  function measure() {
-    if (priceStream) {
-      var pw = priceStream.parentElement;
-      priceShift = Math.max(0, priceStream.scrollHeight - pw.clientHeight);
-    }
-    if (photoStream) {
-      var gw = photoStream.parentElement;
-      galleryShift = Math.max(0, photoStream.scrollWidth - gw.clientWidth);
-    }
-  }
-
-  function metrics() {
-    var rect = track.getBoundingClientRect();
-    var total = Math.max(1, track.offsetHeight - window.innerHeight);
+  function progress() {
+    var rect = gate.getBoundingClientRect();
+    var total = Math.max(1, gate.offsetHeight - window.innerHeight);
     var scrolled = -rect.top;
     return {
       p: clamp(scrolled / total, 0, 1),
-      past: clamp((scrolled - total) / window.innerHeight, 0, 1)
+      past: scrolled > total + 8,
+      visible: rect.bottom > -40 && rect.top < window.innerHeight + 40
     };
   }
 
-  function ribbon(cx, cy, base, turns, inner, outer, wobAmp, steps) {
+  function wobbleRadius(base, ang, clock, amount) {
+    return base
+      + Math.sin(ang * 5 + clock * 2.4) * amount
+      + Math.sin(ang * 9 - clock * 3.1) * amount * 0.45
+      + Math.sin(ang * 2.2 + clock * 1.3) * amount * 0.35;
+  }
+
+  function gooDisc(cx, cy, radiusFn, steps) {
+    ctx.beginPath();
+    for (var i = 0; i <= steps; i++) {
+      var ang = (i / steps) * Math.PI * 2;
+      var rad = radiusFn(ang);
+      var x = cx + Math.cos(ang) * rad;
+      var y = cy + Math.sin(ang) * rad * 0.98;
+      if (i === 0) ctx.moveTo(x, y);
+      else ctx.lineTo(x, y);
+    }
+    ctx.closePath();
+  }
+
+  function ribbon(cx, cy, base, turns, inner, outer, width, steps) {
     var left = [];
     var right = [];
-    var mid = [];
     for (var i = 0; i <= steps; i++) {
       var t = i / steps;
-      var ang = base + turns * Math.pow(t, 0.92);
-      var r = inner + (outer - inner) * Math.pow(t, 0.78);
-      var wob = Math.sin(ang * 2.1 + base) * wobAmp * (1 - t * 0.35);
+      var ang = base + turns * Math.pow(t, 0.9);
+      var r = inner + (outer - inner) * Math.pow(t, 0.75);
+      var wob = Math.sin(ang * 3 + base) * (outer * 0.02);
       var rr = r + wob;
       var x = cx + Math.cos(ang) * rr;
-      var y = cy + Math.sin(ang) * rr;
+      var y = cy + Math.sin(ang) * rr * 0.98;
       var px = -Math.sin(ang);
       var py = Math.cos(ang);
-      var w = lerp(inner * 0.085, outer * 0.012, t);
+      var w = width * (1.15 - t * 0.75);
       left.push(x + px * w, y + py * w);
-      right.push(x - px * w * 0.65, y - py * w * 0.65);
-      mid.push(x, y, ang);
+      right.push(x - px * w * 0.72, y - py * w * 0.72);
     }
     ctx.beginPath();
     ctx.moveTo(left[0], left[1]);
     for (var j = 2; j < left.length; j += 2) ctx.lineTo(left[j], left[j + 1]);
     for (var k = right.length - 2; k >= 0; k -= 2) ctx.lineTo(right[k], right[k + 1]);
     ctx.closePath();
-    return mid;
   }
 
-  function draw(clock, open, past) {
-    var w = window.innerWidth;
-    var h = window.innerHeight;
+  function draw(clock, p) {
+    var w = sticky.clientWidth || window.innerWidth;
+    var h = sticky.clientHeight || window.innerHeight;
     var mobile = w < 800;
     ctx.clearRect(0, 0, w, h);
 
-    var i, s, tw;
-    for (i = 0; i < stars.length; i++) {
-      s = stars[i];
-      tw = 0.55 + 0.45 * Math.sin(clock * 1.3 + s.p);
-      ctx.globalAlpha = s.a * tw * (1 - past * 0.35);
-      ctx.fillStyle = i % 5 === 0 ? "#e9ffb0" : "#f4fff6";
-      ctx.fillRect(s.x * w, s.y * h, s.r, s.r);
+    var grow = smooth(p);
+    var popT = clamp(p / 0.18, 0, 1);
+    var pop = popT < 0.62 ? (popT / 0.62) * 1.18 : 1.18 - ((popT - 0.62) / 0.38) * 0.18;
+    if (p > 0.18) pop = 1;
+    var minSide = Math.min(w, h);
+    var maxSide = Math.max(w, h);
+    var outer = lerp(minSide * 0.16, maxSide * 0.72, grow) * (p < 0.2 ? lerp(0.72, 1, pop) : 1);
+    var inner = lerp(outer * 0.28, outer * 0.62, grow);
+    var cx = w * 0.5;
+    var cy = h * 0.5;
+    var steps = mobile ? 56 : 84;
+    var rimWob = outer * (0.035 + grow * 0.02);
+
+    if (p > 0.28) {
+      for (var i = 0; i < stars.length; i++) {
+        var s = stars[i];
+        var tw = 0.55 + 0.45 * Math.sin(clock * 1.4 + s.p);
+        ctx.globalAlpha = s.a * tw * clamp((p - 0.28) / 0.4, 0, 1);
+        ctx.fillStyle = "#f3ffe8";
+        ctx.fillRect(s.x * w, s.y * h, s.r, s.r);
+      }
+      ctx.globalAlpha = 1;
+    }
+
+    function rim(ang) { return wobbleRadius(outer, ang, clock, rimWob); }
+    function rimIn(ang) { return wobbleRadius(outer * 0.9, ang, clock, rimWob * 0.8); }
+
+    gooDisc(cx, cy, rim, steps);
+    ctx.fillStyle = "#06210e";
+    ctx.fill();
+
+    gooDisc(cx, cy, rimIn, steps);
+    var liquid = ctx.createRadialGradient(cx, cy, inner * 0.15, cx, cy, outer);
+    liquid.addColorStop(0, "rgba(255,255,236,0.98)");
+    liquid.addColorStop(0.16, "rgba(223,255,120,0.96)");
+    liquid.addColorStop(0.38, "rgba(140,255,40,0.92)");
+    liquid.addColorStop(0.62, "rgba(46,190,36,0.9)");
+    liquid.addColorStop(0.84, "rgba(14,110,28,0.88)");
+    liquid.addColorStop(1, "rgba(6,60,16,0.95)");
+    ctx.fillStyle = liquid;
+    ctx.fill();
+
+    var arms = mobile ? 3 : 4;
+    var turns = lerp(Math.PI * 2.4, Math.PI * 4.6, grow);
+    var armW = outer * (mobile ? 0.07 : 0.062);
+    for (var a = 0; a < arms; a++) {
+      ribbon(cx, cy, spin + a * (Math.PI * 2 / arms), turns, inner * 0.72, outer * 0.9, armW, mobile ? 36 : 52);
+      ctx.fillStyle = a % 2 ? "rgba(6,70,18,0.72)" : "rgba(12,100,24,0.58)";
+      ctx.fill();
+      ctx.lineWidth = mobile ? 2 : 3;
+      ctx.strokeStyle = "rgba(4,40,12,0.55)";
+      ctx.stroke();
+    }
+    ctx.globalAlpha = 0.55;
+    for (a = 0; a < arms; a++) {
+      ribbon(cx, cy, spin * 1.15 + a * (Math.PI * 2 / arms) + 0.4, turns * 0.92, inner * 0.85, outer * 0.78, armW * 0.38, mobile ? 28 : 40);
+      ctx.fillStyle = "rgba(236,255,170,0.55)";
+      ctx.fill();
     }
     ctx.globalAlpha = 1;
 
-    var openVis = open * (1 - Math.min(1, past) * 0.82);
-    var minSide = Math.min(w, h);
-    var maxSide = Math.max(w, h);
-    var outer = lerp(minSide * (mobile ? 0.3 : 0.33), maxSide * (mobile ? 0.62 : 0.56), openVis);
-    var inner = lerp(outer * 0.46, outer * (mobile ? 0.72 : 0.74), openVis);
-    var cx = w * 0.5;
-    var cy = h * 0.5;
-    var follow = 1 - openVis;
-    var mascot = document.querySelector(".mascot-wrap");
-    if (follow > 0.04 && mascot) {
-      var rect = mascot.getBoundingClientRect();
-      if (rect.width > 20 && rect.bottom > 0 && rect.top < h) {
-        cx = lerp(w * 0.5, rect.left + rect.width / 2, follow);
-        cy = lerp(h * 0.5, rect.top + rect.height * 0.42, follow);
-      }
-    }
-
-    var neb = ctx.createRadialGradient(cx, cy, inner * 0.15, cx, cy, outer * 1.15);
-    neb.addColorStop(0, "rgba(170,255,70," + (0.05 + openVis * 0.08) + ")");
-    neb.addColorStop(0.55, "rgba(40,140,40,0.05)");
-    neb.addColorStop(1, "rgba(0,0,0,0)");
-    ctx.fillStyle = neb;
-    ctx.beginPath();
-    ctx.arc(cx, cy, outer * 1.15, 0, Math.PI * 2);
-    ctx.fill();
-
-    var throat = ctx.createRadialGradient(cx, cy, inner * 0.1, cx, cy, inner);
-    throat.addColorStop(0, "rgba(2,8,4,0.35)");
-    throat.addColorStop(0.7, "rgba(2,8,4,0.05)");
-    throat.addColorStop(1, "rgba(190,255,80,0.05)");
-    ctx.fillStyle = throat;
+    var core = ctx.createRadialGradient(cx, cy, 0, cx, cy, inner);
+    core.addColorStop(0, "rgba(255,255,245,0.95)");
+    core.addColorStop(0.45, "rgba(210,255,120,0.55)");
+    core.addColorStop(1, "rgba(120,255,50,0)");
+    ctx.fillStyle = core;
     ctx.beginPath();
     ctx.arc(cx, cy, inner, 0, Math.PI * 2);
     ctx.fill();
 
-    var grad = ctx.createRadialGradient(cx, cy, inner * 0.55, cx, cy, outer);
-    grad.addColorStop(0, "rgba(255,255,220,0.95)");
-    grad.addColorStop(0.18, "rgba(214,255,70,0.9)");
-    grad.addColorStop(0.5, "rgba(110,255,50,0.55)");
-    grad.addColorStop(0.82, "rgba(40,180,40,0.16)");
-    grad.addColorStop(1, "rgba(20,80,20,0)");
-
-    var arms = mobile ? 4 : 5;
-    var steps = mobile ? 46 : 68;
-    var turns = lerp(Math.PI * 3.3, Math.PI * 5.4, openVis);
-    var wob = lerp(4, 14 + openVis * 8, openVis);
-    var a;
-    ctx.fillStyle = grad;
-    for (a = 0; a < arms; a++) {
-      ctx.globalAlpha = 0.42 + openVis * 0.18;
-      ribbon(cx, cy, spin + a * (Math.PI * 2 / arms), turns, inner * 0.92, outer, wob, steps);
-      ctx.fill();
-    }
-    ctx.globalAlpha = 0.22;
-    var backTurns = turns * 0.8;
-    for (a = 0; a < 3; a++) {
-      ribbon(cx, cy, -spin * 1.25 + a * (Math.PI * 2 / 3), backTurns, inner, outer * 0.96, wob * 0.6, mobile ? 32 : 48);
-      ctx.fill();
-    }
-    ctx.globalAlpha = 1;
-
-    ctx.save();
-    ctx.translate(cx, cy);
-    ctx.rotate(spin);
-    ctx.strokeStyle = "rgba(244,255,210,0.9)";
-    ctx.lineWidth = mobile ? 2 : 2.6;
-    ctx.shadowColor = "rgba(180,255,60,0.85)";
-    ctx.shadowBlur = mobile ? 8 : 16;
-    ctx.beginPath();
-    ctx.arc(0, 0, inner * 0.98, 0, Math.PI * 1.35);
-    ctx.stroke();
-    ctx.shadowBlur = 0;
-    ctx.restore();
-
-    var streaks = mobile ? 28 : 56;
-    var streakLen = lerp(6, 28, openVis);
-    ctx.lineWidth = 1.4;
-    ctx.strokeStyle = "rgba(220,255,140,0.45)";
-    ctx.beginPath();
-    for (i = 0; i < streaks; i++) {
-      var arm = i % arms;
-      var t = (i % (streaks / arms)) / (streaks / arms);
-      var ang = spin * 1.15 + arm * (Math.PI * 2 / arms) + turns * t;
-      var r = inner + (outer - inner) * t;
-      var x = cx + Math.cos(ang) * r;
-      var y = cy + Math.sin(ang) * r;
-      ctx.moveTo(x, y);
-      ctx.lineTo(x - Math.sin(ang) * streakLen, y + Math.cos(ang) * streakLen);
-    }
-    ctx.stroke();
-
-    var sparks = mobile ? 36 : 80;
-    var sparkSize = mobile ? 10 : 14;
-    for (i = 0; i < sparks; i++) {
-      arm = i % arms;
-      t = (i / sparks);
-      ang = spin * (1.05 + arm * 0.02) + arm * (Math.PI * 2 / arms) + turns * t;
-      r = inner + (outer - inner) * Math.pow(t, 0.9);
-      var bob = Math.sin(ang * 3 + clock * 2) * (3 + openVis * 6);
-      x = cx + Math.cos(ang) * (r + bob);
-      y = cy + Math.sin(ang) * (r + bob);
-      var sz = sparkSize * (1.05 - t * 0.65);
-      ctx.globalAlpha = (0.25 + (1 - t) * 0.6) * (1 - past * 0.4);
-      ctx.drawImage(sprite, x - sz / 2, y - sz / 2, sz, sz);
-    }
-    ctx.globalAlpha = 1;
-
-    ctx.save();
-    ctx.translate(cx, cy);
-    ctx.rotate(-spin * 0.35);
-    ctx.strokeStyle = "rgba(190,255,70,0.55)";
-    ctx.lineWidth = 1.5;
-    ctx.setLineDash([5, 11]);
-    ctx.beginPath();
-    ctx.arc(0, 0, outer * 1.02, 0, Math.PI * 2);
-    ctx.stroke();
-    ctx.setLineDash([]);
-    var ticks = mobile ? 36 : 56;
-    for (i = 0; i < ticks; i++) {
-      ang = (i / ticks) * Math.PI * 2;
-      var long = i % 4 === 0;
-      var r0 = outer * (long ? 1.04 : 1.06);
-      var r1 = outer * (long ? 1.14 : 1.1);
-      ctx.strokeStyle = long ? "rgba(230,255,160,0.8)" : "rgba(170,255,70,0.4)";
-      ctx.lineWidth = long ? 2 : 1;
+    var bubbles = mobile ? 7 : 12;
+    for (i = 0; i < bubbles; i++) {
+      var bt = (clock * 0.22 + i / bubbles) % 1;
+      var bang = spin * 0.6 + i * 1.7;
+      var brad = inner * 0.3 + (outer * 0.75 - inner * 0.3) * bt;
+      var bx = cx + Math.cos(bang) * brad;
+      var by = cy + Math.sin(bang) * brad * 0.98;
       ctx.beginPath();
-      ctx.moveTo(Math.cos(ang) * r0, Math.sin(ang) * r0);
-      ctx.lineTo(Math.cos(ang) * r1, Math.sin(ang) * r1);
+      ctx.arc(bx, by, (1 - bt) * (mobile ? 5 : 7) + 1.5, 0, Math.PI * 2);
+      ctx.strokeStyle = "rgba(245,255,210," + (0.35 + (1 - bt) * 0.4) + ")";
+      ctx.lineWidth = 1.4;
       ctx.stroke();
     }
-    ctx.restore();
 
-    var drips = past > 0.28 ? 0 : (mobile ? 5 : 7);
-    for (i = 0; i < drips; i++) {
-      ang = Math.PI / 2 + (i - (drips - 1) / 2) * 0.16;
-      var len = (16 + (i % 3) * 10) * (0.45 + openVis * 0.9) * (0.75 + 0.25 * Math.sin(clock * 2.2 + i));
-      x = cx + Math.cos(ang) * outer * 0.98;
-      y = cy + Math.sin(ang) * outer * 0.98;
-      ctx.fillStyle = "rgba(168,255,60,0.72)";
+    gooDisc(cx, cy, rim, steps);
+    ctx.lineWidth = mobile ? 8 : 12;
+    ctx.strokeStyle = "#07160c";
+    ctx.stroke();
+    ctx.lineWidth = mobile ? 3 : 4.5;
+    ctx.strokeStyle = "rgba(236,255,160,0.95)";
+    gooDisc(cx, cy, function (ang) { return wobbleRadius(outer * 0.94, ang, clock, rimWob * 0.7); }, steps);
+    ctx.stroke();
+
+    if (p > 0.03 && p < 0.3) {
+      var shock = (p - 0.03) / 0.27;
       ctx.beginPath();
-      ctx.ellipse(x, y + len * 0.55, 4 + openVis * 2.5, Math.max(6, len), 0, 0, Math.PI * 2);
-      ctx.fill();
-      ctx.fillStyle = "rgba(230,255,170,0.9)";
+      ctx.arc(cx, cy, outer * (1.05 + shock * 0.55), 0, Math.PI * 2);
+      ctx.strokeStyle = "rgba(210,255,90," + (1 - shock) * 0.7 + ")";
+      ctx.lineWidth = 3;
+      ctx.stroke();
+    }
+
+    var drops = mobile ? 10 : 16;
+    for (i = 0; i < drops; i++) {
+      var life = (clock * (0.35 + (i % 5) * 0.04) + i * 0.17) % 1;
+      var ang = spin * 0.85 + i * (Math.PI * 2 / drops);
+      var dist = outer * (0.98 + life * (0.18 + grow * 0.28));
+      var x = cx + Math.cos(ang) * dist;
+      var y = cy + Math.sin(ang) * dist * 0.98;
+      var sz = (1 - life) * (mobile ? 7 : 9) + 1;
+      ctx.fillStyle = life < 0.5 ? "rgba(190,255,60,0.9)" : "rgba(236,255,170,0.8)";
       ctx.beginPath();
-      ctx.arc(x, y, 3.2, 0, Math.PI * 2);
+      ctx.ellipse(x, y, sz * 0.7, sz * (1.1 + life), ang, 0, Math.PI * 2);
       ctx.fill();
     }
 
-    var flecks = mobile ? 6 : 10;
-    for (i = 0; i < flecks; i++) {
-      ang = spin * 0.9 + i * (Math.PI * 2 / flecks);
-      r = outer * (0.98 + 0.03 * Math.sin(clock * 3 + i));
-      x = cx + Math.cos(ang) * r;
-      y = cy + Math.sin(ang) * r;
-      ctx.fillStyle = "rgba(190,255,70,0.55)";
+    var sparks = mobile ? 8 : 14;
+    ctx.lineWidth = 1.6;
+    for (i = 0; i < sparks; i++) {
+      life = (clock * 0.8 + i * 0.13) % 1;
+      ang = -spin * 1.3 + i * 0.9;
+      dist = outer * (1 + life * 0.22);
+      x = cx + Math.cos(ang) * dist;
+      y = cy + Math.sin(ang) * dist;
+      ctx.strokeStyle = "rgba(255,255,210," + (1 - life) * 0.85 + ")";
       ctx.beginPath();
-      ctx.ellipse(x, y, 3, 8 + openVis * 6, ang + Math.PI / 2, 0, Math.PI * 2);
-      ctx.fill();
+      ctx.moveTo(x, y);
+      ctx.lineTo(x + Math.cos(ang) * (8 + life * 16), y + Math.sin(ang) * (8 + life * 16));
+      ctx.stroke();
     }
   }
 
-  var beatState = [];
-
-  function setBeat(el, opacity, ty, scale) {
-    if (!el) return;
-    el.style.opacity = opacity.toFixed(3);
-    el.style.transform = "translate3d(0," + ty.toFixed(1) + "px,0) scale(" + scale.toFixed(3) + ")";
-    beatState.push({ el: el, opacity: opacity });
-  }
-
-  function commitBeats() {
-    var best = null;
-    var bestO = 0.4;
-    var i;
-    for (i = 0; i < beatState.length; i++) {
-      if (beatState[i].opacity >= bestO) {
-        best = beatState[i].el;
-        bestO = beatState[i].opacity;
-      }
+  function paintBg(p) {
+    var t = smooth(clamp((p - 0.02) / 0.55, 0, 1));
+    var r, g, b;
+    if (t < 0.45) {
+      var u = t / 0.45;
+      r = lerp(246, 24, u);
+      g = lerp(243, 64, u);
+      b = lerp(236, 18, u);
+    } else {
+      var v = (t - 0.45) / 0.55;
+      r = lerp(24, 6, v);
+      g = lerp(64, 16, v);
+      b = lerp(18, 8, v);
     }
-    for (i = 0; i < beatState.length; i++) {
-      var item = beatState[i];
-      var on = item.el === best;
-      item.el.style.pointerEvents = on ? "auto" : "none";
-      if (on) item.el.removeAttribute("inert");
-      else item.el.setAttribute("inert", "");
-      item.el.setAttribute("aria-hidden", item.opacity < 0.2 ? "true" : "false");
-    }
-    beatState = [];
-  }
-
-  function layout(p, past) {
-    var heroOut = range(p, 0.045, 0.12);
-    setBeat(beats.hero, 1 - heroOut, -heroOut * 56, 1 + heroOut * 0.08);
-
-    var sIn = range(p, 0.08, 0.16);
-    var sOut = range(p, 0.4, 0.47);
-    var sHold = clamp((p - 0.16) / (0.4 - 0.16), 0, 1);
-    setBeat(
-      beats.services,
-      sIn * (1 - sOut),
-      (1 - sIn) * 36 - sOut * 48,
-      lerp(0.46, 1, sIn) + sOut * 0.06
-    );
-    if (priceStream) {
-      priceStream.style.transform = "translate3d(0," + (-sHold * priceShift).toFixed(1) + "px,0)";
-    }
-
-    var gIn = range(p, 0.43, 0.51);
-    var gOut = range(p, 0.8, 0.87);
-    var gHold = clamp((p - 0.51) / (0.8 - 0.51), 0, 1);
-    setBeat(
-      beats.photos,
-      gIn * (1 - gOut),
-      (1 - gIn) * 28 - gOut * 36,
-      lerp(0.5, 1, gIn)
-    );
-    if (photoStream) {
-      photoStream.style.transform = "translate3d(" + (-gHold * galleryShift).toFixed(1) + "px,0,0)";
-    }
-
-    var wIn = range(p, 0.84, 0.93);
-    setBeat(beats.why, wIn, (1 - wIn) * 42, lerp(0.62, 1, wIn));
-    commitBeats();
-
-    var links = document.querySelectorAll("nav a");
-    var current = "";
-    if (past > 0.2) current = "contacts";
-    else if (p >= 0.84) current = "why";
-    else if (p >= 0.46) current = "photos";
-    else if (p >= 0.12) current = "services";
-    for (var i = 0; i < links.length; i++) {
-      var id = (links[i].getAttribute("href") || "").slice(1);
-      if (id && id === current) links[i].setAttribute("aria-current", "true");
-      else links[i].removeAttribute("aria-current");
-    }
-  }
-
-  function setDock(text) {
-    if (!dock || text === lastDock) return;
-    dock.textContent = text;
-    lastDock = text;
+    sticky.style.background = "rgb(" + Math.round(r) + "," + Math.round(g) + "," + Math.round(b) + ")";
   }
 
   function frame(now) {
     if (!running) return;
     var dt = Math.min(0.05, (now - last) / 1000);
     last = now;
-    var m = metrics();
-    var open = smooth((m.p - 0.02) / 0.24);
-    var speed = (0.45 + open * open * 3.15) * (1 - m.past * 0.7);
+    var m = progress();
+    var speed = 0.7 + smooth(m.p) * smooth(m.p) * 3.4;
     spin += dt * speed;
-    draw(now / 1000, open, m.past);
-    layout(m.p, m.past);
-    root.style.setProperty("--open", (open * (1 - Math.min(1, m.past) * 0.9)).toFixed(3));
-    var pct = Math.round(open * (1 - m.past * 0.45) * 100);
-    var state = pct < 18 ? "тихо" : pct < 55 ? "раскрутка" : "раскрыт";
-    if (m.past > 0.35) state = "стыковка";
-    setDock("вихрь " + (pct < 10 ? "0" : "") + pct + " · " + state);
-    if (hint) hint.style.display = m.p < 0.04 ? "" : "none";
-    var dockBar = dock && dock.parentElement;
-    if (dockBar) dockBar.style.opacity = m.past > 0.22 ? "0" : "1";
+    setBeyond(m.p > 0.42 || m.past);
+    paintBg(m.p);
+    if (label) label.style.opacity = m.p < 0.16 ? String(1 - m.p / 0.16) : "0";
+    if (m.visible || (m.p > 0 && m.p < 1)) draw(now / 1000, m.p);
+    sectionCurrent();
     requestAnimationFrame(frame);
   }
 
-  function scrollToAt(at) {
-    var total = Math.max(1, track.offsetHeight - window.innerHeight);
-    window.scrollTo({ top: track.offsetTop + at * total, behavior: "smooth" });
-  }
-
-  if (!reduced) {
-    var jumpers = document.querySelectorAll("[data-at]");
-    for (var i = 0; i < jumpers.length; i++) {
-      jumpers[i].addEventListener("click", function (event) {
-        event.preventDefault();
-        scrollToAt(parseFloat(this.getAttribute("data-at")));
-      });
-    }
-    resize();
-    window.addEventListener("resize", resize, { passive: true });
-    window.addEventListener("load", measure);
-    if (document.fonts && document.fonts.ready) document.fonts.ready.then(measure);
-    requestAnimationFrame(frame);
-    var hash = location.hash;
-    if (hash) {
-      var link = document.querySelector('[data-at][href="' + hash + '"]');
-      if (link) {
-        requestAnimationFrame(function () {
-          scrollToAt(parseFloat(link.getAttribute("data-at")));
-        });
-      }
-    }
-  } else if (dock) {
-    dock.textContent = "вихрь · спокойно";
-  }
-
+  resize();
+  window.addEventListener("resize", resize);
+  requestAnimationFrame(frame);
   document.addEventListener("visibilitychange", function () {
-    if (reduced) return;
-    if (document.hidden) {
-      running = false;
-    } else if (!running) {
+    if (document.hidden) running = false;
+    else if (!running) {
       running = true;
       last = performance.now();
       requestAnimationFrame(frame);
