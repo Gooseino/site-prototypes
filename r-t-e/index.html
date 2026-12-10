@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>R.T.E. — тату-салон, Большая Переяславская улица, 10, Москва</title>
+<meta name="description" content="R.T.E.: тату-салон, Большая Переяславская улица, 10. Цены, фото, режим работы и запись в WhatsApp.">
+<meta name="theme-color" content="#f1f0f8">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+<style>:root{--bg:#f1f0f8;--surf:#ffffff;--ink:#221d36;--muted:#625b7c;--line:#dedaee;--acc:#6a4fd1;--acc2:#c7b8ff;--onacc:#fff;--rad:14px;--fd:"Russo One",sans-serif;--fb:"Rubik",system-ui,sans-serif;color-scheme:light}*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;font-family:var(--fb);background:var(--bg);color:var(--ink);line-height:1.6;font-size:16px;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--fd);line-height:1.05;margin:0;font-weight:700;letter-spacing:-.01em;overflow-wrap:break-word;hyphens:auto}
+p{margin:0}
+.wrap{width:min(1200px,calc(100% - 40px));margin-inline:auto;position:relative}
+.sec{padding:clamp(64px,9vw,120px) 0;position:relative;z-index:1}
+.kick{display:inline-flex;align-items:center;gap:10px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:var(--acc)}
+.kick::before{content:"";width:26px;height:1.5px;background:currentColor}
+.h2{font-size:clamp(32px,4.6vw,58px);margin:14px 0 14px}
+.sub{color:var(--muted);max-width:620px}
+.note{font-size:13px;color:var(--muted);margin-top:10px}
+.progress{position:fixed;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--acc),var(--acc2));transform-origin:0 50%;transform:scaleX(0);z-index:60}
+/* buttons */
+.btn{--h:52px;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:var(--h);padding:0 24px;border-radius:999px;background:var(--acc);color:var(--onacc);font-weight:600;text-decoration:none;border:0;cursor:pointer;font:600 15px/1 var(--fb);position:relative;overflow:hidden;transition:transform .25s,box-shadow .25s}
+.btn::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.35) 50%,transparent 70%);transform:translateX(-120%);transition:transform .7s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 30px -10px var(--acc)}
+.btn:hover::after{transform:translateX(120%)}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
+.btn.ghost:hover{box-shadow:inset 0 0 0 1.5px var(--ink)}
+.btn svg{flex:none}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+/* emblem colours */
+.emblem{display:block;flex:none;overflow:visible}
+.em-b{fill:var(--surf)}.em-ln{stroke:var(--acc)}.em-a{fill:var(--acc)}
+.em-ring{fill:var(--ink);font-family:var(--fb);font-weight:600}.em-ring2{fill:var(--onacc);font-family:var(--fb);font-weight:700}
+.em-mono{fill:var(--onacc);font-family:var(--fd);font-weight:700}.em-mono2{fill:var(--ink);font-family:var(--fd);font-weight:700}
+.em-ic{stroke:var(--onacc)}.em-ic2{stroke:var(--acc)}
+.em-spin{transform-origin:60px 60px;animation:spin 26s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+/* reveal */
+.js [data-r]{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.2,.7,.2,1) var(--d,0ms),transform .8s cubic-bezier(.2,.7,.2,1) var(--d,0ms)}
+.js [data-r].in{opacity:1;transform:none}
+.js [data-r="left"]{transform:translateX(-36px)}.js [data-r="right"]{transform:translateX(36px)}.js [data-r="zoom"]{transform:scale(.92)}
+.js [data-r].in{transform:none}
+/* marquee */
+.mq{overflow:hidden;white-space:nowrap;position:relative;z-index:2;padding:16px 0;border-block:1px solid var(--line);background:var(--surf)}
+.mq-t{display:inline-flex;gap:0;animation:mq var(--mqs,38s) linear infinite;will-change:transform}
+.mq-t span{display:inline-flex;align-items:center;gap:22px;padding-right:22px;font-family:var(--fd);font-size:clamp(16px,2vw,24px)}
+.mq-t span svg{color:var(--acc)}
+.mq.rev .mq-t{animation-direction:reverse}
+.mq:hover .mq-t{animation-play-state:paused}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* live badge */
+.live{display:inline-flex;align-items:center;gap:9px;font-size:14px;font-weight:600}
+.live i{width:9px;height:9px;border-radius:50%;background:#999;position:relative;flex:none}
+.live.is-open i{background:#22c55e}.live.is-closed i{background:#ef4444}
+.live.is-open i::after{content:"";position:absolute;inset:-5px;border-radius:50%;border:2px solid #22c55e;animation:ping 1.8s infinite}
+@keyframes ping{0%{transform:scale(.6);opacity:1}100%{transform:scale(1.8);opacity:0}}
+/* tabs + price list */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:26px 0 22px}
+.tab{border:1.5px solid var(--line);background:transparent;color:var(--ink);padding:10px 18px;border-radius:999px;font:500 14px/1.1 var(--fb);cursor:pointer;transition:.25s;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tab:hover{border-color:var(--acc)}.tab.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.plist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.pi{display:flex;flex-direction:column;justify-content:space-between;gap:14px;padding:20px 22px;background:var(--surf);border:1px solid var(--line);border-radius:var(--rad);transition:transform .3s,box-shadow .3s,border-color .3s;position:relative;overflow:hidden}
+.pi::before{content:"";position:absolute;inset:0;background:radial-gradient(240px circle at var(--mx,50%) var(--my,50%),color-mix(in srgb,var(--acc) 14%,transparent),transparent 60%);opacity:0;transition:opacity .3s;pointer-events:none}
+.pi:hover{border-color:color-mix(in srgb,var(--acc) 50%,var(--line));box-shadow:0 18px 40px -24px rgba(0,0,0,.35)}
+.pi:hover::before{opacity:1}
+.pi h3{font-family:var(--fb);font-size:16px;font-weight:600;line-height:1.35}
+.pi .pc{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+.pi .pr{font-family:var(--fd);font-size:20px;color:var(--acc);white-space:nowrap}
+.pi .row{display:flex;justify-content:space-between;align-items:flex-end;gap:14px}
+.pi.pop{animation:pop .5s cubic-bezier(.2,.7,.2,1) var(--d,0ms) both}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:none}}
+.more-wrap .x{display:none!important}.more-wrap.open .x,.more-wrap.filtered .x{display:flex!important}.more-wrap.open .km-row.x,.more-wrap.filtered .km-row.x{display:grid!important}
+.morebtn{margin-top:22px}
+[data-cat][hidden],.more-wrap.filtered [data-cat][hidden],.more-wrap.open [data-cat][hidden]{display:none!important}
+/* accordion */
+.acc{border-top:1px solid var(--line)}
+.acc-i{border-bottom:1px solid var(--line)}
+.acc-h{width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 0;background:none;border:0;color:var(--ink);font:600 clamp(18px,2vw,22px)/1.2 var(--fd);cursor:pointer;text-align:left}
+.acc-h b{font:500 13px var(--fb);color:var(--muted);margin-left:8px}
+.acc-h .pl{width:34px;height:34px;border-radius:50%;border:1.5px solid var(--line);position:relative;flex:none;transition:.3s}
+.acc-h .pl::before,.acc-h .pl::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:1.5px;background:var(--ink);transform:translate(-50%,-50%);transition:.3s}
+.acc-h .pl::after{transform:translate(-50%,-50%) rotate(90deg)}
+.acc-i.open .pl{background:var(--acc);border-color:var(--acc)}.acc-i.open .pl::before,.acc-i.open .pl::after{background:var(--onacc)}
+.acc-i.open .pl::after{transform:translate(-50%,-50%) rotate(0)}
+.acc-b{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s}
+.acc-i.open .acc-b{grid-template-rows:1fr}
+.acc-b>div{overflow:hidden}
+.prow{display:flex;justify-content:space-between;gap:18px;padding:12px 0;border-top:1px dashed var(--line)}
+.prow:first-child{border-top:0}
+.prow span:last-child{font-weight:600;color:var(--acc);white-space:nowrap}
+.acc-b>div>div{padding-bottom:18px}
+/* gallery */
+.gal-m{columns:3 280px;column-gap:16px}
+.gal-m a{display:block;margin-bottom:16px;break-inside:avoid;border-radius:var(--rad);overflow:hidden;position:relative}
+.gal-m img,.gal-g img{width:100%;height:auto;transition:transform .8s cubic-bezier(.2,.7,.2,1),filter .5s}
+.gal-m a:hover img,.gal-g a:hover img{transform:scale(1.06)}
+.gal-m a::after,.gal-g a::after{content:attr(data-cap);position:absolute;left:12px;bottom:12px;padding:6px 12px;border-radius:999px;background:rgba(0,0,0,.55);color:#fff;font-size:12px;backdrop-filter:blur(6px);opacity:0;transform:translateY(8px);transition:.35s}
+.gal-m a:hover::after,.gal-g a:hover::after{opacity:1;transform:none}
+.gal-g{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:14px}
+.gal-g a{position:relative;overflow:hidden;border-radius:var(--rad)}
+.gal-g img{height:100%;object-fit:cover}
+.gal-g a:nth-child(5n+1){grid-column:span 2;grid-row:span 2}
+.gal-g a:nth-child(5n+4){grid-row:span 2}
+.sc{position:relative}
+.sc-track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:6px}
+.sc-track::-webkit-scrollbar{display:none}
+.sc-track a{flex:0 0 min(420px,78vw);aspect-ratio:4/5;scroll-snap-align:start;border-radius:var(--rad);overflow:hidden;position:relative}
+.sc-track a:nth-child(even){aspect-ratio:4/4.4;align-self:flex-end}
+.sc-track img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.sc-track a:hover img{transform:scale(1.05)}
+.sc-nav{display:flex;gap:10px}
+.sc-nav button{width:52px;height:52px;border-radius:50%;border:1.5px solid var(--line);background:var(--surf);color:var(--ink);font-size:22px;cursor:pointer;transition:.25s}
+.sc-nav button:hover{background:var(--acc);color:var(--onacc);border-color:var(--acc)}
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:100;background:rgba(8,8,10,.92);display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:opacity .3s}
+.lb.on{opacity:1;pointer-events:auto}
+.lb figure{margin:0;max-width:min(1100px,92vw);text-align:center}
+.lb img{max-height:80vh;width:auto;margin:auto;border-radius:10px}
+.lb figcaption,.lb-c{color:#ddd;font:14px var(--fb);margin-top:12px}
+.lb-c{position:absolute;top:22px;left:24px}
+.lb button{position:absolute;background:rgba(255,255,255,.1);border:0;color:#fff;width:52px;height:52px;border-radius:50%;font-size:28px;cursor:pointer}
+.lb button:hover{background:rgba(255,255,255,.22)}
+.lb-x{top:16px;right:16px}.lb-p{left:16px;top:50%;translate:0 -50%}.lb-n{right:16px;top:50%;translate:0 -50%}
+/* contacts */
+.ct{display:grid;grid-template-columns:1.05fr 1fr;gap:22px;align-items:stretch}
+.ct-card{background:var(--surf);border:1px solid var(--line);border-radius:var(--rad);padding:clamp(22px,3vw,36px)}
+.ct-row{display:grid;grid-template-columns:120px 1fr;gap:14px;padding:14px 0;border-top:1px solid var(--line)}
+.ct-row:first-of-type{border-top:0}
+.ct-row dt{color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.08em;padding-top:2px}
+.ct-row dd{margin:0;font-weight:500;overflow-wrap:anywhere}
+.ct-row a{text-decoration-color:color-mix(in srgb,var(--acc) 50%,transparent);text-underline-offset:4px}
+.hrs{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.hrs li{display:flex;justify-content:space-between;gap:12px;padding:4px 10px;border-radius:8px;font-size:15px}
+.hrs li.today{background:color-mix(in srgb,var(--acc) 14%,transparent);font-weight:700}
+.map{border-radius:var(--rad);overflow:hidden;min-height:380px;border:1px solid var(--line);background:var(--surf);position:relative}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+/* footer + fab */
+.foot{position:relative;z-index:1;padding:44px 0 110px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+.foot .wrap{display:flex;gap:22px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap}
+.foot b{color:var(--ink);font-size:14px;display:block;margin-bottom:6px}
+.foot p{max-width:760px}
+.fab{position:fixed;right:20px;bottom:20px;z-index:70;display:flex;align-items:center;gap:10px;padding:0 20px 0 14px;height:58px;border-radius:999px;background:#25d366;color:#fff;text-decoration:none;font:600 15px var(--fb);box-shadow:0 14px 34px -10px rgba(37,211,102,.7)}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid #25d366;animation:fab 2.4s infinite}
+@keyframes fab{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.35);opacity:0}}
+.fab svg{width:30px;height:30px}
+/* background fx layer */
+.fx{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.fx canvas{position:absolute;inset:0;opacity:.5}
+.fx .orb{position:absolute;border-radius:50%;filter:blur(70px);opacity:.38;animation:drift 22s ease-in-out infinite alternate}
+.fx .fi{position:absolute;color:var(--acc);opacity:.13;animation:floaty 14s ease-in-out infinite alternate}
+.fx .fi svg{width:100%;height:100%}
+@keyframes drift{0%{transform:translate(0,0) scale(1)}50%{transform:translate(8vw,-6vh) scale(1.15)}100%{transform:translate(-6vw,8vh) scale(.92)}}
+@keyframes floaty{0%{transform:translateY(0) rotate(0)}100%{transform:translateY(-38px) rotate(24deg)}}
+.float{animation:fl 6s ease-in-out infinite alternate}
+@keyframes fl{to{transform:translateY(-14px)}}
+.stat b{display:block;font-family:var(--fd);font-size:clamp(34px,4vw,52px);line-height:1;color:var(--ink)}
+.stat small{color:var(--muted);font-size:13px}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:var(--surf);border:1px solid var(--line);font-size:13px;font-weight:500}
+.chip svg{color:var(--acc)}
+.star{color:#f5b301}
+@media (max-width:860px){.tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-20px;padding-inline:20px}.tabs::-webkit-scrollbar{display:none}.tab{flex:none}.plist{grid-template-columns:1fr}.ct{grid-template-columns:1fr}.gal-g{grid-template-columns:repeat(2,1fr);grid-auto-rows:170px}.gal-g a:nth-child(5n+1){grid-column:span 2}.ct-row{grid-template-columns:96px 1fr}.fab span{display:none}.fab{padding:0;width:58px;justify-content:center}.map{min-height:300px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js [data-r]{opacity:1;transform:none}}
+
+.km-h{position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:1.5px solid var(--ink)}
+.km-nav{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:64px;gap:16px}
+.km-nav .iss{font-size:12px;text-transform:uppercase;letter-spacing:.16em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.km-nav nav{display:flex;gap:26px}
+.km-nav nav a{text-decoration:none;font-weight:600;font-size:14px;text-transform:uppercase;letter-spacing:.06em}
+.km-nav nav a:hover{color:var(--acc)}
+.km-nav .btn{justify-self:end;--h:42px;font-size:13px;border-radius:0}
+.km-hero{padding:46px 0 0;position:relative;z-index:1}
+.km-title{font-size:var(--tfs,clamp(48px,10vw,160px));padding-right:clamp(0px,15vw,210px);line-height:.88;text-transform:uppercase;letter-spacing:-.03em;font-weight:800;position:relative}
+.km-title .ln{display:block;overflow:hidden}
+.km-title .ln>span{display:inline-block;animation:rise 1s cubic-bezier(.2,.7,.2,1) both}
+.km-title .ln:nth-child(2)>span{animation-delay:.12s}.km-title .ln:nth-child(3)>span{animation-delay:.24s}
+.km-title .o{color:transparent;-webkit-text-stroke:2px var(--ink)}
+@keyframes rise{from{transform:translateY(105%)}}
+.km-badge{position:absolute;right:2%;top:-10px;width:clamp(120px,15vw,190px);z-index:3}
+.km-badge .emblem{width:100%;height:auto}
+.km-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:clamp(24px,4vw,56px);margin-top:40px;align-items:end}
+.km-photo{position:relative;aspect-ratio:4/3;overflow:hidden;clip-path:inset(0 0 0 0);animation:wipe 1.3s cubic-bezier(.7,0,.2,1) .2s both}
+.km-photo img{width:100%;height:100%;object-fit:cover}
+@keyframes wipe{from{clip-path:inset(0 100% 0 0)}}
+.km-side{display:flex;flex-direction:column;gap:22px;padding-bottom:10px}
+.km-side p{font-size:clamp(17px,1.5vw,20px)}
+.km-facts{display:grid;grid-template-columns:1fr 1fr;border-top:1.5px solid var(--ink)}
+.km-facts div{padding:14px 0;border-bottom:1px solid var(--line)}
+.km-facts div:nth-child(odd){padding-right:14px;border-right:1px solid var(--line)}.km-facts div:nth-child(even){padding-left:14px}
+.km-facts small{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.14em;color:var(--muted)}
+.km-facts b{font-family:var(--fd);font-size:18px;line-height:1.2}
+.km-bands{position:relative;height:200px;margin:60px 0 0;z-index:2;overflow:hidden}
+.km-bands .mq{position:absolute;left:-5%;right:-5%;top:50%;border:0}
+.km-bands .mq.b1{background:var(--acc);color:var(--onacc);transform:translateY(-50%) rotate(-3deg)}
+.km-bands .mq.b2{background:var(--ink);color:var(--bg);transform:translateY(-50%) rotate(2.4deg)}
+.km-bands .mq .mq-t span svg{color:inherit}
+.km-bands .mq .mq-t span{font-size:clamp(20px,2.6vw,34px);text-transform:uppercase;font-weight:800}
+.km-sh{display:grid;grid-template-columns:auto 1fr;gap:20px 36px;align-items:end;border-bottom:1.5px solid var(--ink);padding-bottom:22px;margin-bottom:10px}
+.km-sh .no{font-family:var(--fd);font-size:clamp(60px,9vw,140px);line-height:.8;color:var(--acc)}
+.km-sh .h2{margin:0}
+.km-list{border-top:0}
+.km-row{display:grid;grid-template-columns:70px 1fr auto;gap:20px;align-items:baseline;padding:20px 0;border-bottom:1px solid var(--line);transition:background .25s,padding .25s}
+.km-row:hover{background:color-mix(in srgb,var(--acc) 8%,transparent);padding-left:12px;padding-right:12px}
+.km-row .ix{font-family:var(--fd);color:var(--muted);font-size:14px}
+.km-row h3{font-family:var(--fb);font-size:clamp(17px,1.7vw,21px);font-weight:600;line-height:1.3}
+.km-row small{display:block;color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.1em;margin-top:4px}
+.km-row .pr{font-family:var(--fd);font-size:clamp(18px,2vw,26px);white-space:nowrap}
+.km-row.pop{animation:pop .5s both var(--d,0ms)}
+.km-tabs .tab{border-radius:0}
+.km-split{display:grid;grid-template-columns:1fr 1.2fr;gap:40px;align-items:center}
+@media (max-width:900px){.km-nav{grid-template-columns:1fr auto}.km-nav nav{display:none}.km-grid{grid-template-columns:1fr}.km-badge{width:96px;top:-30px}.km-row{grid-template-columns:36px 1fr;}.km-row .pr{grid-column:2}.km-bands{height:150px;margin-top:40px}.km-title .o{-webkit-text-stroke:1.4px var(--ink)}.km-split{grid-template-columns:1fr}}
+</style>
+</head>
+<body class="a-kinetic-magazine">
+<div class="progress"></div>
+<div class="fx" aria-hidden="true"><div class="orb" data-depth="0.4" style="width:34vw;height:34vw;left:-8%;top:-6%;background:var(--acc);animation-delay:-0s"></div><div class="orb" data-depth="0.7" style="width:28vw;height:28vw;left:70%;top:30%;background:var(--acc2);animation-delay:-5s"></div><div class="orb" data-depth="1.0" style="width:22vw;height:22vw;left:20%;top:70%;background:var(--acc);animation-delay:-10s"></div></div>
+<header class="km-h" data-hdr><div class="wrap km-nav"><span class="iss">R.T.E. · Тату-салон</span><nav><a href="#services">Прайс</a><a href="#photos">Фото</a><a href="#contacts">Контакты</a></nav><a class="btn" href="https://wa.me/79264201307" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.7a10.7 10.7 0 0 1-5.5-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.7 10.7 0 1 1 16 26.7zm5.9-8c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.7 3.7 0 0 0-1.1 2.7 6.4 6.4 0 0 0 1.3 3.4 14.7 14.7 0 0 0 5.6 5c2.1.9 2.9 1 4 .8a3.4 3.4 0 0 0 2.2-1.6 2.8 2.8 0 0 0 .2-1.6c-.1-.1-.3-.2-.6-.4z"/></svg><span>Записаться</span></a></div></header><main><section class="km-hero" id="top"><div class="wrap"><h1 class="km-title" style="--tfs:clamp(40px,10.00vw,150px)"><span class="ln"><span class="">R.T.E.</span></span><span class="ln"><span style="font-size:.32em;letter-spacing:.02em;color:var(--acc)">Тату-салон</span></span></h1><div class="km-badge"><svg class="emblem" width="190" height="190" viewBox="0 0 120 120" role="img" aria-label="R.T.E.">
+<defs><path id="bpr-t-e1" d="M60,60 m-40,0 a40,40 0 1,1 80,0 a40,40 0 1,1 -80,0"/></defs>
+<g class="em-spin"><polygon points="118.0,60.0 112.5,66.9 116.0,75.0 109.0,80.3 110.2,89.0 102.0,92.3 101.0,101.0 92.3,102.0 89.0,110.2 80.3,109.0 75.0,116.0 66.9,112.5 60.0,118.0 53.1,112.5 45.0,116.0 39.7,109.0 31.0,110.2 27.7,102.0 19.0,101.0 18.0,92.3 9.8,89.0 11.0,80.3 4.0,75.0 7.5,66.9 2.0,60.0 7.5,53.1 4.0,45.0 11.0,39.7 9.8,31.0 18.0,27.7 19.0,19.0 27.7,18.0 31.0,9.8 39.7,11.0 45.0,4.0 53.1,7.5 60.0,2.0 66.9,7.5 75.0,4.0 80.3,11.0 89.0,9.8 92.3,18.0 101.0,19.0 102.0,27.7 110.2,31.0 109.0,39.7 116.0,45.0 112.5,53.1" class="em-a"/>
+<text class="em-ring2" font-size="8" letter-spacing="1.1"><textPath href="#bpr-t-e1" textLength="247" lengthAdjust="spacingAndGlyphs">R.T.E. · ТАТУ-САЛОН · МОСКВА · </textPath></text></g>
+<circle cx="60" cy="60" r="29" class="em-b"/>
+<text x="60" y="68.6" text-anchor="middle" class="em-mono2" font-size="23">RT</text>
+</svg></div><div class="km-grid"><div class="km-photo" data-tilt><img src="img/01-interior.jpg" width="1280" height="800" alt="Интерьер" decoding="async"></div><div class="km-side"><p data-r>Тату-салон рядом с метро «Проспект Мира»: Большая Переяславская улица, 10. Рейтинг на Яндекс Картах — 4,7. Цены, фото и график — на одной странице, запись в один клик.</p><div class="live" data-live><i></i><span>ежедневно, 10:00–19:00</span></div><div class="km-facts" data-r><div><small>Рейтинг</small><b>4,7 ★ · 98</b></div><div><small>Метро</small><b>Проспект Мира</b></div><div><small>Режим</small><b>ежедневно, 10:00–19:00</b></div><div><small>Прайс</small><b>7 позиций</b></div></div><div class="acts" data-r><a class="btn" href="https://wa.me/79264201307" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.7a10.7 10.7 0 0 1-5.5-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.7 10.7 0 1 1 16 26.7zm5.9-8c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.7 3.7 0 0 0-1.1 2.7 6.4 6.4 0 0 0 1.3 3.4 14.7 14.7 0 0 0 5.6 5c2.1.9 2.9 1 4 .8a3.4 3.4 0 0 0 2.2-1.6 2.8 2.8 0 0 0 .2-1.6c-.1-.1-.3-.2-.6-.4z"/></svg><span>Написать в WhatsApp</span></a><a class="btn ghost" href="tel:+79163474865"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span>+7 (916) 347-48-65</span></a></div></div></div></div><div class="km-bands"><div class="mq rev b2" style="--mqs:37s" aria-hidden="true"><div class="mq-t"><span>R.T.E. <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.4 2.6a2 2 0 0 1 2.9 2.9L12 14.8l-2.9-2.9z"/><path d="M9 12c-3 0-4.5 2-4.5 4.5 0 1.6-1 2.5-2 3 4 1 8.5.5 9.4-4.6"/></svg></span><span>Тату-салон <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.4 2.6a2 2 0 0 1 2.9 2.9L12 14.8l-2.9-2.9z"/><path d="M9 12c-3 0-4.5 2-4.5 4.5 0 1.6-1 2.5-2 3 4 1 8.5.5 9.4-4.6"/></svg></span><span>м. Проспект Мира <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.4 2.6a2 2 0 0 1 2.9 2.9L12 14.8l-2.9-2.9z"/><path d="M9 12c-3 0-4.5 2-4.5 4.5 0 1.6-1 2.5-2 3 4 1 8.5.5 9.4-4.6"/></svg></span><span>Большая Переяславская улица, 10 <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.4 2.6a2 2 0 0 1 2.9 2.9L12 14.8l-2.9-2.9z"/><path d="M9 12c-3 0-4.5 2-4.5 4.5 0 1.6-1 2.5-2 3 4 1 8.5.5 9.4-4.6"/></svg></span><span>ежедневно, 10:00–19:00 <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.4 2.6a2 2 0 0 1 2.9 2.9L12 14.8l-2.9-2.9z"/><path d="M9 12c-3 0-4.5 2-4.5 4.5 0 1.6-1 2.5-2 3 4 1 8.5.5 9.4-4.6"/></svg></span><span>Татуировка <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.4 2.6a2 2 0 0 1 2.9 2.9L12 14.8l-2.9-2.9z"/><path d="M9 12c-3 0-4.5 2-4.5 4.5 0 1.6-1 2.5-2 3 4 1 8.5.5 9.4-4.6"/></svg></span><span>Изготовление ремней <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.4 2.6a2 2 0 0 1 2.9 2.9L12 14.8l-2.9-2.9z"/><path d="M9 12c-3 0-4.5 2-4.5 4.5 0 1.6-1 2.5-2 3 4 1 8.5.5 9.4-4.6"/></svg></span><span>Изготовление ювелирных украшений (кольца, брасле <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.4 2.6a2 2 0 0 1 2.9 2.9L12 14.8l-2.9-2.9z"/><path d="M9 12c-3 0-4.5 2-4.5 4.5 0 1.6-1 2.5-2 3 4 1 8.5.5 9.4-4.6"/></svg></span><span>Татуировка - 4-часовой сеанс <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.4 2.6a2 2 0 0 1 2.9 2.9L12 14.8l-2.9-2.9z"/><path d="M9 12c-3 0-4.5 2-4.5 4.5 0 1.6-1 2.5-2 3 4 1 8.5.5 9.4-4.6"/></svg></span><span>Пирсинг (любой) <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.4 2.6a2 2 0 0 1 2.9 2.9L12 14.8l-2.9-2.9z"/><path d="M9 12c-3 0-4.5 2-4.5 4.5 0 1.6-1 2.5-2 3 4 1 8.5.5 9.4-4.6"/></svg></span><span>★ 4,7 на Яндекс Картах <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.4 2.6a2 2 0 0 1 2.9 2.9L12 14.8l-2.9-2.9z"/><path d="M9 12c-3 0-4.5 2-4.5 4.5 0 1.6-1 2.5-2 3 4 1 8.5.5 9.4-4.6"/></svg></span><span>R.T.E. <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.4 2.6a2 2 0 0 1 2.9 2.9L12 14.8l-2.9-2.9z"/><path d="M9 12c-3 0-4.5 2-4.5 4.5 0 1.6-1 2.5-2 3 4 1 8.5.5 9.4-4.6"/></svg></span><span>Тату-салон <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.4 2.6a2 2 0 0 1 2.9 2.9L12 14.8l-2.9-2.9z"/><path d="M9 12c-3 0-4.5 2-4.5 4.5 0 1.6-1 2.5-2 3 4 1 8.5.5 9.4-4.6"/></svg></span><span>м. Проспект Мира <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.4 2.6a2 2 0 0 1 2.9 2.9L12 14.8l-2.9-2.9z"/><path d="M9 12c-3 0-4.5 2-4.5 4.5 0 1.6-1 2.5-2 3 4 1 8.5.5 9.4-4.6"/></svg></span><span>Большая Переяславская улица, 10 <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.4 2.6a2 2 0 0 1 2.9 2.9L12 14.8l-2.9-2.9z"/><path d="M9 12c-3 0-4.5 2-4.5 4.5 0 1.6-1 2.5-2 3 4 1 8.5.5 9.4-4.6"/></svg></span><span>ежедневно, 10:00–19:00 <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.4 2.6a2 2 0 0 1 2.9 2.9L12 14.8l-2.9-2.9z"/><path d="M9 12c-3 0-4.5 2-4.5 4.5 0 1.6-1 2.5-2 3 4 1 8.5.5 9.4-4.6"/></svg></span><span>Татуировка <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.4 2.6a2 2 0 0 1 2.9 2.9L12 14.8l-2.9-2.9z"/><path d="M9 12c-3 0-4.5 2-4.5 4.5 0 1.6-1 2.5-2 3 4 1 8.5.5 9.4-4.6"/></svg></span><span>Изготовление ремней <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.4 2.6a2 2 0 0 1 2.9 2.9L12 14.8l-2.9-2.9z"/><path d="M9 12c-3 0-4.5 2-4.5 4.5 0 1.6-1 2.5-2 3 4 1 8.5.5 9.4-4.6"/></svg></span><span>Изготовление ювелирных украшений (кольца, брасле <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.4 2.6a2 2 0 0 1 2.9 2.9L12 14.8l-2.9-2.9z"/><path d="M9 12c-3 0-4.5 2-4.5 4.5 0 1.6-1 2.5-2 3 4 1 8.5.5 9.4-4.6"/></svg></span><span>Татуировка - 4-часовой сеанс <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.4 2.6a2 2 0 0 1 2.9 2.9L12 14.8l-2.9-2.9z"/><path d="M9 12c-3 0-4.5 2-4.5 4.5 0 1.6-1 2.5-2 3 4 1 8.5.5 9.4-4.6"/></svg></span><span>Пирсинг (любой) <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.4 2.6a2 2 0 0 1 2.9 2.9L12 14.8l-2.9-2.9z"/><path d="M9 12c-3 0-4.5 2-4.5 4.5 0 1.6-1 2.5-2 3 4 1 8.5.5 9.4-4.6"/></svg></span><span>★ 4,7 на Яндекс Картах <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.4 2.6a2 2 0 0 1 2.9 2.9L12 14.8l-2.9-2.9z"/><path d="M9 12c-3 0-4.5 2-4.5 4.5 0 1.6-1 2.5-2 3 4 1 8.5.5 9.4-4.6"/></svg></span></div></div><div class="mq b1" style="--mqs:37s" aria-hidden="true"><div class="mq-t"><span>R.T.E. <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.4 2.6a2 2 0 0 1 2.9 2.9L12 14.8l-2.9-2.9z"/><path d="M9 12c-3 0-4.5 2-4.5 4.5 0 1.6-1 2.5-2 3 4 1 8.5.5 9.4-4.6"/></svg></span><span>Тату-салон <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.4 2.6a2 2 0 0 1 2.9 2.9L12 14.8l-2.9-2.9z"/><path d="M9 12c-3 0-4.5 2-4.5 4.5 0 1.6-1 2.5-2 3 4 1 8.5.5 9.4-4.6"/></svg></span><span>м. Проспект Мира <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.4 2.6a2 2 0 0 1 2.9 2.9L12 14.8l-2.9-2.9z"/><path d="M9 12c-3 0-4.5 2-4.5 4.5 0 1.6-1 2.5-2 3 4 1 8.5.5 9.4-4.6"/></svg></span><span>Большая Переяславская улица, 10 <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.4 2.6a2 2 0 0 1 2.9 2.9L12 14.8l-2.9-2.9z"/><path d="M9 12c-3 0-4.5 2-4.5 4.5 0 1.6-1 2.5-2 3 4 1 8.5.5 9.4-4.6"/></svg></span><span>ежедневно, 10:00–19:00 <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.4 2.6a2 2 0 0 1 2.9 2.9L12 14.8l-2.9-2.9z"/><path d="M9 12c-3 0-4.5 2-4.5 4.5 0 1.6-1 2.5-2 3 4 1 8.5.5 9.4-4.6"/></svg></span><span>Татуировка <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.4 2.6a2 2 0 0 1 2.9 2.9L12 14.8l-2.9-2.9z"/><path d="M9 12c-3 0-4.5 2-4.5 4.5 0 1.6-1 2.5-2 3 4 1 8.5.5 9.4-4.6"/></svg></span><span>Изготовление ремней <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.4 2.6a2 2 0 0 1 2.9 2.9L12 14.8l-2.9-2.9z"/><path d="M9 12c-3 0-4.5 2-4.5 4.5 0 1.6-1 2.5-2 3 4 1 8.5.5 9.4-4.6"/></svg></span><span>Изготовление ювелирных украшений (кольца, брасле <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.4 2.6a2 2 0 0 1 2.9 2.9L12 14.8l-2.9-2.9z"/><path d="M9 12c-3 0-4.5 2-4.5 4.5 0 1.6-1 2.5-2 3 4 1 8.5.5 9.4-4.6"/></svg></span><span>Татуировка - 4-часовой сеанс <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.4 2.6a2 2 0 0 1 2.9 2.9L12 14.8l-2.9-2.9z"/><path d="M9 12c-3 0-4.5 2-4.5 4.5 0 1.6-1 2.5-2 3 4 1 8.5.5 9.4-4.6"/></svg></span><span>Пирсинг (любой) <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.4 2.6a2 2 0 0 1 2.9 2.9L12 14.8l-2.9-2.9z"/><path d="M9 12c-3 0-4.5 2-4.5 4.5 0 1.6-1 2.5-2 3 4 1 8.5.5 9.4-4.6"/></svg></span><span>★ 4,7 на Яндекс Картах <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.4 2.6a2 2 0 0 1 2.9 2.9L12 14.8l-2.9-2.9z"/><path d="M9 12c-3 0-4.5 2-4.5 4.5 0 1.6-1 2.5-2 3 4 1 8.5.5 9.4-4.6"/></svg></span><span>R.T.E. <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.4 2.6a2 2 0 0 1 2.9 2.9L12 14.8l-2.9-2.9z"/><path d="M9 12c-3 0-4.5 2-4.5 4.5 0 1.6-1 2.5-2 3 4 1 8.5.5 9.4-4.6"/></svg></span><span>Тату-салон <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.4 2.6a2 2 0 0 1 2.9 2.9L12 14.8l-2.9-2.9z"/><path d="M9 12c-3 0-4.5 2-4.5 4.5 0 1.6-1 2.5-2 3 4 1 8.5.5 9.4-4.6"/></svg></span><span>м. Проспект Мира <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.4 2.6a2 2 0 0 1 2.9 2.9L12 14.8l-2.9-2.9z"/><path d="M9 12c-3 0-4.5 2-4.5 4.5 0 1.6-1 2.5-2 3 4 1 8.5.5 9.4-4.6"/></svg></span><span>Большая Переяславская улица, 10 <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.4 2.6a2 2 0 0 1 2.9 2.9L12 14.8l-2.9-2.9z"/><path d="M9 12c-3 0-4.5 2-4.5 4.5 0 1.6-1 2.5-2 3 4 1 8.5.5 9.4-4.6"/></svg></span><span>ежедневно, 10:00–19:00 <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.4 2.6a2 2 0 0 1 2.9 2.9L12 14.8l-2.9-2.9z"/><path d="M9 12c-3 0-4.5 2-4.5 4.5 0 1.6-1 2.5-2 3 4 1 8.5.5 9.4-4.6"/></svg></span><span>Татуировка <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.4 2.6a2 2 0 0 1 2.9 2.9L12 14.8l-2.9-2.9z"/><path d="M9 12c-3 0-4.5 2-4.5 4.5 0 1.6-1 2.5-2 3 4 1 8.5.5 9.4-4.6"/></svg></span><span>Изготовление ремней <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.4 2.6a2 2 0 0 1 2.9 2.9L12 14.8l-2.9-2.9z"/><path d="M9 12c-3 0-4.5 2-4.5 4.5 0 1.6-1 2.5-2 3 4 1 8.5.5 9.4-4.6"/></svg></span><span>Изготовление ювелирных украшений (кольца, брасле <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.4 2.6a2 2 0 0 1 2.9 2.9L12 14.8l-2.9-2.9z"/><path d="M9 12c-3 0-4.5 2-4.5 4.5 0 1.6-1 2.5-2 3 4 1 8.5.5 9.4-4.6"/></svg></span><span>Татуировка - 4-часовой сеанс <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.4 2.6a2 2 0 0 1 2.9 2.9L12 14.8l-2.9-2.9z"/><path d="M9 12c-3 0-4.5 2-4.5 4.5 0 1.6-1 2.5-2 3 4 1 8.5.5 9.4-4.6"/></svg></span><span>Пирсинг (любой) <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.4 2.6a2 2 0 0 1 2.9 2.9L12 14.8l-2.9-2.9z"/><path d="M9 12c-3 0-4.5 2-4.5 4.5 0 1.6-1 2.5-2 3 4 1 8.5.5 9.4-4.6"/></svg></span><span>★ 4,7 на Яндекс Картах <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.4 2.6a2 2 0 0 1 2.9 2.9L12 14.8l-2.9-2.9z"/><path d="M9 12c-3 0-4.5 2-4.5 4.5 0 1.6-1 2.5-2 3 4 1 8.5.5 9.4-4.6"/></svg></span></div></div></div></section><section class="sec" id="services"><div class="wrap"><div class="km-sh"><span class="no" data-r>01</span><div><div class="kick" data-r>Прайс</div><h2 class="h2" data-r>Услуги и цены</h2></div></div><p class="note">Позиции и цены — с вкладки «Цены» карточки на Яндекс Картах (всего в каталоге: 7). Окончательную стоимость уточняйте у заведения.</p><div data-tabs><div class="tabs km-tabs" role="tablist"><button class="tab on" data-tab="*" aria-selected="true">Все</button><button class="tab" data-tab="c0" aria-selected="false">Услуги</button><button class="tab" data-tab="c1" aria-selected="false">Изготовление ремней</button><button class="tab" data-tab="c2" aria-selected="false">Изготовление ювелирных украшений</button></div><div class="km-list" id="pl-r-t-e"><div class="km-row" data-cat="c0"><span class="ix">01</span><div><h3>Татуировка</h3><small>Услуги</small></div><span class="pr">5 000 ₽</span></div><div class="km-row" data-cat="c1"><span class="ix">02</span><div><h3>Изготовление ремней</h3><small>Изготовление ремней</small></div><span class="pr">0.10 ₽</span></div><div class="km-row" data-cat="c2"><span class="ix">03</span><div><h3>Изготовление ювелирных украшений (кольца, браслеты и тд)</h3><small>Изготовление ювелирных украшений</small></div><span class="pr">0.10 ₽</span></div><div class="km-row" data-cat="c0"><span class="ix">04</span><div><h3>Татуировка - 4-часовой сеанс</h3><small>Услуги</small></div><span class="pr">10 000 ₽</span></div><div class="km-row" data-cat="c0"><span class="ix">05</span><div><h3>Пирсинг (любой)</h3><small>Услуги</small></div><span class="pr">1 600 ₽</span></div><div class="km-row" data-cat="c0"><span class="ix">06</span><div><h3>Перманентный макияж</h3><small>Услуги</small></div><span class="pr">9 000 ₽</span></div><div class="km-row" data-cat="c0"><span class="ix">07</span><div><h3>Обучение татуировке</h3><small>Услуги</small></div><span class="pr">30 000 ₽</span></div></div></div></div></section><section class="sec" id="photos" style="padding-top:0"><div class="wrap"><div class="km-sh"><span class="no" data-r>02</span><div><div class="kick" data-r>Галерея</div><h2 class="h2" data-r>Фото</h2></div></div><p class="note">Снимки из галереи карточки этого адреса на Яндекс Картах. Стоковые и сгенерированные изображения не использовались.</p><div style="margin-top:26px"><div class="gal-g"><a href="img/02-interior.jpg" data-lb data-cap="Интерьер" data-r="zoom"><img src="img/02-interior.jpg" width="1280" height="800" alt="Интерьер" loading=lazy decoding="async"></a><a href="img/03-interior.jpg" data-lb data-cap="Интерьер" data-r="zoom"><img src="img/03-interior.jpg" width="1280" height="720" alt="Интерьер" loading=lazy decoding="async"></a><a href="img/05-interior.jpg" data-lb data-cap="Интерьер" data-r="zoom"><img src="img/05-interior.jpg" width="1280" height="720" alt="Интерьер" loading=lazy decoding="async"></a><a href="img/06-interior.jpg" data-lb data-cap="Интерьер" data-r="zoom"><img src="img/06-interior.jpg" width="1280" height="720" alt="Интерьер" loading=lazy decoding="async"></a><a href="img/07-interior.jpg" data-lb data-cap="Интерьер" data-r="zoom"><img src="img/07-interior.jpg" width="1280" height="720" alt="Интерьер" loading=lazy decoding="async"></a><a href="img/08-interior.jpg" data-lb data-cap="Интерьер" data-r="zoom"><img src="img/08-interior.jpg" width="1280" height="719" alt="Интерьер" loading=lazy decoding="async"></a><a href="img/09-interior.jpg" data-lb data-cap="Интерьер" data-r="zoom"><img src="img/09-interior.jpg" width="1280" height="720" alt="Интерьер" loading=lazy decoding="async"></a><a href="img/10-interior.jpg" data-lb data-cap="Интерьер" data-r="zoom"><img src="img/10-interior.jpg" width="1280" height="720" alt="Интерьер" loading=lazy decoding="async"></a><a href="img/04-goods.jpg" data-lb data-cap="Товары" data-r="zoom"><img src="img/04-goods.jpg" width="997" height="1280" alt="Товары" loading=lazy decoding="async"></a><a href="img/01-interior.jpg" data-lb data-cap="Интерьер" data-r="zoom"><img src="img/01-interior.jpg" width="1280" height="800" alt="Интерьер" loading=lazy decoding="async"></a></div></div></div></section><section class="sec" style="padding-top:0"><div class="wrap"><div class="cc-stats"><div class="stat" data-r><b><span data-count="4.7" data-dec="1">4,7</span> <span class="star">★</span></b><small>рейтинг на Яндекс Картах</small></div><div class="stat" data-r><b data-count="98">98</b><small>оценок гостей</small></div><div class="stat" data-r><b data-count="7">7</b><small>позиций в прайсе</small></div><div class="stat" data-r><b data-count="72">72</b><small>фото на карточке</small></div></div></div></section><section class="sec" id="contacts" style="padding-top:0"><div class="wrap"><div class="km-sh"><span class="no" data-r>03</span><div><div class="kick" data-r>Контакты</div><h2 class="h2" data-r>Адрес и запись</h2></div></div><div style="margin-top:30px"><div class="ct"><dl class="ct-card" data-r><div class="ct-row"><dt>WhatsApp</dt><dd><a href="https://wa.me/79264201307" target="_blank" rel="noopener">+79264201307</a></dd></div><div class="ct-row"><dt>Телефон</dt><dd><a href="tel:+79163474865">+7 (916) 347-48-65</a></dd></div><div class="ct-row"><dt>Телефон</dt><dd><a href="tel:+79264201307">+7 (926) 420-13-07</a></dd></div><div class="ct-row"><dt>Телефон</dt><dd><a href="tel:+74956805629">+7 (495) 680-56-29</a></dd></div><div class="ct-row"><dt>Адрес</dt><dd>Москва, Большая Переяславская улица, 10<br><small>этаж цокольный</small></dd></div><div class="ct-row"><dt>Метро</dt><dd>м. Проспект Мира (770 м), м. Проспект Мира (970 м), м. Рижская (1,29 км)</dd></div><div class="ct-row"><dt>Режим</dt><dd><div class="live" data-live><i></i><span>ежедневно, 10:00–19:00</span></div><ul class="hrs"><li data-day="0"><span>Пн</span><span>10:00–19:00</span></li><li data-day="1"><span>Вт</span><span>10:00–19:00</span></li><li data-day="2"><span>Ср</span><span>10:00–19:00</span></li><li data-day="3"><span>Чт</span><span>10:00–19:00</span></li><li data-day="4"><span>Пт</span><span>10:00–19:00</span></li><li data-day="5"><span>Сб</span><span>10:00–19:00</span></li><li data-day="6"><span>Вс</span><span>10:00–19:00</span></li></ul></dd></div><div class="ct-row"><dt>Карта</dt><dd><a href="https://yandex.ru/maps/org/r_t_e_/90342382225/" target="_blank" rel="noopener">Открыть на Яндекс Картах</a></dd></div><div class="acts" style="margin-top:22px"><a class="btn" href="https://wa.me/79264201307" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.7a10.7 10.7 0 0 1-5.5-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.7 10.7 0 1 1 16 26.7zm5.9-8c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.7 3.7 0 0 0-1.1 2.7 6.4 6.4 0 0 0 1.3 3.4 14.7 14.7 0 0 0 5.6 5c2.1.9 2.9 1 4 .8a3.4 3.4 0 0 0 2.2-1.6 2.8 2.8 0 0 0 .2-1.6c-.1-.1-.3-.2-.6-.4z"/></svg><span>Записаться в WhatsApp</span></a><a class="btn ghost" href="tel:+79163474865"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span>+7 (916) 347-48-65</span></a></div></dl><div class="map" data-r><iframe src="https://yandex.ru/map-widget/v1/org/r_t_e_/90342382225/" title="R.T.E. на Яндекс Картах" loading="lazy" allowfullscreen></iframe></div></div></div></div></section></main>
+<footer class="foot"><div class="wrap"><div><b>Демо-версия для ознакомления</b><p>Это бесплатный черновик сайта для «R.T.E.», а не официальный сайт заведения. На странице — только данные из открытой карточки на Яндекс Картах (10.12.2026): адрес, контакты, график, фото и цены. Цены могут отличаться — уточняйте у заведения.</p></div><div><svg class="emblem" width="54" height="54" viewBox="0 0 120 120" role="img" aria-label="R.T.E.">
+<defs><path id="bpr-t-e2" d="M60,60 m-40,0 a40,40 0 1,1 80,0 a40,40 0 1,1 -80,0"/></defs>
+<g><polygon points="118.0,60.0 112.5,66.9 116.0,75.0 109.0,80.3 110.2,89.0 102.0,92.3 101.0,101.0 92.3,102.0 89.0,110.2 80.3,109.0 75.0,116.0 66.9,112.5 60.0,118.0 53.1,112.5 45.0,116.0 39.7,109.0 31.0,110.2 27.7,102.0 19.0,101.0 18.0,92.3 9.8,89.0 11.0,80.3 4.0,75.0 7.5,66.9 2.0,60.0 7.5,53.1 4.0,45.0 11.0,39.7 9.8,31.0 18.0,27.7 19.0,19.0 27.7,18.0 31.0,9.8 39.7,11.0 45.0,4.0 53.1,7.5 60.0,2.0 66.9,7.5 75.0,4.0 80.3,11.0 89.0,9.8 92.3,18.0 101.0,19.0 102.0,27.7 110.2,31.0 109.0,39.7 116.0,45.0 112.5,53.1" class="em-a"/>
+<text class="em-ring2" font-size="8" letter-spacing="1.1"><textPath href="#bpr-t-e2" textLength="247" lengthAdjust="spacingAndGlyphs">R.T.E. · ТАТУ-САЛОН · МОСКВА · </textPath></text></g>
+<circle cx="60" cy="60" r="29" class="em-b"/>
+<text x="60" y="68.6" text-anchor="middle" class="em-mono2" font-size="23">RT</text>
+</svg></div></div></footer>
+<a class="fab" href="https://wa.me/79264201307" target="_blank" rel="noopener" aria-label="Написать в WhatsApp"><svg viewBox="0 0 32 32" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.7a10.7 10.7 0 0 1-5.5-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.7 10.7 0 1 1 16 26.7zm5.9-8c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.7 3.7 0 0 0-1.1 2.7 6.4 6.4 0 0 0 1.3 3.4 14.7 14.7 0 0 0 5.6 5c2.1.9 2.9 1 4 .8a3.4 3.4 0 0 0 2.2-1.6 2.8 2.8 0 0 0 .2-1.6c-.1-.1-.3-.2-.6-.4z"/></svg><span>Записаться</span></a>
+<script>window.__SITE={"fx": "orbs", "sched": {"all": false, "d": [[600, 1140], [600, 1140], [600, 1140], [600, 1140], [600, 1140], [600, 1140], [600, 1140]]}};</script>
+<script>(function(){
+var d=document,root=d.documentElement,RM=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches,FINE=window.matchMedia&&matchMedia('(pointer:fine)').matches;
+root.classList.add('js');
+var C=window.__SITE||{};
+/* reveal with stagger */
+var rs=[].slice.call(d.querySelectorAll('[data-r]'));
+rs.forEach(function(el){var p=el.parentNode,sib=[].slice.call(p.children).filter(function(x){return x.hasAttribute('data-r')});el.style.setProperty('--d',(sib.indexOf(el)%8)*90+'ms');});
+if(RM||!('IntersectionObserver' in window)){rs.forEach(function(e){e.classList.add('in')})}else{
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+rs.forEach(function(e){io.observe(e)});}
+/* counters */
+var cs=[].slice.call(d.querySelectorAll('[data-count]'));
+function runCount(el){var to=parseFloat(el.getAttribute('data-count')),dec=+(el.getAttribute('data-dec')||0),t0=null,dur=1400;
+ if(RM){el.textContent=to.toFixed(dec).replace('.',',');return}
+ function f(t){if(!t0)t0=t;var k=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-k,3);el.textContent=(to*e).toFixed(dec).replace('.',',');if(k<1)requestAnimationFrame(f)}requestAnimationFrame(f)}
+if('IntersectionObserver' in window){var co=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){runCount(e.target);co.unobserve(e.target)}})},{threshold:.4});cs.forEach(function(e){co.observe(e)})}else cs.forEach(runCount);
+/* tabs */
+[].slice.call(d.querySelectorAll('[data-tabs]')).forEach(function(box){
+ var btns=[].slice.call(box.querySelectorAll('[data-tab]')),items=[].slice.call(box.querySelectorAll('[data-cat]'));
+ btns.forEach(function(b){b.addEventListener('click',function(){var c=b.getAttribute('data-tab');var lw=box.querySelector('.more-wrap');if(lw)lw.classList.toggle('filtered',c!=='*');
+  btns.forEach(function(x){x.classList.toggle('on',x===b);x.setAttribute('aria-selected',x===b)});
+  var n=0;items.forEach(function(it){var show=c==='*'||it.getAttribute('data-cat')===c;it.hidden=!show;if(show){it.classList.remove('pop');void it.offsetWidth;it.style.setProperty('--d',(n++%10)*45+'ms');it.classList.add('pop')}});
+ })});
+});
+/* show more */
+[].slice.call(d.querySelectorAll('[data-more]')).forEach(function(b){b.addEventListener('click',function(){var t=d.getElementById(b.getAttribute('data-more'));t.classList.toggle('open');b.textContent=t.classList.contains('open')?'Свернуть':b.getAttribute('data-label')})});
+/* accordion */
+[].slice.call(d.querySelectorAll('.acc-h')).forEach(function(h){h.addEventListener('click',function(){var it=h.parentNode;it.classList.toggle('open');h.setAttribute('aria-expanded',it.classList.contains('open'))})});
+/* tilt */
+if(FINE&&!RM){[].slice.call(d.querySelectorAll('[data-tilt]')).forEach(function(el){
+ el.addEventListener('mousemove',function(e){var r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.transform='perspective(800px) rotateY('+(x*7)+'deg) rotateX('+(-y*7)+'deg) translateY(-4px)';el.style.setProperty('--mx',(x+.5)*100+'%');el.style.setProperty('--my',(y+.5)*100+'%')});
+ el.addEventListener('mouseleave',function(){el.style.transform=''});});}
+/* lightbox */
+var gal=[].slice.call(d.querySelectorAll('[data-lb]'));
+if(gal.length){var lb=d.createElement('div');lb.className='lb';lb.setAttribute('role','dialog');lb.setAttribute('aria-modal','true');
+ lb.innerHTML='<button class="lb-x" aria-label="Закрыть">×</button><button class="lb-p" aria-label="Назад">‹</button><figure><img alt=""><figcaption></figcaption></figure><button class="lb-n" aria-label="Вперёд">›</button><div class="lb-c"></div>';d.body.appendChild(lb);
+ var im=lb.querySelector('img'),cap=lb.querySelector('figcaption'),cnt=lb.querySelector('.lb-c'),cur=0;
+ function show(i){cur=(i+gal.length)%gal.length;var a=gal[cur];im.src=a.getAttribute('href');im.alt=a.getAttribute('data-cap')||'';cap.textContent=a.getAttribute('data-cap')||'';cnt.textContent=(cur+1)+' / '+gal.length}
+ function close(){lb.classList.remove('on');d.body.style.overflow=''}
+ gal.forEach(function(a,i){a.addEventListener('click',function(e){e.preventDefault();show(i);lb.classList.add('on');d.body.style.overflow='hidden'})});
+ lb.querySelector('.lb-x').onclick=close;lb.querySelector('.lb-p').onclick=function(){show(cur-1)};lb.querySelector('.lb-n').onclick=function(){show(cur+1)};
+ lb.addEventListener('click',function(e){if(e.target===lb)close()});
+ d.addEventListener('keydown',function(e){if(!lb.classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});
+ var sx=null;lb.addEventListener('touchstart',function(e){sx=e.touches[0].clientX},{passive:true});lb.addEventListener('touchend',function(e){if(sx===null)return;var dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)show(cur+(dx<0?1:-1));sx=null});}
+/* carousel / slideshow */
+[].slice.call(d.querySelectorAll('[data-slides]')).forEach(function(box){var s=[].slice.call(box.children),i=0;if(s.length<2||RM)return;s[0].classList.add('on');setInterval(function(){s[i].classList.remove('on');i=(i+1)%s.length;s[i].classList.add('on')},3800)});
+[].slice.call(d.querySelectorAll('[data-scroller]')).forEach(function(w){var tr=w.querySelector('.sc-track'),p=w.querySelector('.sc-prev'),n=w.querySelector('.sc-next');function go(k){tr.scrollBy({left:k*tr.clientWidth*.8,behavior:RM?'auto':'smooth'})}if(p)p.onclick=function(){go(-1)};if(n)n.onclick=function(){go(1)}});
+/* live hours (Moscow time) */
+var S=C.sched;
+function hm(m){m=((m%1440)+1440)%1440;return ('0'+Math.floor(m/60)).slice(-2)+':'+('0'+m%60).slice(-2)}
+function status(){if(!S)return null;var n=new Date(Date.now()+3*3600e3),wd=(n.getUTCDay()+6)%7,mins=n.getUTCHours()*60+n.getUTCMinutes();
+ if(S.all)return{open:true,txt:'Открыто круглосуточно'};
+ var today=S.d[wd],prev=S.d[(wd+6)%7];
+ if(prev&&prev[1]>1440&&mins<prev[1]-1440)return{open:true,txt:'Открыто до '+hm(prev[1])};
+ if(today&&mins>=today[0]&&mins<today[1]){if(today[2]&&mins>=today[2]&&mins<today[3])return{open:false,txt:'Перерыв до '+hm(today[3])};return{open:true,txt:'Открыто до '+hm(today[1])}}
+ if(today&&mins<today[0])return{open:false,txt:'Закрыто · откроется в '+hm(today[0])};
+ for(var k=1;k<8;k++){var x=S.d[(wd+k)%7];if(x)return{open:false,txt:'Закрыто · откроется '+(k===1?'завтра':['в пн','во вт','в ср','в чт','в пт','в сб','в вс'][(wd+k)%7])+' в '+hm(x[0])}}
+ return null}
+var st=status();[].slice.call(d.querySelectorAll('[data-live]')).forEach(function(el){if(!st){el.hidden=true;return}el.classList.add(st.open?'is-open':'is-closed');el.querySelector('span').textContent=st.txt});
+if(S&&!S.all){var wd=(new Date(Date.now()+3*3600e3).getUTCDay()+6)%7;[].slice.call(d.querySelectorAll('[data-day="'+wd+'"]')).forEach(function(r){r.classList.add('today')})}
+/* header shrink + progress */
+var hdr=d.querySelector('[data-hdr]'),bar=d.querySelector('.progress');
+function onS(){var y=window.scrollY;if(hdr)hdr.classList.toggle('scrolled',y>40);if(bar){var h=d.documentElement.scrollHeight-innerHeight;bar.style.transform='scaleX('+(h>0?y/h:0)+')'}
+ if(!RM)[].slice.call(d.querySelectorAll('[data-par]')).forEach(function(el){var k=parseFloat(el.getAttribute('data-par'));var r=el.parentNode.getBoundingClientRect();el.style.translate='0 '+((r.top+r.height/2-innerHeight/2)*k).toFixed(1)+'px'})}
+addEventListener('scroll',onS,{passive:true});onS();
+/* background fx */
+var mode=C.fx||'orbs',fx=d.querySelector('.fx');if(!fx||RM)return;
+var mx=.5,my=.5;addEventListener('pointermove',function(e){mx=e.clientX/innerWidth;my=e.clientY/innerHeight},{passive:true});
+if(mode==='particles'){var cv=d.createElement('canvas');fx.appendChild(cv);var cx=cv.getContext('2d'),W,H,P=[],acc=getComputedStyle(root).getPropertyValue('--acc').trim()||'#888';
+ function rs_(){W=cv.width=innerWidth;H=cv.height=innerHeight}rs_();addEventListener('resize',rs_);
+ var N=Math.min(46,Math.round(innerWidth/30));for(var i=0;i<N;i++)P.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.35,vy:(Math.random()-.5)*.35,r:1+Math.random()*2.2});
+ (function loop(){cx.clearRect(0,0,W,H);var px=mx*W,py=my*H;cx.fillStyle=acc;cx.strokeStyle=acc;
+  for(var i=0;i<P.length;i++){var p=P[i];p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;
+   var dx=p.x-px,dy=p.y-py,dd=Math.sqrt(dx*dx+dy*dy);if(dd<140&&FINE){p.x+=dx/dd*1.2;p.y+=dy/dd*1.2}
+   cx.globalAlpha=.55;cx.beginPath();cx.arc(p.x,p.y,p.r,0,6.283);cx.fill();
+   for(var j=i+1;j<P.length;j++){var q=P[j],ex=p.x-q.x,ey=p.y-q.y,e2=ex*ex+ey*ey;if(e2<12000){cx.globalAlpha=(1-e2/12000)*.22;cx.beginPath();cx.moveTo(p.x,p.y);cx.lineTo(q.x,q.y);cx.stroke()}}}
+  requestAnimationFrame(loop)})();}
+else{var items=[].slice.call(fx.querySelectorAll('[data-depth]'));(function loop(){items.forEach(function(el){var k=+el.getAttribute('data-depth');el.style.translate=((mx-.5)*k*-40).toFixed(1)+'px '+((my-.5)*k*-40).toFixed(1)+'px'});requestAnimationFrame(loop)})();}
+})();
+</script>
+</body>
+</html>

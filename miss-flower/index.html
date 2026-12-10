@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Miss Flower — цветочный магазин, проспект Защитников Москвы, 14, Москва</title>
+<meta name="description" content="Miss Flower: цветочный магазин, проспект Защитников Москвы, 14. Цены, фото, режим работы и запись в WhatsApp.">
+<meta name="theme-color" content="#15120f">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--bg:#15120f;--surf:#1f1a16;--ink:#f4ece3;--muted:#b8a898;--line:#2e2720;--acc:#ea6a3a;--acc2:#ffc78f;--onacc:#15120f;--rad:8px;--fd:"Yeseva One",Georgia,serif;--fb:"Jost",system-ui,sans-serif;color-scheme:dark}*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;font-family:var(--fb);background:var(--bg);color:var(--ink);line-height:1.6;font-size:16px;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--fd);line-height:1.05;margin:0;font-weight:700;letter-spacing:-.01em;overflow-wrap:break-word;hyphens:auto}
+p{margin:0}
+.wrap{width:min(1200px,calc(100% - 40px));margin-inline:auto;position:relative}
+.sec{padding:clamp(64px,9vw,120px) 0;position:relative;z-index:1}
+.kick{display:inline-flex;align-items:center;gap:10px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:var(--acc)}
+.kick::before{content:"";width:26px;height:1.5px;background:currentColor}
+.h2{font-size:clamp(32px,4.6vw,58px);margin:14px 0 14px}
+.sub{color:var(--muted);max-width:620px}
+.note{font-size:13px;color:var(--muted);margin-top:10px}
+.progress{position:fixed;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--acc),var(--acc2));transform-origin:0 50%;transform:scaleX(0);z-index:60}
+/* buttons */
+.btn{--h:52px;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:var(--h);padding:0 24px;border-radius:999px;background:var(--acc);color:var(--onacc);font-weight:600;text-decoration:none;border:0;cursor:pointer;font:600 15px/1 var(--fb);position:relative;overflow:hidden;transition:transform .25s,box-shadow .25s}
+.btn::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.35) 50%,transparent 70%);transform:translateX(-120%);transition:transform .7s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 30px -10px var(--acc)}
+.btn:hover::after{transform:translateX(120%)}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
+.btn.ghost:hover{box-shadow:inset 0 0 0 1.5px var(--ink)}
+.btn svg{flex:none}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+/* emblem colours */
+.emblem{display:block;flex:none;overflow:visible}
+.em-b{fill:var(--surf)}.em-ln{stroke:var(--acc)}.em-a{fill:var(--acc)}
+.em-ring{fill:var(--ink);font-family:var(--fb);font-weight:600}.em-ring2{fill:var(--onacc);font-family:var(--fb);font-weight:700}
+.em-mono{fill:var(--onacc);font-family:var(--fd);font-weight:700}.em-mono2{fill:var(--ink);font-family:var(--fd);font-weight:700}
+.em-ic{stroke:var(--onacc)}.em-ic2{stroke:var(--acc)}
+.em-spin{transform-origin:60px 60px;animation:spin 26s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+/* reveal */
+.js [data-r]{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.2,.7,.2,1) var(--d,0ms),transform .8s cubic-bezier(.2,.7,.2,1) var(--d,0ms)}
+.js [data-r].in{opacity:1;transform:none}
+.js [data-r="left"]{transform:translateX(-36px)}.js [data-r="right"]{transform:translateX(36px)}.js [data-r="zoom"]{transform:scale(.92)}
+.js [data-r].in{transform:none}
+/* marquee */
+.mq{overflow:hidden;white-space:nowrap;position:relative;z-index:2;padding:16px 0;border-block:1px solid var(--line);background:var(--surf)}
+.mq-t{display:inline-flex;gap:0;animation:mq var(--mqs,38s) linear infinite;will-change:transform}
+.mq-t span{display:inline-flex;align-items:center;gap:22px;padding-right:22px;font-family:var(--fd);font-size:clamp(16px,2vw,24px)}
+.mq-t span svg{color:var(--acc)}
+.mq.rev .mq-t{animation-direction:reverse}
+.mq:hover .mq-t{animation-play-state:paused}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* live badge */
+.live{display:inline-flex;align-items:center;gap:9px;font-size:14px;font-weight:600}
+.live i{width:9px;height:9px;border-radius:50%;background:#999;position:relative;flex:none}
+.live.is-open i{background:#22c55e}.live.is-closed i{background:#ef4444}
+.live.is-open i::after{content:"";position:absolute;inset:-5px;border-radius:50%;border:2px solid #22c55e;animation:ping 1.8s infinite}
+@keyframes ping{0%{transform:scale(.6);opacity:1}100%{transform:scale(1.8);opacity:0}}
+/* tabs + price list */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:26px 0 22px}
+.tab{border:1.5px solid var(--line);background:transparent;color:var(--ink);padding:10px 18px;border-radius:999px;font:500 14px/1.1 var(--fb);cursor:pointer;transition:.25s;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tab:hover{border-color:var(--acc)}.tab.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.plist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.pi{display:flex;flex-direction:column;justify-content:space-between;gap:14px;padding:20px 22px;background:var(--surf);border:1px solid var(--line);border-radius:var(--rad);transition:transform .3s,box-shadow .3s,border-color .3s;position:relative;overflow:hidden}
+.pi::before{content:"";position:absolute;inset:0;background:radial-gradient(240px circle at var(--mx,50%) var(--my,50%),color-mix(in srgb,var(--acc) 14%,transparent),transparent 60%);opacity:0;transition:opacity .3s;pointer-events:none}
+.pi:hover{border-color:color-mix(in srgb,var(--acc) 50%,var(--line));box-shadow:0 18px 40px -24px rgba(0,0,0,.35)}
+.pi:hover::before{opacity:1}
+.pi h3{font-family:var(--fb);font-size:16px;font-weight:600;line-height:1.35}
+.pi .pc{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+.pi .pr{font-family:var(--fd);font-size:20px;color:var(--acc);white-space:nowrap}
+.pi .row{display:flex;justify-content:space-between;align-items:flex-end;gap:14px}
+.pi.pop{animation:pop .5s cubic-bezier(.2,.7,.2,1) var(--d,0ms) both}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:none}}
+.more-wrap .x{display:none!important}.more-wrap.open .x,.more-wrap.filtered .x{display:flex!important}.more-wrap.open .km-row.x,.more-wrap.filtered .km-row.x{display:grid!important}
+.morebtn{margin-top:22px}
+[data-cat][hidden],.more-wrap.filtered [data-cat][hidden],.more-wrap.open [data-cat][hidden]{display:none!important}
+/* accordion */
+.acc{border-top:1px solid var(--line)}
+.acc-i{border-bottom:1px solid var(--line)}
+.acc-h{width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 0;background:none;border:0;color:var(--ink);font:600 clamp(18px,2vw,22px)/1.2 var(--fd);cursor:pointer;text-align:left}
+.acc-h b{font:500 13px var(--fb);color:var(--muted);margin-left:8px}
+.acc-h .pl{width:34px;height:34px;border-radius:50%;border:1.5px solid var(--line);position:relative;flex:none;transition:.3s}
+.acc-h .pl::before,.acc-h .pl::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:1.5px;background:var(--ink);transform:translate(-50%,-50%);transition:.3s}
+.acc-h .pl::after{transform:translate(-50%,-50%) rotate(90deg)}
+.acc-i.open .pl{background:var(--acc);border-color:var(--acc)}.acc-i.open .pl::before,.acc-i.open .pl::after{background:var(--onacc)}
+.acc-i.open .pl::after{transform:translate(-50%,-50%) rotate(0)}
+.acc-b{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s}
+.acc-i.open .acc-b{grid-template-rows:1fr}
+.acc-b>div{overflow:hidden}
+.prow{display:flex;justify-content:space-between;gap:18px;padding:12px 0;border-top:1px dashed var(--line)}
+.prow:first-child{border-top:0}
+.prow span:last-child{font-weight:600;color:var(--acc);white-space:nowrap}
+.acc-b>div>div{padding-bottom:18px}
+/* gallery */
+.gal-m{columns:3 280px;column-gap:16px}
+.gal-m a{display:block;margin-bottom:16px;break-inside:avoid;border-radius:var(--rad);overflow:hidden;position:relative}
+.gal-m img,.gal-g img{width:100%;height:auto;transition:transform .8s cubic-bezier(.2,.7,.2,1),filter .5s}
+.gal-m a:hover img,.gal-g a:hover img{transform:scale(1.06)}
+.gal-m a::after,.gal-g a::after{content:attr(data-cap);position:absolute;left:12px;bottom:12px;padding:6px 12px;border-radius:999px;background:rgba(0,0,0,.55);color:#fff;font-size:12px;backdrop-filter:blur(6px);opacity:0;transform:translateY(8px);transition:.35s}
+.gal-m a:hover::after,.gal-g a:hover::after{opacity:1;transform:none}
+.gal-g{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:14px}
+.gal-g a{position:relative;overflow:hidden;border-radius:var(--rad)}
+.gal-g img{height:100%;object-fit:cover}
+.gal-g a:nth-child(5n+1){grid-column:span 2;grid-row:span 2}
+.gal-g a:nth-child(5n+4){grid-row:span 2}
+.sc{position:relative}
+.sc-track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:6px}
+.sc-track::-webkit-scrollbar{display:none}
+.sc-track a{flex:0 0 min(420px,78vw);aspect-ratio:4/5;scroll-snap-align:start;border-radius:var(--rad);overflow:hidden;position:relative}
+.sc-track a:nth-child(even){aspect-ratio:4/4.4;align-self:flex-end}
+.sc-track img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.sc-track a:hover img{transform:scale(1.05)}
+.sc-nav{display:flex;gap:10px}
+.sc-nav button{width:52px;height:52px;border-radius:50%;border:1.5px solid var(--line);background:var(--surf);color:var(--ink);font-size:22px;cursor:pointer;transition:.25s}
+.sc-nav button:hover{background:var(--acc);color:var(--onacc);border-color:var(--acc)}
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:100;background:rgba(8,8,10,.92);display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:opacity .3s}
+.lb.on{opacity:1;pointer-events:auto}
+.lb figure{margin:0;max-width:min(1100px,92vw);text-align:center}
+.lb img{max-height:80vh;width:auto;margin:auto;border-radius:10px}
+.lb figcaption,.lb-c{color:#ddd;font:14px var(--fb);margin-top:12px}
+.lb-c{position:absolute;top:22px;left:24px}
+.lb button{position:absolute;background:rgba(255,255,255,.1);border:0;color:#fff;width:52px;height:52px;border-radius:50%;font-size:28px;cursor:pointer}
+.lb button:hover{background:rgba(255,255,255,.22)}
+.lb-x{top:16px;right:16px}.lb-p{left:16px;top:50%;translate:0 -50%}.lb-n{right:16px;top:50%;translate:0 -50%}
+/* contacts */
+.ct{display:grid;grid-template-columns:1.05fr 1fr;gap:22px;align-items:stretch}
+.ct-card{background:var(--surf);border:1px solid var(--line);border-radius:var(--rad);padding:clamp(22px,3vw,36px)}
+.ct-row{display:grid;grid-template-columns:120px 1fr;gap:14px;padding:14px 0;border-top:1px solid var(--line)}
+.ct-row:first-of-type{border-top:0}
+.ct-row dt{color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.08em;padding-top:2px}
+.ct-row dd{margin:0;font-weight:500;overflow-wrap:anywhere}
+.ct-row a{text-decoration-color:color-mix(in srgb,var(--acc) 50%,transparent);text-underline-offset:4px}
+.hrs{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.hrs li{display:flex;justify-content:space-between;gap:12px;padding:4px 10px;border-radius:8px;font-size:15px}
+.hrs li.today{background:color-mix(in srgb,var(--acc) 14%,transparent);font-weight:700}
+.map{border-radius:var(--rad);overflow:hidden;min-height:380px;border:1px solid var(--line);background:var(--surf);position:relative}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+/* footer + fab */
+.foot{position:relative;z-index:1;padding:44px 0 110px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+.foot .wrap{display:flex;gap:22px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap}
+.foot b{color:var(--ink);font-size:14px;display:block;margin-bottom:6px}
+.foot p{max-width:760px}
+.fab{position:fixed;right:20px;bottom:20px;z-index:70;display:flex;align-items:center;gap:10px;padding:0 20px 0 14px;height:58px;border-radius:999px;background:#25d366;color:#fff;text-decoration:none;font:600 15px var(--fb);box-shadow:0 14px 34px -10px rgba(37,211,102,.7)}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid #25d366;animation:fab 2.4s infinite}
+@keyframes fab{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.35);opacity:0}}
+.fab svg{width:30px;height:30px}
+/* background fx layer */
+.fx{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.fx canvas{position:absolute;inset:0;opacity:.5}
+.fx .orb{position:absolute;border-radius:50%;filter:blur(70px);opacity:.38;animation:drift 22s ease-in-out infinite alternate}
+.fx .fi{position:absolute;color:var(--acc);opacity:.13;animation:floaty 14s ease-in-out infinite alternate}
+.fx .fi svg{width:100%;height:100%}
+@keyframes drift{0%{transform:translate(0,0) scale(1)}50%{transform:translate(8vw,-6vh) scale(1.15)}100%{transform:translate(-6vw,8vh) scale(.92)}}
+@keyframes floaty{0%{transform:translateY(0) rotate(0)}100%{transform:translateY(-38px) rotate(24deg)}}
+.float{animation:fl 6s ease-in-out infinite alternate}
+@keyframes fl{to{transform:translateY(-14px)}}
+.stat b{display:block;font-family:var(--fd);font-size:clamp(34px,4vw,52px);line-height:1;color:var(--ink)}
+.stat small{color:var(--muted);font-size:13px}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:var(--surf);border:1px solid var(--line);font-size:13px;font-weight:500}
+.chip svg{color:var(--acc)}
+.star{color:#f5b301}
+@media (max-width:860px){.tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-20px;padding-inline:20px}.tabs::-webkit-scrollbar{display:none}.tab{flex:none}.plist{grid-template-columns:1fr}.ct{grid-template-columns:1fr}.gal-g{grid-template-columns:repeat(2,1fr);grid-auto-rows:170px}.gal-g a:nth-child(5n+1){grid-column:span 2}.ct-row{grid-template-columns:96px 1fr}.fab span{display:none}.fab{padding:0;width:58px;justify-content:center}.map{min-height:300px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js [data-r]{opacity:1;transform:none}}
+
+.se{display:grid;grid-template-columns:45% 55%;position:relative;z-index:1}
+.se-side{position:sticky;top:0;height:100vh;height:100svh;display:flex;flex-direction:column;justify-content:space-between;padding:38px clamp(28px,4vw,64px);border-right:1px solid var(--line);background:color-mix(in srgb,var(--surf) 70%,var(--bg))}
+.se-top{display:flex;align-items:center;justify-content:space-between;gap:18px}
+.se-top nav{display:flex;gap:20px}
+.se-top nav a{text-decoration:none;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.se-top nav a:hover{color:var(--acc)}
+.se-side .emblem{width:84px;height:97px}
+.se-side h1{font-size:clamp(42px,4.8vw,80px);font-weight:500;margin:16px 0 18px}
+.se-side h1 em{display:block;font-style:italic;color:var(--acc);font-size:.4em;margin-top:10px}
+.se-side .lead{color:var(--muted);max-width:480px;margin-bottom:24px}
+.se-facts{display:grid;gap:10px;margin-bottom:26px;font-size:15px}
+.se-facts div{display:flex;gap:12px;align-items:flex-start}
+.se-facts svg{color:var(--acc);margin-top:2px;flex:none}
+.se-main{min-width:0}
+.se-stack{position:relative;height:min(100vh,860px);min-height:560px;overflow:hidden}
+.se-stack figure{position:absolute;margin:0;overflow:hidden;border-radius:var(--rad);box-shadow:0 40px 70px -40px rgba(0,0,0,.55)}
+.se-stack img{width:100%;height:100%;object-fit:cover}
+.se-stack .p1{inset:0;border-radius:0;box-shadow:none}
+.se-stack .p1 img{animation:kb 18s ease-in-out infinite alternate}
+@keyframes kb{to{transform:scale(1.12) translate(-2%,-2%)}}
+.se-stack .p2{width:42%;aspect-ratio:3/4;right:7%;bottom:9%;border:6px solid var(--surf);z-index:2}
+.se-stack .p3{width:30%;aspect-ratio:1;left:7%;bottom:-2%;border:6px solid var(--surf);z-index:3}
+.se-stack .live-c{position:absolute;left:7%;top:8%;z-index:4;background:var(--surf);padding:12px 16px;border-radius:999px;box-shadow:0 16px 30px -16px rgba(0,0,0,.4)}
+.se-sec{padding:clamp(56px,7vw,100px) clamp(24px,4vw,64px)}
+.se-main .mq{border-left:0;border-right:0}
+.se-main .ct{grid-template-columns:1fr}
+.se-main .map{min-height:320px}
+.se-num{font-family:var(--fd);font-size:14px;color:var(--acc);letter-spacing:.2em}
+@media (max-width:960px){.se{grid-template-columns:1fr}.se-side{position:relative;height:auto;padding:24px 20px 36px;border-right:0;border-bottom:1px solid var(--line)}.se-top nav{display:none}.se-side .emblem{width:62px;height:72px}.se-stack{height:520px;min-height:0}.se-sec{padding:56px 20px}}
+</style>
+</head>
+<body class="a-split-editorial">
+<div class="progress"></div>
+<div class="fx" aria-hidden="true"><div class="fi" data-depth="0.30" style="left:6%;top:18%;width:75px;height:75px;animation-delay:-0.0s"><svg class="" width="75" height="75" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="2.5"/><path d="M12 6.5C12 4 13.5 3 15 3.5c1.2.5 1.2 2.6-.6 4M9.6 7.5C8 6 8 4 9 3.5 10.5 3 12 4 12 6.5M14.4 10.5c2.4.4 3.6 1.8 3.1 3.2-.5 1.2-2.6 1-4-1M9.6 10.5c-2.4.4-3.6 1.8-3.1 3.2.5 1.2 2.6 1 4-1M12 11.5V21M12 17c2-2 4-2 5-1.5"/></svg></div><div class="fi" data-depth="0.65" style="left:88%;top:12%;width:41px;height:41px;animation-delay:-1.7s"><svg class="" width="41" height="41" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l2.2 6.6L21 11l-6.8 2.4L12 20l-2.2-6.6L3 11l6.8-2.4z"/><path d="M19 3v4M17 5h4"/></svg></div><div class="fi" data-depth="1.00" style="left:14%;top:62%;width:74px;height:74px;animation-delay:-3.4s"><svg class="" width="74" height="74" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="2.5"/><path d="M12 6.5C12 4 13.5 3 15 3.5c1.2.5 1.2 2.6-.6 4M9.6 7.5C8 6 8 4 9 3.5 10.5 3 12 4 12 6.5M14.4 10.5c2.4.4 3.6 1.8 3.1 3.2-.5 1.2-2.6 1-4-1M9.6 10.5c-2.4.4-3.6 1.8-3.1 3.2.5 1.2 2.6 1 4-1M12 11.5V21M12 17c2-2 4-2 5-1.5"/></svg></div><div class="fi" data-depth="0.30" style="left:78%;top:72%;width:42px;height:42px;animation-delay:-5.1s"><svg class="" width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div class="fi" data-depth="0.65" style="left:46%;top:88%;width:39px;height:39px;animation-delay:-6.8s"><svg class="" width="39" height="39" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="2.5"/><path d="M12 6.5C12 4 13.5 3 15 3.5c1.2.5 1.2 2.6-.6 4M9.6 7.5C8 6 8 4 9 3.5 10.5 3 12 4 12 6.5M14.4 10.5c2.4.4 3.6 1.8 3.1 3.2-.5 1.2-2.6 1-4-1M9.6 10.5c-2.4.4-3.6 1.8-3.1 3.2.5 1.2 2.6 1 4-1M12 11.5V21M12 17c2-2 4-2 5-1.5"/></svg></div><div class="fi" data-depth="1.00" style="left:92%;top:44%;width:38px;height:38px;animation-delay:-8.5s"><svg class="" width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19c0-9 6-14 15-14 0 9-5 15-14 15"/><path d="M5 19 13 11"/></svg></div><div class="fi" data-depth="0.30" style="left:3%;top:90%;width:54px;height:54px;animation-delay:-10.2s"><svg class="" width="54" height="54" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="2.5"/><path d="M12 6.5C12 4 13.5 3 15 3.5c1.2.5 1.2 2.6-.6 4M9.6 7.5C8 6 8 4 9 3.5 10.5 3 12 4 12 6.5M14.4 10.5c2.4.4 3.6 1.8 3.1 3.2-.5 1.2-2.6 1-4-1M9.6 10.5c-2.4.4-3.6 1.8-3.1 3.2.5 1.2 2.6 1 4-1M12 11.5V21M12 17c2-2 4-2 5-1.5"/></svg></div><div class="fi" data-depth="0.65" style="left:60%;top:30%;width:67px;height:67px;animation-delay:-11.9s"><svg class="" width="67" height="67" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l2.2 6.6L21 11l-6.8 2.4L12 20l-2.2-6.6L3 11l6.8-2.4z"/><path d="M19 3v4M17 5h4"/></svg></div></div>
+<main class="se"><aside class="se-side"><div class="se-top"><a href="#top" aria-label="Miss Flower"><svg class="emblem" width="84" height="97" viewBox="0 0 120 138" role="img" aria-label="Miss Flower">
+<defs><path id="apmiss-f1" d="M22,70 a38,38 0 0,1 76,0"/></defs>
+<path d="M8,136 V60 a52,52 0 0,1 104,0 V136 Z" class="em-b"/>
+<path d="M16,128 V61 a44,44 0 0,1 88,0 V128 Z" fill="none" class="em-ln" stroke-width="1.2"/>
+<text class="em-ring" font-size="8" letter-spacing="1.5"><textPath href="#apmiss-f1" startOffset="50%" text-anchor="middle">MISS FLOWER</textPath></text>
+<circle cx="60" cy="88" r="25" class="em-a"/>
+<text x="60" y="96.2" text-anchor="middle" class="em-mono" font-size="22">MF</text>
+<g transform="translate(53 116) scale(.58)" fill="none" class="em-ic2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="2.5"/><path d="M12 6.5C12 4 13.5 3 15 3.5c1.2.5 1.2 2.6-.6 4M9.6 7.5C8 6 8 4 9 3.5 10.5 3 12 4 12 6.5M14.4 10.5c2.4.4 3.6 1.8 3.1 3.2-.5 1.2-2.6 1-4-1M9.6 10.5c-2.4.4-3.6 1.8-3.1 3.2.5 1.2 2.6 1 4-1M12 11.5V21M12 17c2-2 4-2 5-1.5"/></g>
+</svg></a><nav><a href="#services">Цены</a><a href="#photos">Фото</a><a href="#contacts">Контакты</a></nav></div><div><div class="kick" data-r="left">Цветочный магазин</div><h1 data-r="left">Miss Flower<em>Цветочный магазин в Москве</em></h1><p class="lead" data-r="left">«Miss Flower» — цветочный магазин по адресу проспект Защитников Москвы, 14. Рейтинг на Яндекс Картах — 5,0. Прайс и фото с карточки на Яндекс Картах, запись через WhatsApp.</p><div class="se-facts" data-r="left"><div><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>проспект Защитников Москвы, 14</span></div><div><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 19h18M6 19 9.5 6l2.5 7 2.5-7L18 19"/></svg><span>м. Некрасовка · 34 м</span></div><div><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>ежедневно, круглосуточно</span></div><div><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><span>5,0 · 1043 оценки на Яндекс Картах</span></div></div><div class="acts" data-r="left"><a class="btn" href="https://wa.me/79260760903" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.7a10.7 10.7 0 0 1-5.5-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.7 10.7 0 1 1 16 26.7zm5.9-8c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.7 3.7 0 0 0-1.1 2.7 6.4 6.4 0 0 0 1.3 3.4 14.7 14.7 0 0 0 5.6 5c2.1.9 2.9 1 4 .8a3.4 3.4 0 0 0 2.2-1.6 2.8 2.8 0 0 0 .2-1.6c-.1-.1-.3-.2-.6-.4z"/></svg><span>Написать в WhatsApp</span></a><a class="btn ghost" href="tel:+79260760903"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span>+7 (926) 076-09-03</span></a></div></div><div></div></aside><div class="se-main"><div class="se-stack" id="top"><figure class="p1"><img src="img/01-interior.jpg" width="1280" height="960" alt="Интерьер" decoding="async"></figure><figure class="p2" data-par="-0.12" data-tilt><img src="img/02-interior.jpg" width="1280" height="960" alt="Интерьер" decoding="async"></figure><figure class="p3" data-par="0.1" data-tilt><img src="img/03-services.jpg" width="960" height="1280" alt="Работа / услуги" decoding="async"></figure><div class="live live-c" data-live><i></i><span>ежедневно, круглосуточно</span></div></div><div class="mq " style="--mqs:30s" aria-hidden="true"><div class="mq-t"><span>Miss Flower <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="2.5"/><path d="M12 6.5C12 4 13.5 3 15 3.5c1.2.5 1.2 2.6-.6 4M9.6 7.5C8 6 8 4 9 3.5 10.5 3 12 4 12 6.5M14.4 10.5c2.4.4 3.6 1.8 3.1 3.2-.5 1.2-2.6 1-4-1M9.6 10.5c-2.4.4-3.6 1.8-3.1 3.2.5 1.2 2.6 1 4-1M12 11.5V21M12 17c2-2 4-2 5-1.5"/></svg></span><span>Цветочный магазин <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="2.5"/><path d="M12 6.5C12 4 13.5 3 15 3.5c1.2.5 1.2 2.6-.6 4M9.6 7.5C8 6 8 4 9 3.5 10.5 3 12 4 12 6.5M14.4 10.5c2.4.4 3.6 1.8 3.1 3.2-.5 1.2-2.6 1-4-1M9.6 10.5c-2.4.4-3.6 1.8-3.1 3.2.5 1.2 2.6 1 4-1M12 11.5V21M12 17c2-2 4-2 5-1.5"/></svg></span><span>м. Некрасовка <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="2.5"/><path d="M12 6.5C12 4 13.5 3 15 3.5c1.2.5 1.2 2.6-.6 4M9.6 7.5C8 6 8 4 9 3.5 10.5 3 12 4 12 6.5M14.4 10.5c2.4.4 3.6 1.8 3.1 3.2-.5 1.2-2.6 1-4-1M9.6 10.5c-2.4.4-3.6 1.8-3.1 3.2.5 1.2 2.6 1 4-1M12 11.5V21M12 17c2-2 4-2 5-1.5"/></svg></span><span>проспект Защитников Москвы, 14 <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="2.5"/><path d="M12 6.5C12 4 13.5 3 15 3.5c1.2.5 1.2 2.6-.6 4M9.6 7.5C8 6 8 4 9 3.5 10.5 3 12 4 12 6.5M14.4 10.5c2.4.4 3.6 1.8 3.1 3.2-.5 1.2-2.6 1-4-1M9.6 10.5c-2.4.4-3.6 1.8-3.1 3.2.5 1.2 2.6 1 4-1M12 11.5V21M12 17c2-2 4-2 5-1.5"/></svg></span><span>ежедневно, круглосуточно <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="2.5"/><path d="M12 6.5C12 4 13.5 3 15 3.5c1.2.5 1.2 2.6-.6 4M9.6 7.5C8 6 8 4 9 3.5 10.5 3 12 4 12 6.5M14.4 10.5c2.4.4 3.6 1.8 3.1 3.2-.5 1.2-2.6 1-4-1M9.6 10.5c-2.4.4-3.6 1.8-3.1 3.2.5 1.2 2.6 1 4-1M12 11.5V21M12 17c2-2 4-2 5-1.5"/></svg></span><span>Лилия <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="2.5"/><path d="M12 6.5C12 4 13.5 3 15 3.5c1.2.5 1.2 2.6-.6 4M9.6 7.5C8 6 8 4 9 3.5 10.5 3 12 4 12 6.5M14.4 10.5c2.4.4 3.6 1.8 3.1 3.2-.5 1.2-2.6 1-4-1M9.6 10.5c-2.4.4-3.6 1.8-3.1 3.2.5 1.2 2.6 1 4-1M12 11.5V21M12 17c2-2 4-2 5-1.5"/></svg></span><span>Эустома микс <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="2.5"/><path d="M12 6.5C12 4 13.5 3 15 3.5c1.2.5 1.2 2.6-.6 4M9.6 7.5C8 6 8 4 9 3.5 10.5 3 12 4 12 6.5M14.4 10.5c2.4.4 3.6 1.8 3.1 3.2-.5 1.2-2.6 1-4-1M9.6 10.5c-2.4.4-3.6 1.8-3.1 3.2.5 1.2 2.6 1 4-1M12 11.5V21M12 17c2-2 4-2 5-1.5"/></svg></span><span>Корзинка 1079 <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="2.5"/><path d="M12 6.5C12 4 13.5 3 15 3.5c1.2.5 1.2 2.6-.6 4M9.6 7.5C8 6 8 4 9 3.5 10.5 3 12 4 12 6.5M14.4 10.5c2.4.4 3.6 1.8 3.1 3.2-.5 1.2-2.6 1-4-1M9.6 10.5c-2.4.4-3.6 1.8-3.1 3.2.5 1.2 2.6 1 4-1M12 11.5V21M12 17c2-2 4-2 5-1.5"/></svg></span><span>Сантини белая <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="2.5"/><path d="M12 6.5C12 4 13.5 3 15 3.5c1.2.5 1.2 2.6-.6 4M9.6 7.5C8 6 8 4 9 3.5 10.5 3 12 4 12 6.5M14.4 10.5c2.4.4 3.6 1.8 3.1 3.2-.5 1.2-2.6 1-4-1M9.6 10.5c-2.4.4-3.6 1.8-3.1 3.2.5 1.2 2.6 1 4-1M12 11.5V21M12 17c2-2 4-2 5-1.5"/></svg></span><span>Корзина с фруктами <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="2.5"/><path d="M12 6.5C12 4 13.5 3 15 3.5c1.2.5 1.2 2.6-.6 4M9.6 7.5C8 6 8 4 9 3.5 10.5 3 12 4 12 6.5M14.4 10.5c2.4.4 3.6 1.8 3.1 3.2-.5 1.2-2.6 1-4-1M9.6 10.5c-2.4.4-3.6 1.8-3.1 3.2.5 1.2 2.6 1 4-1M12 11.5V21M12 17c2-2 4-2 5-1.5"/></svg></span><span>★ 5,0 на Яндекс Картах <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="2.5"/><path d="M12 6.5C12 4 13.5 3 15 3.5c1.2.5 1.2 2.6-.6 4M9.6 7.5C8 6 8 4 9 3.5 10.5 3 12 4 12 6.5M14.4 10.5c2.4.4 3.6 1.8 3.1 3.2-.5 1.2-2.6 1-4-1M9.6 10.5c-2.4.4-3.6 1.8-3.1 3.2.5 1.2 2.6 1 4-1M12 11.5V21M12 17c2-2 4-2 5-1.5"/></svg></span><span>Miss Flower <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="2.5"/><path d="M12 6.5C12 4 13.5 3 15 3.5c1.2.5 1.2 2.6-.6 4M9.6 7.5C8 6 8 4 9 3.5 10.5 3 12 4 12 6.5M14.4 10.5c2.4.4 3.6 1.8 3.1 3.2-.5 1.2-2.6 1-4-1M9.6 10.5c-2.4.4-3.6 1.8-3.1 3.2.5 1.2 2.6 1 4-1M12 11.5V21M12 17c2-2 4-2 5-1.5"/></svg></span><span>Цветочный магазин <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="2.5"/><path d="M12 6.5C12 4 13.5 3 15 3.5c1.2.5 1.2 2.6-.6 4M9.6 7.5C8 6 8 4 9 3.5 10.5 3 12 4 12 6.5M14.4 10.5c2.4.4 3.6 1.8 3.1 3.2-.5 1.2-2.6 1-4-1M9.6 10.5c-2.4.4-3.6 1.8-3.1 3.2.5 1.2 2.6 1 4-1M12 11.5V21M12 17c2-2 4-2 5-1.5"/></svg></span><span>м. Некрасовка <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="2.5"/><path d="M12 6.5C12 4 13.5 3 15 3.5c1.2.5 1.2 2.6-.6 4M9.6 7.5C8 6 8 4 9 3.5 10.5 3 12 4 12 6.5M14.4 10.5c2.4.4 3.6 1.8 3.1 3.2-.5 1.2-2.6 1-4-1M9.6 10.5c-2.4.4-3.6 1.8-3.1 3.2.5 1.2 2.6 1 4-1M12 11.5V21M12 17c2-2 4-2 5-1.5"/></svg></span><span>проспект Защитников Москвы, 14 <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="2.5"/><path d="M12 6.5C12 4 13.5 3 15 3.5c1.2.5 1.2 2.6-.6 4M9.6 7.5C8 6 8 4 9 3.5 10.5 3 12 4 12 6.5M14.4 10.5c2.4.4 3.6 1.8 3.1 3.2-.5 1.2-2.6 1-4-1M9.6 10.5c-2.4.4-3.6 1.8-3.1 3.2.5 1.2 2.6 1 4-1M12 11.5V21M12 17c2-2 4-2 5-1.5"/></svg></span><span>ежедневно, круглосуточно <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="2.5"/><path d="M12 6.5C12 4 13.5 3 15 3.5c1.2.5 1.2 2.6-.6 4M9.6 7.5C8 6 8 4 9 3.5 10.5 3 12 4 12 6.5M14.4 10.5c2.4.4 3.6 1.8 3.1 3.2-.5 1.2-2.6 1-4-1M9.6 10.5c-2.4.4-3.6 1.8-3.1 3.2.5 1.2 2.6 1 4-1M12 11.5V21M12 17c2-2 4-2 5-1.5"/></svg></span><span>Лилия <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="2.5"/><path d="M12 6.5C12 4 13.5 3 15 3.5c1.2.5 1.2 2.6-.6 4M9.6 7.5C8 6 8 4 9 3.5 10.5 3 12 4 12 6.5M14.4 10.5c2.4.4 3.6 1.8 3.1 3.2-.5 1.2-2.6 1-4-1M9.6 10.5c-2.4.4-3.6 1.8-3.1 3.2.5 1.2 2.6 1 4-1M12 11.5V21M12 17c2-2 4-2 5-1.5"/></svg></span><span>Эустома микс <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="2.5"/><path d="M12 6.5C12 4 13.5 3 15 3.5c1.2.5 1.2 2.6-.6 4M9.6 7.5C8 6 8 4 9 3.5 10.5 3 12 4 12 6.5M14.4 10.5c2.4.4 3.6 1.8 3.1 3.2-.5 1.2-2.6 1-4-1M9.6 10.5c-2.4.4-3.6 1.8-3.1 3.2.5 1.2 2.6 1 4-1M12 11.5V21M12 17c2-2 4-2 5-1.5"/></svg></span><span>Корзинка 1079 <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="2.5"/><path d="M12 6.5C12 4 13.5 3 15 3.5c1.2.5 1.2 2.6-.6 4M9.6 7.5C8 6 8 4 9 3.5 10.5 3 12 4 12 6.5M14.4 10.5c2.4.4 3.6 1.8 3.1 3.2-.5 1.2-2.6 1-4-1M9.6 10.5c-2.4.4-3.6 1.8-3.1 3.2.5 1.2 2.6 1 4-1M12 11.5V21M12 17c2-2 4-2 5-1.5"/></svg></span><span>Сантини белая <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="2.5"/><path d="M12 6.5C12 4 13.5 3 15 3.5c1.2.5 1.2 2.6-.6 4M9.6 7.5C8 6 8 4 9 3.5 10.5 3 12 4 12 6.5M14.4 10.5c2.4.4 3.6 1.8 3.1 3.2-.5 1.2-2.6 1-4-1M9.6 10.5c-2.4.4-3.6 1.8-3.1 3.2.5 1.2 2.6 1 4-1M12 11.5V21M12 17c2-2 4-2 5-1.5"/></svg></span><span>Корзина с фруктами <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="2.5"/><path d="M12 6.5C12 4 13.5 3 15 3.5c1.2.5 1.2 2.6-.6 4M9.6 7.5C8 6 8 4 9 3.5 10.5 3 12 4 12 6.5M14.4 10.5c2.4.4 3.6 1.8 3.1 3.2-.5 1.2-2.6 1-4-1M9.6 10.5c-2.4.4-3.6 1.8-3.1 3.2.5 1.2 2.6 1 4-1M12 11.5V21M12 17c2-2 4-2 5-1.5"/></svg></span><span>★ 5,0 на Яндекс Картах <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="2.5"/><path d="M12 6.5C12 4 13.5 3 15 3.5c1.2.5 1.2 2.6-.6 4M9.6 7.5C8 6 8 4 9 3.5 10.5 3 12 4 12 6.5M14.4 10.5c2.4.4 3.6 1.8 3.1 3.2-.5 1.2-2.6 1-4-1M9.6 10.5c-2.4.4-3.6 1.8-3.1 3.2.5 1.2 2.6 1 4-1M12 11.5V21M12 17c2-2 4-2 5-1.5"/></svg></span></div></div><section class="se-sec" id="services"><div class="se-num" data-r>01</div><div class=""><div class="kick" data-r>Прайс</div><h2 class="h2" data-r>Услуги и цены</h2><p class="note">Позиции и цены — с вкладки «Цены» карточки на Яндекс Картах (всего в каталоге: 229). Окончательную стоимость уточняйте у заведения.</p></div><div class="acc"><div class="acc-i open" data-r><button class="acc-h" aria-expanded="true"><span>Лилия<b>1</b></span><i class="pl"></i></button><div class="acc-b"><div><div><div class="prow"><span>Лилия</span><span>790 ₽ / 1 шт.</span></div></div></div></div></div><div class="acc-i" data-r><button class="acc-h" aria-expanded="false"><span>Эустома<b>1</b></span><i class="pl"></i></button><div class="acc-b"><div><div><div class="prow"><span>Эустома микс</span><span>390 ₽</span></div></div></div></div></div><div class="acc-i" data-r><button class="acc-h" aria-expanded="false"><span>Корзинки<b>1</b></span><i class="pl"></i></button><div class="acc-b"><div><div><div class="prow"><span>Корзинка 1079</span><span>2 000 ₽</span></div></div></div></div></div><div class="acc-i" data-r><button class="acc-h" aria-expanded="false"><span>Сантини<b>1</b></span><i class="pl"></i></button><div class="acc-b"><div><div><div class="prow"><span>Сантини белая</span><span>220 ₽ / 1 шт.</span></div></div></div></div></div><div class="acc-i" data-r><button class="acc-h" aria-expanded="false"><span>Корзина с фруктами<b>1</b></span><i class="pl"></i></button><div class="acc-b"><div><div><div class="prow"><span>Корзина с фруктами</span><span>4 000 ₽</span></div></div></div></div></div><div class="acc-i" data-r><button class="acc-h" aria-expanded="false"><span>Гербера<b>1</b></span><i class="pl"></i></button><div class="acc-b"><div><div><div class="prow"><span>Гербера микс</span><span>290 ₽</span></div></div></div></div></div><div class="acc-i" data-r><button class="acc-h" aria-expanded="false"><span>Хризантема<b>1</b></span><i class="pl"></i></button><div class="acc-b"><div><div><div class="prow"><span>Хризантема</span><span>290 ₽ / 1 шт.</span></div></div></div></div></div><div class="acc-i" data-r><button class="acc-h" aria-expanded="false"><span>Коробка<b>1</b></span><i class="pl"></i></button><div class="acc-b"><div><div><div class="prow"><span>Коробка 1139</span><span>3 000 ₽</span></div></div></div></div></div><div class="acc-i" data-r><button class="acc-h" aria-expanded="false"><span>Тюльпаны<b>1</b></span><i class="pl"></i></button><div class="acc-b"><div><div><div class="prow"><span>Тюльпаны</span><span>120 ₽ / 1 шт.</span></div></div></div></div></div><div class="acc-i" data-r><button class="acc-h" aria-expanded="false"><span>Альстрамерия<b>1</b></span><i class="pl"></i></button><div class="acc-b"><div><div><div class="prow"><span>Альстрамерия микс</span><span>250 ₽ / 1 шт.</span></div></div></div></div></div><div class="acc-i" data-r><button class="acc-h" aria-expanded="false"><span>Гвоздика<b>1</b></span><i class="pl"></i></button><div class="acc-b"><div><div><div class="prow"><span>Гвоздика красная</span><span>150 ₽</span></div></div></div></div></div><div class="acc-i" data-r><button class="acc-h" aria-expanded="false"><span>Конверты<b>1</b></span><i class="pl"></i></button><div class="acc-b"><div><div><div class="prow"><span>Конверт 1055</span><span>1 500 ₽ / 1 шт.</span></div></div></div></div></div><div class="acc-i" data-r><button class="acc-h" aria-expanded="false"><span>Букеты в коробке<b>1</b></span><i class="pl"></i></button><div class="acc-b"><div><div><div class="prow"><span>Букет в коробке 1015</span><span>2 990 ₽</span></div></div></div></div></div><div class="acc-i" data-r><button class="acc-h" aria-expanded="false"><span>Пионы<b>1</b></span><i class="pl"></i></button><div class="acc-b"><div><div><div class="prow"><span>Пионы</span><span>590 ₽</span></div></div></div></div></div><div class="acc-i" data-r><button class="acc-h" aria-expanded="false"><span>Букет из сухоцветов<b>1</b></span><i class="pl"></i></button><div class="acc-b"><div><div><div class="prow"><span>Букет 1042</span><span>1 990 ₽</span></div></div></div></div></div><div class="acc-i" data-r><button class="acc-h" aria-expanded="false"><span>Маттиола<b>1</b></span><i class="pl"></i></button><div class="acc-b"><div><div><div class="prow"><span>Маттиола микс</span><span>350 ₽</span></div></div></div></div></div><div class="acc-i" data-r><button class="acc-h" aria-expanded="false"><span>Роза кустовая<b>1</b></span><i class="pl"></i></button><div class="acc-b"><div><div><div class="prow"><span>Роза кустовая 50 см</span><span>390 ₽ / 1 шт.</span></div></div></div></div></div><div class="acc-i" data-r><button class="acc-h" aria-expanded="false"><span>РОЗА ЭКВАДОР<b>1</b></span><i class="pl"></i></button><div class="acc-b"><div><div><div class="prow"><span>Роза красная 70 см</span><span>350 ₽ / 1 шт.</span></div></div></div></div></div><div class="acc-i" data-r><button class="acc-h" aria-expanded="false"><span>Коробка сладостей<b>1</b></span><i class="pl"></i></button><div class="acc-b"><div><div><div class="prow"><span>Коробка сладостей 1044</span><span>1 800 ₽</span></div></div></div></div></div><div class="acc-i" data-r><button class="acc-h" aria-expanded="false"><span>Букеты до 2000 руб.<b>1</b></span><i class="pl"></i></button><div class="acc-b"><div><div><div class="prow"><span>Букет 1084</span><span>1 900 ₽</span></div></div></div></div></div><div class="acc-i" data-r><button class="acc-h" aria-expanded="false"><span>Букеты до 4000 руб.<b>1</b></span><i class="pl"></i></button><div class="acc-b"><div><div><div class="prow"><span>Букет 1006</span><span>3 390 ₽</span></div></div></div></div></div><div class="acc-i" data-r><button class="acc-h" aria-expanded="false"><span>Букеты от 4000 до 5000 руб.<b>1</b></span><i class="pl"></i></button><div class="acc-b"><div><div><div class="prow"><span>Букет 1012</span><span>4 520 ₽</span></div></div></div></div></div><div class="acc-i" data-r><button class="acc-h" aria-expanded="false"><span>Букеты от 2000 до 3000 руб.<b>1</b></span><i class="pl"></i></button><div class="acc-b"><div><div><div class="prow"><span>Букет 1059</span><span>2 890 ₽</span></div></div></div></div></div><div class="acc-i" data-r><button class="acc-h" aria-expanded="false"><span>Букеты от 5000 руб.<b>1</b></span><i class="pl"></i></button><div class="acc-b"><div><div><div class="prow"><span>Букет из красных роз</span><span>16 990 ₽ / 51 шт.</span></div></div></div></div></div></div></section><section class="se-sec" style="padding-top:0"><div class="cc-stats" style="display:grid;grid-template-columns:repeat(2,1fr);gap:28px"><div class="stat" data-r><b><span data-count="5.0" data-dec="1">5,0</span> <span class="star">★</span></b><small>рейтинг на Яндекс Картах</small></div><div class="stat" data-r><b data-count="1043">1043</b><small>оценки гостей</small></div><div class="stat" data-r><b data-count="229">229</b><small>позиций в прайсе</small></div><div class="stat" data-r><b data-count="600">600</b><small>фото на карточке</small></div></div></section><section class="se-sec" id="photos" style="padding-top:0"><div class="se-num" data-r>02</div><div class="kick" data-r>Галерея</div><div style="display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap"><h2 class="h2" data-r>Фото</h2><div class="sc-nav"><button class="sc-prev" aria-label="Назад" onclick="this.closest('section').querySelector('.sc-track').scrollBy({left:-400,behavior:'smooth'})">‹</button><button class="sc-next" aria-label="Вперёд" onclick="this.closest('section').querySelector('.sc-track').scrollBy({left:400,behavior:'smooth'})">›</button></div></div><p class="note">Снимки из галереи карточки этого адреса на Яндекс Картах. Стоковые и сгенерированные изображения не использовались.</p><div style="margin-top:26px"><div class="sc" data-scroller><div class="sc-track"><a href="img/01-interior.jpg" data-lb data-cap="Интерьер"><img src="img/01-interior.jpg" width="1280" height="960" alt="Интерьер" loading=lazy decoding="async"></a><a href="img/02-interior.jpg" data-lb data-cap="Интерьер"><img src="img/02-interior.jpg" width="1280" height="960" alt="Интерьер" loading=lazy decoding="async"></a><a href="img/03-services.jpg" data-lb data-cap="Работа / услуги"><img src="img/03-services.jpg" width="960" height="1280" alt="Работа / услуги" loading=lazy decoding="async"></a><a href="img/04-services.jpg" data-lb data-cap="Работа / услуги"><img src="img/04-services.jpg" width="960" height="1280" alt="Работа / услуги" loading=lazy decoding="async"></a><a href="img/05-services.jpg" data-lb data-cap="Работа / услуги"><img src="img/05-services.jpg" width="960" height="1280" alt="Работа / услуги" loading=lazy decoding="async"></a><a href="img/10-exterior.jpg" data-lb data-cap="Снаружи"><img src="img/10-exterior.jpg" width="960" height="720" alt="Снаружи" loading=lazy decoding="async"></a><a href="img/06-goods.jpg" data-lb data-cap="Товары"><img src="img/06-goods.jpg" width="960" height="1280" alt="Товары" loading=lazy decoding="async"></a><a href="img/07-goods.jpg" data-lb data-cap="Товары"><img src="img/07-goods.jpg" width="1280" height="720" alt="Товары" loading=lazy decoding="async"></a><a href="img/09-goods.jpg" data-lb data-cap="Товары"><img src="img/09-goods.jpg" width="960" height="1280" alt="Товары" loading=lazy decoding="async"></a><a href="img/08-devices.jpg" data-lb data-cap="Оборудование"><img src="img/08-devices.jpg" width="960" height="1280" alt="Оборудование" loading=lazy decoding="async"></a></div></div></div></section><section class="se-sec" id="contacts" style="padding-top:0"><div class="se-num" data-r>03</div><div class="kick" data-r>Контакты</div><h2 class="h2" data-r>Как нас найти</h2><div class="ct"><dl class="ct-card" data-r><div class="ct-row"><dt>WhatsApp</dt><dd><a href="https://wa.me/79260760903" target="_blank" rel="noopener">+79260760903</a></dd></div><div class="ct-row"><dt>Телефон</dt><dd><a href="tel:+79260760903">+7 (926) 076-09-03</a></dd></div><div class="ct-row"><dt>Телефон</dt><dd><a href="tel:+79014433000">+7 (901) 443-30-00</a></dd></div><div class="ct-row"><dt>Адрес</dt><dd>Москва, проспект Защитников Москвы, 14</dd></div><div class="ct-row"><dt>Метро</dt><dd>м. Некрасовка (34 м), м. Лухмановская (1,85 км), м. Улица Дмитриевского (3,7 км)</dd></div><div class="ct-row"><dt>Режим</dt><dd><div class="live" data-live><i></i><span>ежедневно, круглосуточно</span></div><p>ежедневно, круглосуточно</p></dd></div><div class="ct-row"><dt>Карта</dt><dd><a href="https://yandex.ru/maps/org/miss_flower/8568083460/" target="_blank" rel="noopener">Открыть на Яндекс Картах</a></dd></div><div class="acts" style="margin-top:22px"><a class="btn" href="https://wa.me/79260760903" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.7a10.7 10.7 0 0 1-5.5-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.7 10.7 0 1 1 16 26.7zm5.9-8c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.7 3.7 0 0 0-1.1 2.7 6.4 6.4 0 0 0 1.3 3.4 14.7 14.7 0 0 0 5.6 5c2.1.9 2.9 1 4 .8a3.4 3.4 0 0 0 2.2-1.6 2.8 2.8 0 0 0 .2-1.6c-.1-.1-.3-.2-.6-.4z"/></svg><span>Записаться в WhatsApp</span></a><a class="btn ghost" href="tel:+79260760903"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span>+7 (926) 076-09-03</span></a></div></dl><div class="map" data-r><iframe src="https://yandex.ru/map-widget/v1/org/miss_flower/8568083460/" title="Miss Flower на Яндекс Картах" loading="lazy" allowfullscreen></iframe></div></div></section></div></main>
+<footer class="foot"><div class="wrap"><div><b>Демо-версия для ознакомления</b><p>Это бесплатный черновик сайта для «Miss Flower», а не официальный сайт заведения. На странице — только данные из открытой карточки на Яндекс Картах (10.12.2026): адрес, контакты, график, фото и цены. Цены могут отличаться — уточняйте у заведения.</p></div><div><svg class="emblem" width="54" height="62" viewBox="0 0 120 138" role="img" aria-label="Miss Flower">
+<defs><path id="apmiss-f2" d="M22,70 a38,38 0 0,1 76,0"/></defs>
+<path d="M8,136 V60 a52,52 0 0,1 104,0 V136 Z" class="em-b"/>
+<path d="M16,128 V61 a44,44 0 0,1 88,0 V128 Z" fill="none" class="em-ln" stroke-width="1.2"/>
+<text class="em-ring" font-size="8" letter-spacing="1.5"><textPath href="#apmiss-f2" startOffset="50%" text-anchor="middle">MISS FLOWER</textPath></text>
+<circle cx="60" cy="88" r="25" class="em-a"/>
+<text x="60" y="96.2" text-anchor="middle" class="em-mono" font-size="22">MF</text>
+<g transform="translate(53 116) scale(.58)" fill="none" class="em-ic2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="2.5"/><path d="M12 6.5C12 4 13.5 3 15 3.5c1.2.5 1.2 2.6-.6 4M9.6 7.5C8 6 8 4 9 3.5 10.5 3 12 4 12 6.5M14.4 10.5c2.4.4 3.6 1.8 3.1 3.2-.5 1.2-2.6 1-4-1M9.6 10.5c-2.4.4-3.6 1.8-3.1 3.2.5 1.2 2.6 1 4-1M12 11.5V21M12 17c2-2 4-2 5-1.5"/></g>
+</svg></div></div></footer>
+<a class="fab" href="https://wa.me/79260760903" target="_blank" rel="noopener" aria-label="Написать в WhatsApp"><svg viewBox="0 0 32 32" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.7a10.7 10.7 0 0 1-5.5-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.7 10.7 0 1 1 16 26.7zm5.9-8c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.7 3.7 0 0 0-1.1 2.7 6.4 6.4 0 0 0 1.3 3.4 14.7 14.7 0 0 0 5.6 5c2.1.9 2.9 1 4 .8a3.4 3.4 0 0 0 2.2-1.6 2.8 2.8 0 0 0 .2-1.6c-.1-.1-.3-.2-.6-.4z"/></svg><span>Записаться</span></a>
+<script>window.__SITE={"fx": "icons", "sched": {"all": true, "d": [[0, 1440], [0, 1440], [0, 1440], [0, 1440], [0, 1440], [0, 1440], [0, 1440]]}};</script>
+<script>(function(){
+var d=document,root=d.documentElement,RM=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches,FINE=window.matchMedia&&matchMedia('(pointer:fine)').matches;
+root.classList.add('js');
+var C=window.__SITE||{};
+/* reveal with stagger */
+var rs=[].slice.call(d.querySelectorAll('[data-r]'));
+rs.forEach(function(el){var p=el.parentNode,sib=[].slice.call(p.children).filter(function(x){return x.hasAttribute('data-r')});el.style.setProperty('--d',(sib.indexOf(el)%8)*90+'ms');});
+if(RM||!('IntersectionObserver' in window)){rs.forEach(function(e){e.classList.add('in')})}else{
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+rs.forEach(function(e){io.observe(e)});}
+/* counters */
+var cs=[].slice.call(d.querySelectorAll('[data-count]'));
+function runCount(el){var to=parseFloat(el.getAttribute('data-count')),dec=+(el.getAttribute('data-dec')||0),t0=null,dur=1400;
+ if(RM){el.textContent=to.toFixed(dec).replace('.',',');return}
+ function f(t){if(!t0)t0=t;var k=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-k,3);el.textContent=(to*e).toFixed(dec).replace('.',',');if(k<1)requestAnimationFrame(f)}requestAnimationFrame(f)}
+if('IntersectionObserver' in window){var co=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){runCount(e.target);co.unobserve(e.target)}})},{threshold:.4});cs.forEach(function(e){co.observe(e)})}else cs.forEach(runCount);
+/* tabs */
+[].slice.call(d.querySelectorAll('[data-tabs]')).forEach(function(box){
+ var btns=[].slice.call(box.querySelectorAll('[data-tab]')),items=[].slice.call(box.querySelectorAll('[data-cat]'));
+ btns.forEach(function(b){b.addEventListener('click',function(){var c=b.getAttribute('data-tab');var lw=box.querySelector('.more-wrap');if(lw)lw.classList.toggle('filtered',c!=='*');
+  btns.forEach(function(x){x.classList.toggle('on',x===b);x.setAttribute('aria-selected',x===b)});
+  var n=0;items.forEach(function(it){var show=c==='*'||it.getAttribute('data-cat')===c;it.hidden=!show;if(show){it.classList.remove('pop');void it.offsetWidth;it.style.setProperty('--d',(n++%10)*45+'ms');it.classList.add('pop')}});
+ })});
+});
+/* show more */
+[].slice.call(d.querySelectorAll('[data-more]')).forEach(function(b){b.addEventListener('click',function(){var t=d.getElementById(b.getAttribute('data-more'));t.classList.toggle('open');b.textContent=t.classList.contains('open')?'Свернуть':b.getAttribute('data-label')})});
+/* accordion */
+[].slice.call(d.querySelectorAll('.acc-h')).forEach(function(h){h.addEventListener('click',function(){var it=h.parentNode;it.classList.toggle('open');h.setAttribute('aria-expanded',it.classList.contains('open'))})});
+/* tilt */
+if(FINE&&!RM){[].slice.call(d.querySelectorAll('[data-tilt]')).forEach(function(el){
+ el.addEventListener('mousemove',function(e){var r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.transform='perspective(800px) rotateY('+(x*7)+'deg) rotateX('+(-y*7)+'deg) translateY(-4px)';el.style.setProperty('--mx',(x+.5)*100+'%');el.style.setProperty('--my',(y+.5)*100+'%')});
+ el.addEventListener('mouseleave',function(){el.style.transform=''});});}
+/* lightbox */
+var gal=[].slice.call(d.querySelectorAll('[data-lb]'));
+if(gal.length){var lb=d.createElement('div');lb.className='lb';lb.setAttribute('role','dialog');lb.setAttribute('aria-modal','true');
+ lb.innerHTML='<button class="lb-x" aria-label="Закрыть">×</button><button class="lb-p" aria-label="Назад">‹</button><figure><img alt=""><figcaption></figcaption></figure><button class="lb-n" aria-label="Вперёд">›</button><div class="lb-c"></div>';d.body.appendChild(lb);
+ var im=lb.querySelector('img'),cap=lb.querySelector('figcaption'),cnt=lb.querySelector('.lb-c'),cur=0;
+ function show(i){cur=(i+gal.length)%gal.length;var a=gal[cur];im.src=a.getAttribute('href');im.alt=a.getAttribute('data-cap')||'';cap.textContent=a.getAttribute('data-cap')||'';cnt.textContent=(cur+1)+' / '+gal.length}
+ function close(){lb.classList.remove('on');d.body.style.overflow=''}
+ gal.forEach(function(a,i){a.addEventListener('click',function(e){e.preventDefault();show(i);lb.classList.add('on');d.body.style.overflow='hidden'})});
+ lb.querySelector('.lb-x').onclick=close;lb.querySelector('.lb-p').onclick=function(){show(cur-1)};lb.querySelector('.lb-n').onclick=function(){show(cur+1)};
+ lb.addEventListener('click',function(e){if(e.target===lb)close()});
+ d.addEventListener('keydown',function(e){if(!lb.classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});
+ var sx=null;lb.addEventListener('touchstart',function(e){sx=e.touches[0].clientX},{passive:true});lb.addEventListener('touchend',function(e){if(sx===null)return;var dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)show(cur+(dx<0?1:-1));sx=null});}
+/* carousel / slideshow */
+[].slice.call(d.querySelectorAll('[data-slides]')).forEach(function(box){var s=[].slice.call(box.children),i=0;if(s.length<2||RM)return;s[0].classList.add('on');setInterval(function(){s[i].classList.remove('on');i=(i+1)%s.length;s[i].classList.add('on')},3800)});
+[].slice.call(d.querySelectorAll('[data-scroller]')).forEach(function(w){var tr=w.querySelector('.sc-track'),p=w.querySelector('.sc-prev'),n=w.querySelector('.sc-next');function go(k){tr.scrollBy({left:k*tr.clientWidth*.8,behavior:RM?'auto':'smooth'})}if(p)p.onclick=function(){go(-1)};if(n)n.onclick=function(){go(1)}});
+/* live hours (Moscow time) */
+var S=C.sched;
+function hm(m){m=((m%1440)+1440)%1440;return ('0'+Math.floor(m/60)).slice(-2)+':'+('0'+m%60).slice(-2)}
+function status(){if(!S)return null;var n=new Date(Date.now()+3*3600e3),wd=(n.getUTCDay()+6)%7,mins=n.getUTCHours()*60+n.getUTCMinutes();
+ if(S.all)return{open:true,txt:'Открыто круглосуточно'};
+ var today=S.d[wd],prev=S.d[(wd+6)%7];
+ if(prev&&prev[1]>1440&&mins<prev[1]-1440)return{open:true,txt:'Открыто до '+hm(prev[1])};
+ if(today&&mins>=today[0]&&mins<today[1]){if(today[2]&&mins>=today[2]&&mins<today[3])return{open:false,txt:'Перерыв до '+hm(today[3])};return{open:true,txt:'Открыто до '+hm(today[1])}}
+ if(today&&mins<today[0])return{open:false,txt:'Закрыто · откроется в '+hm(today[0])};
+ for(var k=1;k<8;k++){var x=S.d[(wd+k)%7];if(x)return{open:false,txt:'Закрыто · откроется '+(k===1?'завтра':['в пн','во вт','в ср','в чт','в пт','в сб','в вс'][(wd+k)%7])+' в '+hm(x[0])}}
+ return null}
+var st=status();[].slice.call(d.querySelectorAll('[data-live]')).forEach(function(el){if(!st){el.hidden=true;return}el.classList.add(st.open?'is-open':'is-closed');el.querySelector('span').textContent=st.txt});
+if(S&&!S.all){var wd=(new Date(Date.now()+3*3600e3).getUTCDay()+6)%7;[].slice.call(d.querySelectorAll('[data-day="'+wd+'"]')).forEach(function(r){r.classList.add('today')})}
+/* header shrink + progress */
+var hdr=d.querySelector('[data-hdr]'),bar=d.querySelector('.progress');
+function onS(){var y=window.scrollY;if(hdr)hdr.classList.toggle('scrolled',y>40);if(bar){var h=d.documentElement.scrollHeight-innerHeight;bar.style.transform='scaleX('+(h>0?y/h:0)+')'}
+ if(!RM)[].slice.call(d.querySelectorAll('[data-par]')).forEach(function(el){var k=parseFloat(el.getAttribute('data-par'));var r=el.parentNode.getBoundingClientRect();el.style.translate='0 '+((r.top+r.height/2-innerHeight/2)*k).toFixed(1)+'px'})}
+addEventListener('scroll',onS,{passive:true});onS();
+/* background fx */
+var mode=C.fx||'orbs',fx=d.querySelector('.fx');if(!fx||RM)return;
+var mx=.5,my=.5;addEventListener('pointermove',function(e){mx=e.clientX/innerWidth;my=e.clientY/innerHeight},{passive:true});
+if(mode==='particles'){var cv=d.createElement('canvas');fx.appendChild(cv);var cx=cv.getContext('2d'),W,H,P=[],acc=getComputedStyle(root).getPropertyValue('--acc').trim()||'#888';
+ function rs_(){W=cv.width=innerWidth;H=cv.height=innerHeight}rs_();addEventListener('resize',rs_);
+ var N=Math.min(46,Math.round(innerWidth/30));for(var i=0;i<N;i++)P.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.35,vy:(Math.random()-.5)*.35,r:1+Math.random()*2.2});
+ (function loop(){cx.clearRect(0,0,W,H);var px=mx*W,py=my*H;cx.fillStyle=acc;cx.strokeStyle=acc;
+  for(var i=0;i<P.length;i++){var p=P[i];p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;
+   var dx=p.x-px,dy=p.y-py,dd=Math.sqrt(dx*dx+dy*dy);if(dd<140&&FINE){p.x+=dx/dd*1.2;p.y+=dy/dd*1.2}
+   cx.globalAlpha=.55;cx.beginPath();cx.arc(p.x,p.y,p.r,0,6.283);cx.fill();
+   for(var j=i+1;j<P.length;j++){var q=P[j],ex=p.x-q.x,ey=p.y-q.y,e2=ex*ex+ey*ey;if(e2<12000){cx.globalAlpha=(1-e2/12000)*.22;cx.beginPath();cx.moveTo(p.x,p.y);cx.lineTo(q.x,q.y);cx.stroke()}}}
+  requestAnimationFrame(loop)})();}
+else{var items=[].slice.call(fx.querySelectorAll('[data-depth]'));(function loop(){items.forEach(function(el){var k=+el.getAttribute('data-depth');el.style.translate=((mx-.5)*k*-40).toFixed(1)+'px '+((my-.5)*k*-40).toFixed(1)+'px'});requestAnimationFrame(loop)})();}
+})();
+</script>
+</body>
+</html>
