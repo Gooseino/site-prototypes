@@ -1,6 +1,0 @@
-:root{--cream:#f8f4ee;--ink:#1e2830;--muted:#66727a;--blue:#4a7c9b;--blue-deep:#345e78;--line:#e5dcd0;--card:#fff;--font-display:Manrope,sans-serif;--font-body:Manrope,sans-serif;--logo-h:clamp(120px,20vh,180px);--radius:10px}
-
-.layout-compact .lead{font-size:15px}
-.layout-compact .prow{padding:8px 10px}
-.layout-compact .hero{padding-bottom:12px}
-

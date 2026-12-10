@@ -1,5 +1,0 @@
-:root{--cream:#fbf6f0;--ink:#241c18;--muted:#6a5c54;--blue:#3d6f9a;--blue-deep:#2a5274;--line:#eadfd4;--card:#fffdf9;--font-display:Manrope,sans-serif;--font-body:Manrope,sans-serif;--logo-h:clamp(160px,26vh,240px)}
-
-.layout-timeline .prices{display:flex;flex-direction:column;gap:0;border-left:3px solid var(--blue);margin-left:10px;padding-left:16px}
-.layout-timeline .prow{border:none;border-bottom:1px solid var(--line);border-radius:0;background:transparent}
-

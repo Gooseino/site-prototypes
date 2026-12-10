@@ -1,4 +1,0 @@
-:root{--cream:#f2f0ea;--ink:#1a2420;--muted:#5c675f;--blue:#1a5276;--blue-deep:#123e5a;--line:#ddd6c8;--card:#fbfaf6;--font-display:Unbounded,Manrope,sans-serif;--font-body:Manrope,sans-serif;--logo-h:clamp(200px,40vh,420px)}
-
-.layout-cinema .hero{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;justify-content:center}
-
