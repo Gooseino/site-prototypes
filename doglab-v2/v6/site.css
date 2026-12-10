@@ -1,0 +1,5 @@
+:root{--cream:#eef3f0;--ink:#1c2a28;--muted:#4e6560;--blue:#2f6f8f;--blue-deep:#1e546c;--line:#c9ddd4;--card:rgba(255,255,255,.72);--font-display:'JetBrains Mono',ui-monospace,monospace;--font-body:Manrope,sans-serif;--logo-h:clamp(150px,24vh,220px)}
+
+.layout-notebook{background-image:linear-gradient(transparent 31px,rgba(47,111,143,.16) 32px),linear-gradient(90deg,transparent 31px,rgba(47,111,143,.1) 32px);background-size:32px 32px;background-position:0 64px}
+.layout-notebook .hero h1,.layout-notebook .band h2{letter-spacing:0;font-size:clamp(28px,5vw,48px)}
+

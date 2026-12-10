@@ -1,0 +1,3 @@
+Interactive backgrounds and portals in v1–v10 are original vanilla JS.
+
+Watermelon UI (https://ui.watermelon.sh, github.com/WatermelonCorp/watermelon-platform) is MIT-licensed React. It was reviewed for reusable effects. No React components were copied. Variant 8 uses a standard SVG feColorMatrix “goo” blur, a public technique also used by that project’s gooey menu, with different matrix values.
