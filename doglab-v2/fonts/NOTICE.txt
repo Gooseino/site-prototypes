@@ -1,5 +1,0 @@
-These files are licensed under the SIL Open Font License, Version 1.1 (see OFL.txt):
-
-- Unbounded — Copyright 2022 The Unbounded Project Authors
-- Manrope — Copyright 2018 The Manrope Project Authors
-- JetBrains Mono — Copyright 2020 The JetBrains Mono Project Authors

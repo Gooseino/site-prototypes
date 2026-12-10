@@ -1,4 +1,0 @@
-:root{--cream:#f7faf8;--ink:#1c2c30;--muted:#5d7278;--blue:#5b8fa8;--blue-deep:#3d6e86;--line:#d5e4e2;--card:#ffffff;--font-display:Manrope,sans-serif;--font-body:Manrope,sans-serif;--logo-h:clamp(150px,24vh,230px);--radius:22px}
-
-@media(min-width:800px){.layout-bento .prices{grid-template-columns:1fr 1fr 1fr}.layout-bento .prow:nth-child(3n+1){grid-column:span 2}}
-

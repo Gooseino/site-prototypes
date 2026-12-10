@@ -1,5 +1,0 @@
-:root{--cream:#fff8f0;--ink:#1a2430;--muted:#64584c;--blue:#0e6e8a;--blue-deep:#0a5468;--line:#eadfce;--card:#fffdf8;--font-display:Unbounded,Manrope,sans-serif;--font-body:Manrope,sans-serif;--logo-h:clamp(140px,22vh,210px)}
-
-.layout-poster .hero h1{font-size:clamp(64px,13vw,120px);letter-spacing:-.05em}
-.layout-poster .prow{border-radius:0;border-left:none;border-right:none;background:transparent}
-
